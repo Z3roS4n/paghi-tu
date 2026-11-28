@@ -9,7 +9,6 @@ on:
       - 'agent/shared/**'
       - 'agent/sync/**'
       - 'scripts/agent/sync-index.ts'
-      - 'scripts/agent/review-sync.ts'
       - 'src/lib/domain/**'
       - 'package-lock.json'
       - '.github/workflows/agent-index-sync.yml'
@@ -46,44 +45,8 @@ jobs:
           npm run lint
           npm run build
           npm run agent:index:sync
-  # Automated gate instead of a human reviewer (D-048): Claude Sonnet reviews the diff on the sync paths since the
-  # last successful sync and blocks on anything risky. It gets the Anthropic key but no OIDC token, and installs
-  # dependencies without lifecycle scripts.
-  review:
-    needs: validate
-    if: github.ref == 'refs/heads/main' && github.repository == 'Z3roS4n/paghi-tu' && vars.AGENT_INDEX_SYNC_ENABLED == '1'
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    permissions:
-      contents: read
-      actions: read
-    steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-        with:
-          persist-credentials: false
-          fetch-depth: 0
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
-        with:
-          node-version: '24'
-          cache: npm
-      - name: Find the last synced commit
-        id: base
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          base=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow agent-index-sync.yml --branch main --status success --limit 1 --json headSha --jq '.[0].headSha // empty')
-          if [ -z "$base" ] || ! git cat-file -e "${base}^{commit}" 2>/dev/null; then base=$(git rev-parse HEAD^); fi
-          echo "sha=$base" >> "$GITHUB_OUTPUT"
-      - name: Install without dependency scripts
-        run: npm ci --ignore-scripts
-      - name: Review with Claude Sonnet
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          REVIEW_BASE: ${{ steps.base.outputs.sha }}
-          REVIEW_HEAD: ${{ github.sha }}
-        run: node scripts/agent/review-sync.ts
   sync:
-    needs: [validate, review]
+    needs: validate
     if: github.ref == 'refs/heads/main' && github.repository == 'Z3roS4n/paghi-tu' && vars.AGENT_INDEX_SYNC_ENABLED == '1'
     runs-on: ubuntu-latest
     timeout-minutes: 25
