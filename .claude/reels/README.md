@@ -21,12 +21,22 @@ giornaliera (passo «Idee per i Reel» in `.claude/routines/aggiornamento-dati.m
   `scontorna` per le foto-oggetto; `video_genera` solo per clip brevi di oggetti, con il primo fotogramma.
 - Quello che mancava al primo video: foto dimostrative e oggetti riconoscibili accanto ai grafici.
 - Correzioni del titolare sul video del disavanzo (22/10/2026), da rispettare in ogni copione e prompt:
-  - Giulio con eleven_v3, stabilità 0,5, stile 0,4: intonazione guidata da «…» prima delle cifre chiave e da una o
-    due parole in MAIUSCOLO;
+  - intonazione guidata da «…» prima delle cifre chiave e da una o due parole in MAIUSCOLO;
   - cifre a voce alternate: la cifra che regge il video intera, le altre arrotondate, mai decimali, «quasi» e
     «più di» al massimo una volta ogni due cifre;
   - niente transizioni a spinta o swipe in su o in giù: morph con un elemento grafico che cambia forma (massimo 2
     per video), altrimenti taglio.
+- **Voce nuova, dall'11/11/2026** (richiesta del titolare: meno perfetta, un po' sporca; prova su R32 approvata;
+  report `2026-11-11-12-11.report-reel-voce-nuova-r32-r39.md`). Sostituisce la ricetta del 22/10 (stabilità 0,5,
+  stile 0,4). Nel brand Animatio: voce-naturale-imperfetta, voce-sporcata-in-post, voce-chiusura-fonti,
+  musica-sotto-udibile.
+  - Giulio con eleven_v3, stabilità 0, stile 0,6;
+  - copione parlato («Allora», «Quindi, ricapitolando»), un solo MAIUSCOLO, chiusura «Le fonti le trovi in
+    didascalia»;
+  - voce sporcata in post con ffmpeg: banda stretta, un po' di stanza, compressione, saturazione morbida, rumore rosa
+    basso;
+  - musica generata per ogni video, a volume 0,3 fino alla fine (la fine si controlla con silencedetect);
+  - prima di consegnare: il testo dentro una barra che si disegna entra dopo la barra, mai prima.
 - Stati: `idea` → `in lavorazione` → `programmato` (in coda su Instagram) → `pubblicato` (con data e link al post),
   oppure `scartato` (con il motivo).
   `riserva`: scheda pronta senza data, da usare quando una settimana non ha notizie adatte.
