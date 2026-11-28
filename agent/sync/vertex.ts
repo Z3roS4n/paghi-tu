@@ -2,12 +2,15 @@ import { setTimeout as delay } from "node:timers/promises";
 import { indexedText } from "../answer/answer.ts";
 import { candidateFilter } from "../answer/retrieval.ts";
 import type { IndexDocument } from "../ingest/export.ts";
+
+const PROJECT_NUMBER = "545674264149";
 import { fingerprint, record, type RemoteDocument, type SyncRemote } from "./refresh.ts";
 
 export function createSyncRemote(options: { project: string; store: string; engine: string; token: string; signal: AbortSignal; fetch?: typeof fetch; pause?: (ms?: number) => Promise<void>; event?: (event: Record<string, unknown>) => void }): SyncRemote {
   if (options.project !== "paghi-tu-agent" || ![options.store, options.engine].every((id) => /^[a-zA-Z0-9_-]{3,100}$/.test(id)) || !options.token) throw new Error("invalid sync target");
   const root = `projects/${options.project}/locations/eu/collections/default_collection`;
   const branch = `${root}/dataStores/${options.store}/branches/0`; const host = "https://eu-discoveryengine.googleapis.com/v1/";
+  const operationName = new RegExp(`^projects/(?:${options.project}|${PROJECT_NUMBER})/locations/eu/collections/default_collection/dataStores/${options.store}/branches/0/operations/[a-zA-Z0-9_-]+$`);
   const fetcher = options.fetch ?? fetch;
   const pause = options.pause ?? (async (ms = 10000) => { await delay(ms, undefined, { signal: options.signal }); });
   let requests = 0;
@@ -43,7 +46,8 @@ export function createSyncRemote(options: { project: string; store: string; engi
         return { id: d.id, structData: { ...meta, source_sha256: fingerprint(d) }, content: { mimeType: "text/plain", rawBytes: Buffer.from(indexedText(d)).toString("base64") } };
       });
       let op = await api("POST", `${branch}/documents:import`, { inlineSource: { documents: payload }, reconciliationMode: "INCREMENTAL" });
-      if (typeof op.name !== "string" || !op.name.startsWith(`${branch}/operations/`) || !/^[a-zA-Z0-9_-]+$/.test(op.name.slice(`${branch}/operations/`.length))) throw new Error("unexpected operation name");
+      // Vertex names the operation with the project number, not the ID used in the request.
+      if (typeof op.name !== "string" || !operationName.test(op.name)) throw new Error("unexpected operation name");
       const operation = op.name; options.event?.({ phase: "IMPORT_ACCEPTED", operation });
       for (let i = 0; op.done !== true && i < 60; i++) { await pause(); op = await api("GET", operation); }
       if (op.done !== true || op.error || (Array.isArray(record(op.response).errorSamples) ? (record(op.response).errorSamples as unknown[]).length > 0 : record(op.response).errorSamples !== undefined) || Number(record(op.metadata).failureCount ?? 0) !== 0 || Number(record(op.metadata).successCount) !== documents.length) throw new Error("import incomplete or failed");

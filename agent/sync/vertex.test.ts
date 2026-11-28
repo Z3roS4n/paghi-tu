@@ -22,8 +22,19 @@ describe("Vertex sync REST boundary", () => {
     const init = fetcher.mock.calls[0] as unknown as [string, RequestInit];
     const body = JSON.parse(String(init[1].body)); expect(body.reconciliationMode).toBe("INCREMENTAL"); expect(body.inlineSource.documents[0].content.mimeType).toBe("text/plain"); expect(init[1].redirect).toBe("manual");
   });
+  it("accepts the operation name Vertex returns with the project number", async () => {
+    const numbered = branch.replace("projects/paghi-tu-agent/", "projects/545674264149/") + "/operations/import-documents-123";
+    const { remote, fetcher } = create([{ name: numbered, done: true, metadata: { successCount: "1", failureCount: "0" }, response: { errorSamples: [] } }]);
+    await remote.upsert([doc]); expect(fetcher).toHaveBeenCalledOnce();
+  });
   it("rejects foreign operation references and partial successes without retry", async () => {
-    for (const op of [{ name: "https://evil.invalid/op" }, { name: branch + "/operations/op", done: true, metadata: { successCount: 0, failureCount: 1 } }]) {
+    const foreign = [
+      { name: "https://evil.invalid/op" },
+      { name: branch.replace("projects/paghi-tu-agent/", "projects/999999999999/") + "/operations/op" },
+      { name: branch.replace("dataStores/store/", "dataStores/other/") + "/operations/op" },
+      { name: branch + "/operations/op", done: true, metadata: { successCount: 0, failureCount: 1 } },
+    ];
+    for (const op of foreign) {
       const { remote, fetcher } = create([op]); await expect(remote.upsert([doc])).rejects.toThrow(); expect(fetcher).toHaveBeenCalledOnce();
     }
   });
