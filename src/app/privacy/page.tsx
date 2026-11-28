@@ -17,8 +17,8 @@ export default function PrivacyPage() {
       <h2>In breve</h2>
       <ul>
         <li>
-          Il sito non usa cookie, non ha account, non mostra pubblicità e non ha moduli: quello per le segnalazioni è su
-          GitHub.
+          Il sito non ha account, non mostra pubblicità e non ha moduli: quello per le segnalazioni è su GitHub. L&apos;unico
+          cookie è tecnico, dura 30 minuti e arriva solo se fai una domanda all&apos;assistente AI.
         </li>
         <li>
           Contiamo le visite con Vercel Web Analytics, che non usa cookie e non conserva l&apos;indirizzo IP: vediamo solo
@@ -166,12 +166,11 @@ export default function PrivacyPage() {
         </li>
       </ul>
 
-      <h3>6. Domande all&apos;assistente AI (non ancora attivo)</h3>
+      <h3>6. Domande all&apos;assistente AI</h3>
       <p>
-        Stiamo preparando un assistente che risponde alle domande sui dati del sito citando ogni volta il record e la
-        sua fonte. Oggi non è attivo e non raccoglie nulla. Quando lo sarà, il testo della domanda che scrivi verrà
-        inviato a Google Cloud (servizio Vertex AI Search, regione Unione europea) per cercare la risposta nei dati del
-        sito.
+        L&apos;assistente risponde alle domande sui dati del sito citando ogni volta il record e la sua fonte. Il testo
+        della domanda che scrivi viene inviato a Google Cloud (servizio Vertex AI Search, regione Unione europea) per
+        cercare la risposta nei dati del sito.
       </p>
       <ul>
         <li>
@@ -179,8 +178,24 @@ export default function PrivacyPage() {
           rispondere.
         </li>
         <li>
-          <strong>Cosa registriamo:</strong> nei nostri registri non salviamo il testo delle domande, nemmeno in caso di
-          errore.
+          <strong>Cookie tecnico:</strong> alla prima domanda il sito imposta un cookie tecnico (
+          <code>__Host-paghi-agent</code>) con un codice casuale, che dura 30 minuti. Serve solo a tenere insieme le
+          domande della stessa conversazione e a far rispettare i limiti d&apos;uso; non ti identifica e non serve a
+          tracciarti. Essendo strettamente necessario al servizio che chiedi, non richiede il consenso (art. 122 del
+          Codice privacy). Se non usi l&apos;assistente, il cookie non viene impostato.
+        </li>
+        <li>
+          <strong>Cosa conserviamo, e per quanto:</strong> in un database Google Cloud Firestore nell&apos;Unione europea
+          conserviamo, legati al codice del cookie, l&apos;ultima domanda della conversazione, i riferimenti ai record
+          citati e l&apos;ultima risposta, per 30 minuti dall&apos;ultima domanda: servono a capire una domanda che segue
+          la precedente. Per i limiti d&apos;uso conserviamo per 24 ore un&apos;impronta cifrata dell&apos;indirizzo IP
+          (calcolata con una chiave segreta insieme al giorno, così non si risale all&apos;indirizzo) con il numero di
+          domande, e un&apos;impronta cifrata di ogni domanda per evitare invii doppi. Alla scadenza i dati vengono
+          cancellati in automatico; il database li elimina di norma entro 24 ore dalla scadenza.
+        </li>
+        <li>
+          <strong>Cosa non registriamo:</strong> nei nostri registri non salviamo il testo delle domande, nemmeno in caso
+          di errore. I registri tecnici delle richieste sono quelli descritti al punto 1.
         </li>
         <li>
           <strong>Base giuridica:</strong> legittimo interesse a rendere i dati del sito più facili da consultare (art.
@@ -213,8 +228,8 @@ export default function PrivacyPage() {
           il suo accordo sul trattamento dei dati.
         </li>
         <li>
-          <strong>Google Cloud</strong>: ricerca delle risposte dell&apos;assistente AI, quando sarà attivo, come
-          responsabile del trattamento secondo il suo accordo sul trattamento dei dati.
+          <strong>Google Cloud</strong>: ricerca delle risposte dell&apos;assistente AI e database della sua sessione,
+          nell&apos;Unione europea, come responsabile del trattamento secondo il suo accordo sul trattamento dei dati.
         </li>
       </ul>
       <p>Nessun dato viene venduto o ceduto ad altri per fini commerciali.</p>
