@@ -1,5 +1,1334 @@
 [
   {
+    "id": "l-2026-222",
+    "tipo": "legge",
+    "numero": 222,
+    "data": "2026-11-18",
+    "titoloUfficiale": "Disposizioni per l’istituzione di spazi adibiti all’allattamento e alla cura dei neonati presso istituti e luoghi della cultura.",
+    "titolo": "Spazi per l’allattamento e la cura dei neonati nei luoghi della cultura",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 281,
+      "data": "2026-12-02",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/02/26G00236/SG"
+      }
+    },
+    "inVigoreDal": "2026-12-17",
+    "cdm": null,
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": null,
+    "misure": [
+      {
+        "id": "l-2026-222-m01",
+        "articolo": "art. 1, cc. 1 e 4",
+        "descrizione": "Fondo del Ministero della cultura per contributi all’allestimento di spazi per l’allattamento e la cura dei neonati in musei, biblioteche, archivi e altri luoghi della cultura",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "08",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 0.3
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è istituito nello stato di previsione del Ministero della cultura un fondo, con una dotazione di 300.000 euro per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/02/26G00236/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-18;222~art1: c. 1, dotazione di 300.000 euro 2027, citazione identica; copertura c. 4. Nessuna correzione."
+        }
+      }
+    ],
+    "note": "Trovata nel sommario GU n. 281 del 2-12-2026 (pag. 1; nessun supplemento ordinario). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/12/02/281/sg/pdf (pagg. 1-2). Nessun articolo sull’entrata in vigore: vacatio ordinaria; Normattiva: «Entrata in vigore del provvedimento: 17/12/2026». Proposta di legge di iniziativa parlamentare (A.C. 2637, poi A.S. 1997), non del Governo: nessun comunicato del CdM. RT non cercata (proposta parlamentare; il seguito al Senato non è leggibile). Copertura (c. 4): fondo speciale di parte corrente, accantonamento del Ministero della cultura. Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-11-18;222",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls, URN legge:2026-11-18;222~art1): L. 18-11-2026 n. 222, titolo, 26G00236, GU n. 281 del 2-12-2026, «Entrata in vigore del provvedimento: 17/12/2026», articolo unico, firma Meloni (iniziativa parlamentare, nessun CdM). Unica misura con importo (c. 1, coperta dal c. 4). Nessuna correzione."
+    }
+  },
+  {
+    "id": "l-2026-221",
+    "tipo": "legge",
+    "numero": 221,
+    "data": "2026-11-30",
+    "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 8 ottobre 2026, n. 177, recante disposizioni urgenti per il rafforzamento delle istruttorie ambientali, la gestione dei problemi climatici, l’economia circolare e le bonifiche.",
+    "titolo": "Conversione DL 177/2026: aree protette, bacini, plastica e Terra dei fuochi",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 280,
+      "data": "2026-12-01",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/SG"
+      }
+    },
+    "inVigoreDal": "2026-12-02",
+    "cdm": {
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-191/32740"
+    },
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": {
+      "url": "https://documenti.camera.it/leg19/pdl/pdf/leg.19.pdl.camera.3133.19PDL0217500.pdf"
+    },
+    "misure": [
+      {
+        "id": "l-2026-221-m01",
+        "articolo": "all.: art. 2-bis, DL 177/2026",
+        "descrizione": "Commissario straordinario nazionale per la tutela delle aree naturali protette fino al 2030 (compensi, subcommissario e struttura di supporto)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "05",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 0.286367
+          },
+          {
+            "anno": 2028,
+            "mln": 0.286367
+          },
+          {
+            "anno": 2029,
+            "mln": 0.286367
+          },
+          {
+            "anno": 2030,
+            "mln": 0.286367
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal presente articolo, nel limite di 286.367 euro per ciascuno degli anni dal 2027 al 2030",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN decreto.legge:2026-10-08;177~art2bis, testo vigente dal 2-12-2026: limite di 286.367 euro per ciascuno degli anni 2027-2030, citazione identica; Commissario in carica fino al 31-12-2030. Nessuna correzione."
+        }
+      },
+      {
+        "id": "l-2026-221-m02",
+        "articolo": "all.: art. 3, c. 1-bis, DL 177/2026",
+        "descrizione": "Autorità di bacino distrettuale del fiume Po: assunzione di sei unità di personale nel triennio 2027-2029",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "05",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 0.391002
+          },
+          {
+            "anno": 2028,
+            "mln": 0.413477
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Agli oneri derivanti dal presente comma, pari a complessivi euro 391.002 per l’anno 2027 ed euro 413.477 annui a decorrere dall’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art3 del DL 177, testo vigente dal 2-12-2026: c. 1-bis, 391.002 euro 2027 e 413.477 annui dal 2028 (380.922/403.397 + 10.080), citazione identica. Nessuna correzione."
+        }
+      },
+      {
+        "id": "l-2026-221-m03",
+        "articolo": "all.: art. 3, c. 1-ter, DL 177/2026",
+        "descrizione": "Spese di funzionamento delle Autorità di bacino distrettuale del fiume Po (3,8 milioni) e dell’Appennino centrale (0,3 milioni)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "05",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 4.1
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Agli oneri derivanti dal primo periodo, pari a 4,1 milioni di euro annui a decorrere dall’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art3 del DL 177, testo vigente dal 2-12-2026: c. 1-ter, 4,1 mln annui dal 2027 (3,8 + 0,3), citazione identica. Nessuna correzione."
+        }
+      },
+      {
+        "id": "l-2026-221-m04",
+        "articolo": "all.: art. 4-quater, DL 177/2026",
+        "descrizione": "Credito d’imposta fino al 36% per le imprese che acquistano plastica riciclata dal 1° gennaio al 31 luglio 2027 (massimo 20.000 euro per beneficiario)",
+        "natura": "minori_entrate",
+        "tipoOnere": "tetto",
+        "cofog": "05",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 4
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "nel limite massimo complessivo di spesa di 4 milioni di euro per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art4quater del DL 177, testo vigente dal 2-12-2026: credito d’imposta fino al 36%, massimo 20.000 euro, limite di 4 mln 2027, citazione identica; minori_entrate e tetto corretti. Nessuna correzione."
+        }
+      },
+      {
+        "id": "l-2026-221-m05",
+        "articolo": "all.: art. 5, cc. 4-bis e 6-bis, DL 177/2026",
+        "descrizione": "Prevenzione sanitaria e integrazione dei dati ambientali, epidemiologici e sanitari nella «Terra dei fuochi» (Commissario unico)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "07",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 2
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 2 milioni di euro per l’anno 2027 in favore del medesimo Commissario unico di cui al comma 3",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art5 del DL 177, testo vigente dal 2-12-2026: c. 4-bis, 2 mln 2027, citazione identica; copertura c. 6-bis. Nessuna correzione."
+        }
+      }
+    ],
+    "note": "Legge di conversione: converte il DL 8 ottobre 2026, n. 177 (GU n. 234 dell’8-10-2026, dl-2026-177). Trovata nel sommario GU n. 280 dell’1-12-2026 (pag. 1; nessun supplemento ordinario); testo coordinato nella stessa GU (26A06351, pag. 64). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/12/01/280/sg/pdf (pagg. 1-11). In vigore dal giorno successivo alla pubblicazione (art. 1, c. 2; Normattiva: 02/12/2026). Registrate solo le misure con importo introdotte in conversione; la modifica dell’art. 2 (fondo per eventi imprevedibili, ora 2027-2041 invece che a decorrere dal 2027) è registrata sulla misura dl-2026-177-m02. L’art. 2-bis, c. 7 autorizza 60.777 euro per ciascuno degli anni 2027-2030 (straordinario e buoni pasto), compresi nel limite del c. 8 (m01); i compensi massimi del Commissario (132.700 euro annui) e del subcommissario (92.890 euro annui) sono nello stesso limite. Non registrati: art. 1-bis (convenzioni di regioni ed enti locali con i consorzi di bonifica a carico dei loro bilanci, entro il 2% degli interventi; invarianza, c. 12); art. 2-ter (sanzioni da 500 a 1.000 euro per albero, proventi ai comuni, senza stima); art. 4, c. 4-bis (sanzioni per i produttori di bottiglie in plastica, senza stima); artt. 1, cc. 1-bis, 1-ter e 3-bis, 2, c. 3-bis, 3-bis, 3-ter, 4, cc. 3-bis, 4-ter e 4-quater, 4-bis, 4-ter, 5-bis, 5-ter e 5-quater (senza importi o con invarianza). Coperture: fondo speciale di parte corrente, accantonamenti MASE (artt. 2-bis, 3, cc. 1-bis e 1-ter), MEF (art. 4-quater) e Ministero della salute (art. 5, c. 6-bis). Lavori preparatori: A.C. 3133, A.S. 2098. cdm_url = CdM n. 191 del 2-10-2026, che ha approvato il DL 177. relazione_tecnica_url: RT del DL originario (A.C. 3133); RT sugli emendamenti non recuperata. Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-11-30;221",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls, URN legge:2026-11-30;221 e testo coordinato del DL 177 vigente dal 2-12-2026, atto completo): L. 30-11-2026 n. 221, titolo, 26G00243, GU n. 280 dell’1-12-2026, «Entrata in vigore del provvedimento: 02/12/2026», firma Meloni (con Pichetto Fratin); avvertenza con testo coordinato a pag. 64. Parti aggiunte con importo riscontrate: artt. 2-bis, 3, cc. 1-bis e 1-ter, 4-quater, 5, c. 4-bis registrate; compensi del Commissario e del subcommissario e 60.777 euro del c. 7 dentro il limite dell’art. 2-bis; sanzioni senza stima escluse. Correzione: titolo_breve accorciato entro 80 caratteri (limite dello schema)."
+    }
+  },
+  {
+    "id": "dl-2026-220",
+    "tipo": "decreto_legge",
+    "numero": 220,
+    "data": "2026-11-30",
+    "titoloUfficiale": "Disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonché in materia di società pubbliche.",
+    "titolo": "Infrastrutture: opere pubbliche, RFI, GNL di Bergeggi e Istituto egizio",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 279,
+      "data": "2026-11-30",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/SG"
+      }
+    },
+    "inVigoreDal": "2026-12-01",
+    "cdm": {
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-197/33070"
+    },
+    "stato": "in_conversione",
+    "conversione": null,
+    "relazioneTecnica": null,
+    "misure": [
+      {
+        "id": "dl-2026-220-m01",
+        "articolo": "art. 1, c. 3",
+        "descrizione": "Supporto del Ministero delle infrastrutture agli enti concedenti per le nuove procedure di finanza di progetto (indicazioni operative e strumenti sul portale dei contratti pubblici)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "01",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 2
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Agli oneri derivanti dal presente comma, pari a 2 milioni di euro annui a decorrere dall’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art1, c. 3: 2 mln annui a decorrere dal 2027, citazione identica (solo apostrofo tipografico); copertura fondo speciale MIT nelle note. Nessuna correzione."
+        }
+      },
+      {
+        "id": "dl-2026-220-m02",
+        "articolo": "art. 2, cc. 1, 2 e 4",
+        "descrizione": "Ministero delle infrastrutture: concorsi per 70 unità negli uffici di Milano e una nuova posizione dirigenziale generale per un ulteriore provveditorato alle opere pubbliche",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 4.652319
+          },
+          {
+            "anno": 2028,
+            "mln": 4.55579
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Agli oneri derivanti dai commi 1 e 2, pari a euro 4.652.319 per l’anno 2027 e a euro 4.555.790 annui a decorrere dall’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art2, cc. 1, 2 e 4: 4.652.319 euro 2027 e 4.555.790 annui dal 2028, citazione identica; i totali del c. 4 tornano con le voci dei cc. 1 e 2 elencate nelle note. Nessuna correzione."
+        }
+      },
+      {
+        "id": "dl-2026-220-m03",
+        "articolo": "art. 3, c. 1",
+        "descrizione": "Presidio dei Vigili del fuoco a Napoli-Astroni per la sicurezza della Tangenziale di Napoli (mezzi e dotazioni, tramite il Commissario per i Campi Flegrei)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "03",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 3
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 3.000.000 di euro per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art3, c. 1: 3.000.000 euro 2027, citazione identica; copertura (DL 121/2021) nelle note. Nessuna correzione."
+        }
+      },
+      {
+        "id": "dl-2026-220-m04",
+        "articolo": "art. 4, cc. 1 e 4",
+        "descrizione": "Incremento del fondo per la prosecuzione delle opere pubbliche (art. 7, c. 1, DL 76/2020) per l’aumento dei costi dei materiali (art. 26, cc. 6-bis-6-quater, DL 50/2022)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 300
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è incrementato di una dotazione di 300 milioni di euro per l’anno 2026, che costituisce limite massimo di spesa",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art4, cc. 1 e 4: 300 mln 2026, «limite massimo di spesa», citazione identica. Nessuna correzione."
+        }
+      },
+      {
+        "id": "dl-2026-220-m05",
+        "articolo": "art. 4, cc. 2 e 4",
+        "descrizione": "Riduzione dell’esposizione debitoria di Rete Ferroviaria Italiana verso il sistema bancario",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 700
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 700 milioni di euro per l’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art4, cc. 2 e 4: 700 mln 2026, citazione identica; il c. 4, lett. d) riduce di 700 mln il fondo art. 1, c. 519, L. 213/2023 (copertura). Nessuna correzione."
+        }
+      },
+      {
+        "id": "dl-2026-220-m06",
+        "articolo": "art. 4, cc. 3 e 4",
+        "descrizione": "Finanziamento a Rete Ferroviaria Italiana di interventi di manutenzione straordinaria già realizzati",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 300
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata in favore della medesima società la spesa di 300 milioni di euro per l’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art4, cc. 3 e 4: 300 mln 2026, citazione identica; totale cc. 1-3 di 1.300 mln nel c. 4. Nessuna correzione."
+        }
+      },
+      {
+        "id": "dl-2026-220-m07",
+        "articolo": "art. 4, c. 8",
+        "descrizione": "Contributo alla Gestione governativa della Ferrovia Circumetnea",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 1.998277
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "È autorizzata la spesa di euro 1.998.277 per l’anno 2026 in favore della Gestione governativa della Ferrovia Circumetnea",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art4, c. 8: 1.998.277 euro 2026, citazione identica. Nessuna correzione."
+        }
+      },
+      {
+        "id": "dl-2026-220-m08",
+        "articolo": "art. 6, cc. 1-4",
+        "descrizione": "Nuovo deposito di gas naturale liquefatto e Bio-GNL a Bergeggi, nell’area portuale di Vado Ligure",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 15
+          },
+          {
+            "anno": 2028,
+            "mln": 15
+          },
+          {
+            "anno": 2029,
+            "mln": 5
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa complessiva di 35 milioni di euro, in ragione di 15 milioni di euro per l’anno 2027, di 15 milioni di euro per l’anno 2028 e di 5 milioni di euro per l’anno 2029",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art6, cc. 1-4: 15 mln 2027, 15 mln 2028, 5 mln 2029, citazione identica; copertura dall’abrogazione dell’art. 1-bis DL 73/2025 e revoca sul fondo complementare come nelle note. Nessuna correzione."
+        }
+      },
+      {
+        "id": "dl-2026-220-m09",
+        "articolo": "art. 7, c. 3",
+        "descrizione": "Trattamento economico del gestore governativo dei servizi pubblici di navigazione di linea della L. 614/1957 (laghi)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 0.0774
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "è autorizzata la spesa di euro 77.400 annui a decorrere dall’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art7, c. 3: 77.400 euro annui a decorrere dal 2027, citazione identica. Nessuna correzione."
+        }
+      },
+      {
+        "id": "dl-2026-220-m10",
+        "articolo": "art. 10, c. 3",
+        "descrizione": "Incremento per il 2027 del Fondo dell’art. 1, c. 234, L. 199/2025 per il sostegno abitativo ai genitori separati o divorziati non assegnatari dell’abitazione familiare, con figli a carico",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "10",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 30
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "La dotazione del Fondo di cui all’articolo 1, comma 234, della legge 30 dicembre 2025, n. 199, è incrementata di 30 milioni di euro per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art10, c. 3: 30 mln 2027, citazione identica; il fondo è quello dell’art. 1, c. 234, L. 199/2025 (letto su Normattiva: sostegno abitativo ai genitori separati o divorziati, MIT, 20 mln annui dal 2026). Correzioni: descrizione e note allineate alla L. 199/2025."
+        }
+      },
+      {
+        "id": "dl-2026-220-m11",
+        "articolo": "art. 11, cc. 4-6",
+        "descrizione": "Istituzione dell’Istituto nazionale di ricerca egizia, ente pubblico di ricerca vigilato da MUR e MiC (25 unità di personale e personale della Fondazione Museo delle Antichità Egizie)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "01",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 6.563081
+          },
+          {
+            "anno": 2028,
+            "mln": 6.369659
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Agli oneri derivanti dall’istituzione e dal funzionamento ordinario dell’Istituto nazionale di ricerca egizia, ivi compresi gli oneri previsti ai sensi dei commi 4 e 5, pari a euro 6.563.081 per l’anno 2027 e a euro 6.369.659 annui a decorrere dall’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art11, cc. 4-6: 6.563.081 euro 2027 e 6.369.659 annui dal 2028, citazione identica; c. 5 (1.847.593 e 1.954.170) e c. 4 (500.000) compresi. «Si provvede a valere sulle risorse» del FOE è una copertura dell’onere nuovo, non una destinazione di risorse già esistenti: resta misura. Nessuna correzione."
+        }
+      }
+    ],
+    "note": "Trovato nel sommario GU n. 279 del 30-11-2026 (pagina ELI del numero, pag. 1; nessun supplemento ordinario). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/11/30/279/sg/pdf (pagg. 1-12). Deliberato nel CdM del 9 novembre 2026 (n. 197, come da premesse). Entrata in vigore il giorno successivo alla pubblicazione (art. 14; Normattiva: «Entrata in vigore del provvedimento: 01/12/2026»). Ddl di conversione A.C. 3203, presentato il 30-11-2026 e «restituito al Governo per essere ripresentato all’altro ramo» (scheda https://www.camera.it/leg19/126?leg=19&idDocumento=3203): RT non recuperata, il ddl va al Senato (senato.it risponde 202). Scadenza conversione (calcolo mio): 29-1-2027. Il comunicato del CdM n. 197 non dà importi; cita misure per il Consorzio ZAI di Verona che nel testo in GU non trovo e dice «30 marzo 2027» per la proroga AMCO, che nella GU è «31 marzo 2027» (art. 12, c. 1); non cita l’art. 2 (personale MIT), l’art. 11 (Istituto egizio) e l’art. 13. L’art. 4, c. 4 riporta il totale degli oneri dei cc. 1-3 (1.300 milioni 2026: m04, m05 e m06, registrate separatamente). Non registrati come misure: art. 2, c. 6 (compensi della struttura di supporto e del personale in avvalimento del Commissario straordinario dell’art. 9-ter DL 96/2025, entro 500.000 euro annui a valere sulle risorse del c. 3 dello stesso articolo); art. 2, c. 7 (modifiche all’art. 2-bis DL 95/2025, la proroga diventa automatica: compensazione degli effetti su fabbisogno e indebitamento di 2 milioni per ciascuno degli anni 2027-2033 sul Fondo art. 1, c. 511, L. 296/2006, senza autorizzazione di spesa); art. 3, c. 2 (gallerie A24 e A25: 42 milioni 2027, 115 milioni 2028, 185 milioni 2029 e 2030 «nell’ambito delle risorse disponibili autorizzate» dall’art. 16-bis, c. 1, DL 91/2017, risorse già esistenti); art. 5 (ENAC: quota degli oneri della continuità territoriale aerea nel 2026 «entro il limite massimo di 10 milioni di euro» sul bilancio dell’Ente, con compensazione su fabbisogno e indebitamento di 4 milioni dall’art. 1, c. 485, L. 199/2025 e 6 milioni dal fondo speciale di parte corrente: come l’art. 23 del DL 205, da decidere se è una misura); art. 7, cc. 4-6 (Commissario per le funivie di Savona prorogato al 2027: 4.430.000 euro 2027 aggiunti all’art. 94-bis, c. 7-quinquies, DL 18/2020, che per Normattiva, lett. b-bis, sono a valere sulle risorse già disponibili per le sovvenzioni della L. 1221/1952; compensazione degli effetti, 3.947.200 euro 2027, riducendo di 10 milioni il Fondo art. 3, c. 1, DL 95/2025); art. 8, c. 1 (acquisto delle quote di MOSE Engineering nei limiti di 1,2 milioni 2026 e 0,8 milioni 2027 sulle ordinarie risorse dell’Autorità per la Laguna); art. 4, cc. 5-7 (rimodulazione PNRR, anticipazioni a RFI, anello di Palermo senza nuovi oneri); artt. 1, cc. 1-2, 9, 10, cc. 1-2 e 4, 12 e 13 (senza importi). Coperture: art. 1, c. 3, art. 2, c. 4, art. 4, c. 8 e art. 7, c. 3, fondo speciale di parte corrente (accantonamento MIT); art. 3, c. 1, riduzione dell’autorizzazione art. 3, c. 1, DL 121/2021; art. 4, c. 4: fondo speciale di parte corrente (106.085.006 euro, 14 ministeri), fondo speciale di conto capitale (93.914.994 euro), Fondo per interventi strutturali di politica economica (100 milioni), fondo art. 1, c. 519, L. 213/2023 (700 milioni), autorizzazione art. 27, c. 17, DL 34/2020 (300 milioni); art. 6, c. 1, risorse dell’abrogazione dell’art. 1-bis DL 73/2025 (c. 3) e revoca delle assegnazioni sul fondo complementare (c. 4); art. 10, c. 3, riduzione dell’autorizzazione art. 1, c. 485, L. 199/2025; art. 11, c. 6, Fondo ordinario per gli enti e le istituzioni di ricerca. Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-11-30;220",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls, URN ~art1-~art14, testo vigente dal 1-12-2026): intestazione (DL 30-11-2026 n. 220, titolo, 26G00244, GU n. 279 del 30-11-2026, «Entrata in vigore del provvedimento: 01/12/2026»), premesse (deliberazione CdM del 9-11-2026), artt. 1-14 riletti per intero, firma Meloni (con Salvini, Giorgetti, Foti, Abodi, Nordio, Bernini); comunicato CdM n. 197 del 9-11-2026 aperto (proroga AMCO «30 marzo 2027» nel comunicato, 31 marzo nel testo: come nelle note). Esclusioni delle note controllate sul testo: art. 5 (ENAC, 10 mln 2026 sul bilancio dell’Ente con sola compensazione su fabbisogno e indebitamento), art. 7, cc. 4-6 e art. 8, c. 1 (risorse esistenti) trattati come l’art. 23 del DL 205; art. 3, c. 2 (risorse già autorizzate) e art. 2, cc. 6-7. Stato in_conversione. Correzione: titolo_breve accorciato entro 80 caratteri (limite dello schema)."
+    }
+  },
+  {
+    "id": "l-2026-218",
+    "tipo": "legge",
+    "numero": 218,
+    "data": "2026-11-27",
+    "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 29 settembre 2026, n. 168, recante misure urgenti in materia di giustizia, di funzionalità del Ministero dell’interno e di impianti di interesse strategico nazionale.",
+    "titolo": "Conversione DL 168/2026: messa in sicurezza del palazzo di giustizia di Locri",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 277,
+      "data": "2026-11-27",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00239/SG"
+      }
+    },
+    "inVigoreDal": "2026-11-28",
+    "cdm": {
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-190/32660"
+    },
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": {
+      "url": "https://documenti.camera.it/leg19/pdl/pdf/leg.19.pdl.camera.3121.19PDL0215860.pdf"
+    },
+    "misure": [
+      {
+        "id": "l-2026-218-m01",
+        "articolo": "all.: art. 2-quater, DL 168/2026",
+        "descrizione": "Contributo straordinario al comune di Locri per la messa in sicurezza del palazzo di giustizia",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "03",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 6
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è assegnato al comune di Locri un contributo straordinario di 6 milioni di euro per l’anno 2027, che costituisce limite massimo di spesa",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00239/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN decreto.legge:2026-09-29;168~art2quater, testo vigente dal 28-11-2026: 6 mln 2027, «limite massimo di spesa», citazione identica; copertura c. 2 nelle note. Nessuna correzione."
+        }
+      }
+    ],
+    "note": "Legge di conversione: converte il DL 29 settembre 2026, n. 168 (GU n. 226 del 29-9-2026, dl-2026-168). Trovata nel sommario GU n. 277 del 27-11-2026 (pag. 1; nessun supplemento ordinario); testo coordinato nella stessa GU (26A06291, pag. 69). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/11/27/277/sg/pdf (pagg. 1-4). In vigore dal giorno successivo alla pubblicazione (art. 1, c. 2; Normattiva: 28/11/2026). Registrata solo la misura con importo introdotta in conversione (art. 2-quater); l’importo dell’art. 1, c. 2 del DL non cambia. Altre norme aggiunte senza importo: artt. 2, c. 01, 2-bis, 2-ter, 2-quinquies, 3, cc. 1-bis e 2-bis, 4, cc. 1-bis-1-quater, 4-bis e 4-ter. Lavori preparatori: A.C. 3121, A.S. 2092. cdm_url = CdM n. 190 del 24-9-2026, che ha approvato il DL 168. relazione_tecnica_url: RT del DL originario (A.C. 3121); RT sugli emendamenti non recuperata. Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-11-27;218",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls, URN legge:2026-11-27;218 e testo coordinato del DL 168 vigente dal 28-11-2026): L. 27-11-2026 n. 218, titolo, 26G00239, GU n. 277 del 27-11-2026, «Entrata in vigore del provvedimento: 28/11/2026» (art. 1, c. 2), firma Meloni; avvertenza con testo coordinato a pag. 69. Nel testo coordinato l’unica norma aggiunta con importo è l’art. 2-quater (6 mln 2027); art. 4-ter senza importo (assunzioni già autorizzate). Nessuna correzione."
+    }
+  },
+  {
+    "id": "l-2026-219",
+    "tipo": "legge",
+    "numero": 219,
+    "data": "2026-11-27",
+    "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170, recante misure urgenti per garantire il regolare avvio dell’anno scolastico 2026/2027, per l’accompagnamento delle misure del Piano nazionale di ripresa e resilienza (PNRR) di competenza del Ministero dell’istruzione e del merito, per la promozione dell’integrazione degli studenti stranieri nell’ambito scolastico, nonché in materia di formazione superiore e ricerca.",
+    "titolo": "Conversione DL 170/2026: biblioteche, personale scolastico e tecnologie digitali",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 277,
+      "data": "2026-11-27",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/SG"
+      }
+    },
+    "inVigoreDal": "2026-11-28",
+    "cdm": {
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-190/32660"
+    },
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": null,
+    "misure": [
+      {
+        "id": "l-2026-219-m01",
+        "articolo": "all.: art. 2, c. 2-bis, DL 170/2026",
+        "descrizione": "Fondo del Ministero dell’istruzione per la sensibilizzazione degli studenti all’uso consapevole delle tecnologie digitali",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "09",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 1
+          },
+          {
+            "anno": 2027,
+            "mln": 1
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è istituito un fondo, con una dotazione di 1 milione di euro per ciascuno degli anni 2026 e 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN decreto.legge:2026-09-30;170~art2, testo vigente dal 28-11-2026: c. 2-bis, 1 mln per ciascuno degli anni 2026 e 2027, citazione identica. Nessuna correzione."
+        }
+      },
+      {
+        "id": "l-2026-219-m02",
+        "articolo": "all.: art. 4-bis, DL 170/2026",
+        "descrizione": "Incremento del fondo per le biblioteche dell’art. 3, c. 2, DL 201/2024 (acquisto di libri e pubblicazioni seriali)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "08",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 45
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è incrementato di 45 milioni di euro per l’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art4bis del DL 170, testo vigente dal 28-11-2026: 45 mln 2026, citazione identica; copertura c. 3 nelle note. Nessuna correzione."
+        }
+      },
+      {
+        "id": "l-2026-219-m03",
+        "articolo": "all.: art. 7, c. 1-bis, DL 170/2026",
+        "descrizione": "Fondo risorse decentrate del Ministero dell’istruzione rideterminato per il 2024 (24.220.893 euro) e il 2025 (21.294.343 euro)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "09",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 7.5
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Ai relativi oneri, pari a 7,5 milioni di euro per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art7 del DL 170, testo vigente dal 28-11-2026: c. 1-bis, oneri 7,5 mln 2027, citazione identica; coperture 5,5 + 2 mln nelle note. Nessuna correzione."
+        }
+      },
+      {
+        "id": "l-2026-219-m04",
+        "articolo": "all.: art. 8, c. 2, DL 170/2026",
+        "descrizione": "Incremento per il 2026 del Fondo per il miglioramento dell’offerta formativa a favore di tutto il personale scolastico",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "09",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 17.8
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è incrementato, per l’anno 2026, di 17,8 milioni di euro a favore di tutto il personale scolastico delle istituzioni scolastiche",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art8 del DL 170, testo vigente dal 28-11-2026: c. 2, 17,8 mln 2026 per tutto il personale scolastico, citazione identica; copertura fondo art. 1, c. 565, L. 207/2024. Nessuna correzione."
+        }
+      },
+      {
+        "id": "l-2026-219-m05",
+        "articolo": "all.: art. 8, c. 2-bis, DL 170/2026",
+        "descrizione": "Emolumento accessorio una tantum per i direttori dei servizi generali e amministrativi delle scuole (a.s. 2026/2027)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "09",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 4
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è incrementato, per l’anno 2026, di ulteriori 4 milioni di euro per il riconoscimento di un emolumento accessorio una tantum",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art8 del DL 170, testo vigente dal 28-11-2026: c. 2-bis, ulteriori 4 mln 2026 per i DSGA, citazione identica. Nessuna correzione."
+        }
+      }
+    ],
+    "note": "Legge di conversione: converte il DL 30 settembre 2026, n. 170 (GU n. 227 del 30-9-2026, dl-2026-170). Trovata nel sommario GU n. 277 del 27-11-2026 (pag. 4; nessun supplemento ordinario); testo coordinato nella stessa GU (26A06314, pag. 83). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/11/27/277/sg/pdf (pagg. 4-13). In vigore dal giorno successivo alla pubblicazione (art. 1, c. 2; Normattiva: 28/11/2026). Registrate solo le misure con importo introdotte in conversione. Le modifiche di importo a misure del DL sono registrate sulle misure del DL (dl-2026-170-m01: 2026 da 30 a 60 milioni; dl-2026-170-m13: da 5 a 10 milioni); i 17,8 milioni aggiunti nello stesso art. 8, c. 2 per tutto il personale scolastico sono una destinazione nuova e stanno qui (m04). Non registrati: art. 7, c. 13-undecies (incarichi dei dirigenti tecnici prorogati al 2027, «e a euro 9.100.100 per l’anno 2027» nell’art. 230-bis, c. 2, DL 34/2020, a valere sulle risorse già previste dall’art. 2, c. 3, DL 126/2019 per il concorso: risorse esistenti); artt. 2-bis, 4, c. 3-bis, 4-ter, 7, cc. 5-bis e 13-bis-13-decies, 7-bis, 7-ter, 9, cc. 2-bis e 2-ter, 14, cc. 3-bis e 3-ter (senza importi o con invarianza; 13-octies: costi dei percorsi a carico dei partecipanti). Coperture nuove: fondo speciale di parte corrente (accantonamento MIM), fondo art. 1, c. 565, L. 207/2024, fondo art. 16-ter, c. 5, D.Lgs. 59/2017, fondo art. 34-ter, c. 5, L. 196/2009 del MIM, autorizzazioni art. 1, cc. 158 e 202, L. 107/2015, art. 1, c. 717, L. 208/2015, art. 1, c. 205, L. 178/2020, art. 1, c. 792, L. 145/2018, art. 1, c. 357-bis, L. 234/2021, risorse art. 49, c. 2, DL 66/2014. Lavori preparatori: A.S. 2053, A.C. 3189 (definitiva il 26-11-2026). cdm_url = CdM n. 190 del 24-9-2026, che ha approvato il DL 170. RT: ddl presentato al Senato, non recuperata (senato.it risponde 202). Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-11-27;219",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls, URN legge:2026-11-27;219 e testo coordinato del DL 170 vigente dal 28-11-2026, atto completo): L. 27-11-2026 n. 219, titolo, 26G00242, GU n. 277 del 27-11-2026, «Entrata in vigore del provvedimento: 28/11/2026», firma Meloni (con Valditara, Bernini); avvertenza con testo coordinato a pag. 83. Tutte le parti aggiunte con importo riscontrate: artt. 2, c. 2-bis, 4-bis, 7, c. 1-bis, 8, cc. 2 e 2-bis registrate; art. 7, c. 13-undecies (9.100.100 euro 2027 a valere sulle risorse dell’art. 2, c. 3, DL 126/2019, letto sull’art. 230-bis DL 34/2020) e le coperture di artt. 7, cc. 1 e 4, e 8, cc. 1, 3 e 4 escluse a ragione. Correzione: titolo_breve accorciato entro 80 caratteri (limite dello schema)."
+    }
+  },
+  {
+    "id": "l-2026-214",
+    "tipo": "legge",
+    "numero": 214,
+    "data": "2026-11-06",
+    "titoloUfficiale": "Disposizioni in materia di cinema.",
+    "titolo": "Riforma del cinema e Agenzia per il cinema e l’audiovisivo",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 274,
+      "data": "2026-11-24",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/24/26G00230/SG"
+      }
+    },
+    "inVigoreDal": "2026-12-09",
+    "cdm": null,
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": null,
+    "misure": [
+      {
+        "id": "l-2026-214-m01",
+        "articolo": "art. 3, cc. 9-12 e 16",
+        "descrizione": "Agenzia per il cinema e l’audiovisivo: dotazione organica (fino a 197 unità), assunzioni, concorso e funzionamento",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "08",
+        "importi": [
+          {
+            "anno": 2028,
+            "mln": 6.86165
+          },
+          {
+            "anno": 2029,
+            "mln": 6.318974
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "è autorizzata la spesa di euro 6.861.650 per l’anno 2028, di cui euro 6.066.883 per le assunzioni a tempo indeterminato, euro 300.000 per le spese relative alla procedura concorsuale ed euro 494.767 per le spese di funzionamento, e la spesa di euro 6.318.974 annui a decorrere dall’anno 2029",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/24/26G00230/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-11-26 — riletto su Normattiva (URN per articolo): estremi, importi e citazione"
+        }
+      },
+      {
+        "id": "l-2026-214-m02",
+        "articolo": "art. 3, cc. 12 e 16",
+        "descrizione": "Agenzia per il cinema e l’audiovisivo: funzionamento degli organi",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "08",
+        "importi": [
+          {
+            "anno": 2028,
+            "mln": 0.294
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "È altresì autorizzata per il funzionamento degli organi la spesa di euro 294.000 annui a decorrere dall’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/24/26G00230/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-11-26 — riletto su Normattiva (URN per articolo): estremi, importi e citazione"
+        }
+      },
+      {
+        "id": "l-2026-214-m03",
+        "articolo": "art. 5, cc. 10-12",
+        "descrizione": "Commissione per la valutazione delle opere e dei progetti cinematografici e audiovisivi (venti esperti presso l’Agenzia)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "08",
+        "importi": [
+          {
+            "anno": 2028,
+            "mln": 0.63175
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Per l’attuazione del presente articolo è autorizzata una spesa pari a euro 631.750 annui a decorrere dall’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/24/26G00230/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-11-26 — riletto su Normattiva (URN per articolo): estremi, importi e citazione"
+        }
+      }
+    ],
+    "note": "Trovata nel sommario GU n. 274 del 24-11-2026 (pag. 1; nessun supplemento ordinario). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/11/24/274/sg/pdf (pagg. 1-7; note fino a pag. 19). Nessun articolo sull’entrata in vigore: vacatio ordinaria; Normattiva e pagina dell’atto in GU: «Entrata in vigore del provvedimento: 09/12/2026». Proposta di legge di iniziativa parlamentare (A.C. 2360, poi A.S. 2035), non del Governo: nessun comunicato del CdM. RT: la V Commissione della Camera l’ha chiesta il 4-8-2026 ai sensi dell’art. 17, c. 5, L. 196/2009 (scheda https://www.camera.it/leg19/126?leg=19&idDocumento=2360); RT non recuperata, il seguito al Senato non è leggibile (senato.it risponde 202). L’art. 3, c. 16 riporta il totale degli oneri dell’art. 3 («pari a euro 7.155.650 per l’anno 2028 e a euro 6.612.974 annui a decorrere dall’anno 2029»), cioè m01 più m02, registrate separatamente. L’Agenzia entra in funzione dal 1-1-2028 (art. 3, c. 17). Non registrati come misure: art. 2, c. 9 (Forum del cinema e dell’audiovisivo, invarianza); art. 3, c. 11 (risorse del MiC trasferite all’Agenzia con il personale inquadrato, senza importo); art. 3, c. 14 (esenzione da bollo e da ogni tributo per gli atti di istituzione dell’Agenzia, senza importo); art. 4 (delega di riordino degli incentivi, senza nuovi o maggiori oneri, c. 5); art. 5, c. 10 (compenso di 29.000 euro lordi annui per componente della Commissione, a valere sul Fondo cinema); art. 6 (delega sull’indennità di discontinuità e sugli ammortizzatori dello spettacolo, finanziata anche con l’aumento dei contributi del c. 4, senza importo). Coperture: art. 3, c. 16, fondo speciale di parte corrente, accantonamento del Ministero della cultura; art. 5, c. 12, riduzione delle autorizzazioni di spesa dell’art. 26, c. 2-bis (451.250 euro) e dell’art. 27, c. 2-ter (180.500 euro), L. 220/2016. Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-11-06;214",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-11-26 — riletto su Normattiva (URN per articolo): estremi, importi e citazione"
+    }
+  },
+  {
+    "id": "dl-2026-205",
+    "tipo": "decreto_legge",
+    "numero": 205,
+    "data": "2026-11-11",
+    "titoloUfficiale": "Piano straordinario per i Campi Flegrei nonché ulteriori disposizioni urgenti di protezione civile.",
+    "titolo": "Piano straordinario per i Campi Flegrei e protezione civile",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 263,
+      "data": "2026-11-11",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00225/SG"
+      }
+    },
+    "inVigoreDal": "2026-11-12",
+    "cdm": {
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-192/32836"
+    },
+    "stato": "in_conversione",
+    "conversione": null,
+    "relazioneTecnica": null,
+    "misure": [
+      {
+        "id": "dl-2026-205-m01",
+        "articolo": "art. 2, c. 7",
+        "descrizione": "Struttura di supporto del Commissario straordinario per gli interventi nell’area dei Campi Flegrei (fino a 93 unità di personale), fino al 2036",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "06",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 1.730303
+          },
+          {
+            "anno": 2027,
+            "mln": 10.333555
+          },
+          {
+            "anno": 2028,
+            "mln": 10.883891
+          },
+          {
+            "anno": 2029,
+            "mln": 10.883891
+          },
+          {
+            "anno": 2030,
+            "mln": 10.883891
+          },
+          {
+            "anno": 2031,
+            "mln": 10.883891
+          },
+          {
+            "anno": 2032,
+            "mln": 10.883891
+          },
+          {
+            "anno": 2033,
+            "mln": 10.883891
+          },
+          {
+            "anno": 2034,
+            "mln": 10.883891
+          },
+          {
+            "anno": 2035,
+            "mln": 10.883891
+          },
+          {
+            "anno": 2036,
+            "mln": 10.883891
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal presente articolo, quantificati nel limite massimo di euro 1.730.303 per l’anno 2026, di euro 10.333.555 per l’anno 2027 e di euro 10.883.891 per ciascuno degli anni dal 2028 al 2036",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00225/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-11-13 — Normattiva (URN ~art2), art. 2, c. 7: «nel limite massimo» di 1.730.303 euro 2026, 10.333.555 euro 2027, 10.883.891 euro annui 2028-2036; importi, citazione, spesa e tetto coincidono."
+        }
+      },
+      {
+        "id": "dl-2026-205-m02",
+        "articolo": "art. 3, c. 5",
+        "descrizione": "Esperti (fino a sette) e due vicecommissari del Commissario straordinario per i Campi Flegrei",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "06",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.091667
+          },
+          {
+            "anno": 2027,
+            "mln": 0.55
+          },
+          {
+            "anno": 2028,
+            "mln": 0.55
+          },
+          {
+            "anno": 2029,
+            "mln": 0.55
+          },
+          {
+            "anno": 2030,
+            "mln": 0.55
+          },
+          {
+            "anno": 2031,
+            "mln": 0.55
+          },
+          {
+            "anno": 2032,
+            "mln": 0.55
+          },
+          {
+            "anno": 2033,
+            "mln": 0.55
+          },
+          {
+            "anno": 2034,
+            "mln": 0.55
+          },
+          {
+            "anno": 2035,
+            "mln": 0.55
+          },
+          {
+            "anno": 2036,
+            "mln": 0.55
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal presente articolo, quantificati nel limite massimo di euro 91.667 per l’anno 2026 e nel limite massimo di euro 550.000 per ciascuno degli anni dal 2027 al 2036",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00225/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-11-13 — Normattiva (URN ~art3), art. 3, c. 5: «nel limite massimo» di 91.667 euro 2026 e 550.000 euro annui 2027-2036; importi, citazione, spesa e tetto coincidono."
+        }
+      },
+      {
+        "id": "dl-2026-205-m03",
+        "articolo": "art. 4, c. 1",
+        "descrizione": "Personale della struttura temporanea di supporto del Dipartimento della protezione civile (bradisismo) che resta al Dipartimento: contingente in comando o fuori ruolo aumentato fino al 2036",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "06",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 1.13438
+          },
+          {
+            "anno": 2028,
+            "mln": 1.20132
+          },
+          {
+            "anno": 2029,
+            "mln": 1.20132
+          },
+          {
+            "anno": 2030,
+            "mln": 1.20132
+          },
+          {
+            "anno": 2031,
+            "mln": 1.20132
+          },
+          {
+            "anno": 2032,
+            "mln": 1.20132
+          },
+          {
+            "anno": 2033,
+            "mln": 1.20132
+          },
+          {
+            "anno": 2034,
+            "mln": 1.20132
+          },
+          {
+            "anno": 2035,
+            "mln": 1.20132
+          },
+          {
+            "anno": 2036,
+            "mln": 1.20132
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri pari a euro 1.134.380 per l’anno 2027 e a euro 1.201.320 per ciascuno degli anni dal 2028 al 2036, si provvede mediante corrispondente riduzione del Fondo per esigenze indifferibili",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00225/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-11-13 — Normattiva (URN ~art4), art. 4, c. 1, ultimo periodo: oneri «pari a» 1.134.380 euro 2027 e 1.201.320 euro annui 2028-2036 (contingente aumentato sino al 31-12-2036); importi e citazione coincidono; tetto coerente con i precedenti «pari a» già confermati."
+        }
+      },
+      {
+        "id": "dl-2026-205-m04",
+        "articolo": "art. 5, c. 1, lett. a)",
+        "descrizione": "Fondo per la riduzione della vulnerabilità sismica, la riparazione e la riqualificazione sismica del patrimonio edilizio privato nell’area dei Campi Flegrei",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "06",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 50
+          },
+          {
+            "anno": 2028,
+            "mln": 50
+          },
+          {
+            "anno": 2029,
+            "mln": 50
+          },
+          {
+            "anno": 2030,
+            "mln": 50
+          },
+          {
+            "anno": 2031,
+            "mln": 50
+          },
+          {
+            "anno": 2032,
+            "mln": 50
+          },
+          {
+            "anno": 2033,
+            "mln": 50
+          },
+          {
+            "anno": 2034,
+            "mln": 50
+          },
+          {
+            "anno": 2035,
+            "mln": 50
+          },
+          {
+            "anno": 2036,
+            "mln": 50
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "un fondo per interventi di riduzione della vulnerabilità sismica, riparazione e riqualificazione sismica del patrimonio edilizio privato per la zona di intervento di cui all’articolo 1, comma 5, ai sensi di quanto previsto dal comma 6, con una dotazione di 50 milioni di euro per ciascuno degli anni dal 2027 al 2036",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00225/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-11-13 — Normattiva (URN ~art5), art. 5, c. 1, lett. a): dotazione di 50 milioni annui 2027-2036 (c. 9 e art. 8, c. 2: 100 milioni annui per i due fondi); importi, citazione, spesa e tetto coincidono. Il fondo è la misura, la riduzione dei fondi per la ricostruzione è copertura."
+        }
+      },
+      {
+        "id": "dl-2026-205-m05",
+        "articolo": "art. 5, c. 1, lett. b)",
+        "descrizione": "Fondo per la riduzione della vulnerabilità sismica e la riqualificazione del patrimonio edilizio pubblico, delle infrastrutture e dei servizi pubblici dei Campi Flegrei",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "06",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 50
+          },
+          {
+            "anno": 2028,
+            "mln": 50
+          },
+          {
+            "anno": 2029,
+            "mln": 50
+          },
+          {
+            "anno": 2030,
+            "mln": 50
+          },
+          {
+            "anno": 2031,
+            "mln": 50
+          },
+          {
+            "anno": 2032,
+            "mln": 50
+          },
+          {
+            "anno": 2033,
+            "mln": 50
+          },
+          {
+            "anno": 2034,
+            "mln": 50
+          },
+          {
+            "anno": 2035,
+            "mln": 50
+          },
+          {
+            "anno": 2036,
+            "mln": 50
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "patrimonio edilizio pubblico, delle infrastrutture e dei servizi pubblici per la zona di intervento di cui all’articolo 1, comma 5, ai sensi di quanto previsto dal comma 7, con una dotazione di 50 milioni di euro per ciascuno degli anni dal 2027 al 2036",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00225/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-11-13 — Normattiva (URN ~art5), art. 5, c. 1, lett. b): dotazione di 50 milioni annui 2027-2036; importi, citazione (parte finale della lettera) spesa e tetto coincidono."
+        }
+      },
+      {
+        "id": "dl-2026-205-m06",
+        "articolo": "art. 15, c. 1, lett. c) (art. 13-ter, cc. 1 e 3, DL 144/2026)",
+        "descrizione": "Delocalizzazione degli edifici di edilizia residenziale pubblica dell’ACER in via Coste d’Agnano Solfatara a Pozzuoli, sgomberati per inagibilità",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "06",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 10
+          },
+          {
+            "anno": 2028,
+            "mln": 10
+          },
+          {
+            "anno": 2029,
+            "mln": 10.078
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di euro 10 milioni per ciascuno degli anni 2027 e 2028 e 10,078 milioni di euro per l’anno 2029",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00225/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-11-13 — Normattiva (URN ~art15), art. 15, c. 1, lett. c), art. 13-ter, cc. 1 e 3 inserito nel DL 144/2026: «è autorizzata la spesa» di 10 milioni 2027, 10 milioni 2028, 10,078 milioni 2029; importi, citazione, spesa e tetto coincidono."
+        }
+      },
+      {
+        "id": "dl-2026-205-m07",
+        "articolo": "art. 20, cc. 1 e 4",
+        "descrizione": "Ripristino e riduzione della vulnerabilità sismica di chiese ed edifici di culto danneggiati dal bradisismo nell’area dei Campi Flegrei",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "08",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 5
+          },
+          {
+            "anno": 2028,
+            "mln": 5
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 5 milioni di euro annui per ciascuno degli anni 2027 e 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00225/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-11-13 — Normattiva (URN ~art20), art. 20, cc. 1 e 4: «è autorizzata la spesa di 5 milioni di euro annui» 2027 e 2028; importi, citazione, spesa e tetto coincidono."
+        }
+      },
+      {
+        "id": "dl-2026-205-m08",
+        "articolo": "art. 25, cc. 1-2",
+        "descrizione": "Proroga al 31-12-2027 del Commissario straordinario per i materiali acquisiti durante l’emergenza Covid-19 (art. 4, c. 3, DL 144/2026)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "07",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 0.03
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal comma 1, pari a 30.000 euro per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00225/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-11-13 — Normattiva (URN ~art25), art. 25, c. 2: oneri del c. 1 (proroga al 31-12-2027) «pari a 30.000 euro per l’anno 2027»; importo e citazione coincidono; tetto coerente con dl-2026-144-m04."
+        }
+      }
+    ],
+    "note": "Trovato nel sommario GU n. 263 dell’11-11-2026 (pagina ELI del numero, pag. 71). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/11/11/263/sg/pdf (pagg. 71-89). Deliberato nei CdM del 13 ottobre (n. 192) e del 5 novembre 2026 (come da premesse; il comunicato del CdM n. 196 non lo cita). Entrata in vigore il giorno successivo alla pubblicazione (art. 28; Normattiva e pagina dell’atto in GU: 12-11-2026). Ddl di conversione e RT non trovati: alla Camera l’ultimo progetto registrato al 13-11-2026 è l’A.C. 3176 del 4-11, quindi il ddl è presumibilmente al Senato (senato.it non risponde alle GET semplici). Scadenza conversione (calcolo mio): 10-1-2027. Le cifre del comunicato del CdM n. 192 (due fondi da 50 milioni annui per dieci anni, 10, 10 e 10,078 milioni per l’ERP di Pozzuoli, 5 milioni per il 2027 e il 2028 per gli edifici di culto, contributo fino a 30.000 euro per unità immobiliare) coincidono con la GU; il comunicato non cita l’art. 27. L’art. 8, c. 1 riporta il totale degli oneri degli artt. 2 e 3 (m01 e m02, registrati separatamente). Non registrati come misure: art. 1, c. 7 (rimborsi del Commissario fino a 25.000 euro annui, dentro i limiti dell’art. 8); art. 3, c. 1 (compenso degli esperti, dentro il limite del c. 5); art. 12, c. 3 e art. 15 (art. 13-bis, c. 10, DL 144/2026: contributi esclusi dal reddito IRPEF, senza importo); art. 15 (art. 13-bis DL 144/2026: contributo di pronto ripristino fino a 30.000 euro per unità immobiliare, nei limiti di risorse già stanziate); art. 16 (contributo per la vulnerabilità sismica al 100% per redditi sotto 28.000 euro, senza importo, nei limiti delle risorse esistenti); art. 21 (sospensione di versamenti tributari e contributivi e delle rate dei mutui, senza importo); art. 23 (proroga al 31-3-2027 della gestione commissariale per le alluvioni 2023-2024, nel limite di 1.143.817 e di 2.565.343 euro per il 2027 a valere sulla contabilità speciale del Commissario, con compensazione degli effetti su fabbisogno e indebitamento di 3.709.160 euro per il 2027 sul Fondo art. 1, c. 511, L. 296/2006: risorse già esistenti); art. 24 (strutture d’emergenza del sisma 2016, nei limiti di 38.452.000 euro trasferiti da contabilità speciali esistenti); art. 26 (Niscemi, fino a 2 milioni nell’ambito delle risorse già assegnate); art. 27, c. 1 (Bagnoli-Coroglio: l’autorizzazione dell’art. 14, c. 2, DL 60/2024 passa da «100 milioni di euro per l’anno 2026, 200 milioni di euro per l’anno 2027 e 400 milioni di euro per ciascuno degli anni 2028 e 2029» a «200 milioni di euro per l’anno 2026 e 300 milioni di euro per ciascuno degli anni 2027, 2028 e 2029», senza copertura nel decreto: spesa spostata fra gli anni con totale invariato, calcolo mio, da decidere se è una misura). Coperture: Fondo per esigenze indifferibili art. 1, c. 200, L. 190/2014 (artt. 2-4); Fondo per la ricostruzione art. 6, c. 1, L. 40/2025 per il 2027-2029 e fondo art. 1, c. 644, L. 207/2024 per il 2030-2036 (fondi dell’art. 5); autorizzazione art. 1, c. 140, L. 232/2016, quota Casa Italia (art. 15, per l’art. 13-ter DL 144/2026, e art. 20); Fondo di parte corrente art. 34-ter, c. 5, L. 196/2009 del Ministero della salute (art. 25).",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-11-13 — Normattiva (URN decreto.legge:2026-11-11;205, artt. 1-28) e pagina ELI GU 26G00225/SG: DL 11-11-2026 n. 205, titolo coincide, GU SG n. 263 dell’11-11-2026, entrata in vigore 12-11-2026 (art. 28), firme Meloni e Musumeci, premesse con CdM del 13 ottobre e 5 novembre 2026; in conversione. Letti tutti gli articoli: nessun altro importo con onere proprio oltre m01-m08 (art. 23 e 27 come da note)."
+    }
+  },
+  {
+    "id": "l-2026-204",
+    "tipo": "legge",
+    "numero": 204,
+    "data": "2026-10-29",
+    "titoloUfficiale": "Ratifica ed esecuzione dei Trattati di estradizione, trasferimento delle persone condannate e assistenza giudiziaria in materia penale tra la Repubblica italiana e la Repubblica Socialista del Vietnam, fatti a Roma il 18 e il 26 luglio 2023.",
+    "titolo": "Trattati con il Vietnam su estradizione, condannati e assistenza giudiziaria",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 263,
+      "data": "2026-11-11",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00220/SG"
+      }
+    },
+    "inVigoreDal": "2026-11-12",
+    "cdm": null,
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": null,
+    "misure": [
+      {
+        "id": "l-2026-204-m01",
+        "articolo": "art. 3, c. 1",
+        "descrizione": "Oneri degli artt. 17 e 19 del Trattato di estradizione Italia-Vietnam",
+        "natura": "spesa",
+        "tipoOnere": "stima",
+        "cofog": "03",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.031028
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Gli oneri derivanti dalle spese di cui agli articoli 17 e 19 del Trattato di cui all’articolo 1, comma 1, lettera a), della presente legge sono valutati in euro 31.028 annui a decorrere dall’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00220/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-11-13 — Normattiva (URN legge:2026-10-29;204~art3), art. 3, c. 1: «valutati in euro 31.028 annui a decorrere dall’anno 2026»; importo, a decorrere, citazione, spesa e stima coincidono."
+        }
+      },
+      {
+        "id": "l-2026-204-m02",
+        "articolo": "art. 3, c. 2",
+        "descrizione": "Oneri degli artt. 8 e 18 del Trattato sul trasferimento delle persone condannate Italia-Vietnam",
+        "natura": "spesa",
+        "tipoOnere": "stima",
+        "cofog": "03",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.021028
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Gli oneri derivanti dalle spese di cui agli articoli 8 e 18 del Trattato di cui all’articolo 1, comma 1, lettera b), della presente legge sono valutati in euro 21.028 annui a decorrere dall’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00220/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-11-13 — Normattiva (URN legge:2026-10-29;204~art3), art. 3, c. 2: «valutati in euro 21.028 annui a decorrere dall’anno 2026»; importo, a decorrere, citazione, spesa e stima coincidono."
+        }
+      },
+      {
+        "id": "l-2026-204-m03",
+        "articolo": "art. 3, c. 3",
+        "descrizione": "Oneri degli artt. 11, 12, 13, 15 e 20, par. 1, del Trattato di assistenza giudiziaria in materia penale Italia-Vietnam",
+        "natura": "spesa",
+        "tipoOnere": "stima",
+        "cofog": "03",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.073355
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Gli oneri derivanti dalle spese di cui agli articoli 11, 12, 13, 15 e 20, paragrafo 1, del Trattato di cui all’articolo 1, comma 1, lettera c), della presente legge sono valutati in euro 73.355 annui a decorrere dall’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00220/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-11-13 — Normattiva (URN legge:2026-10-29;204~art3), art. 3, c. 3: «valutati in euro 73.355 annui a decorrere dall’anno 2026»; importo, a decorrere, citazione, spesa e stima coincidono."
+        }
+      }
+    ],
+    "note": "Trovata nel sommario GU n. 263 dell’11-11-2026 (pag. 1; i testi dei Trattati sono nell’allegato, pagg. 2-70). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/11/11/263/sg/pdf (pag. 1). Entra in vigore il giorno successivo alla pubblicazione (art. 4; Normattiva e pagina dell’atto in GU: 12-11-2026). Disegno di legge del Governo (A.S. 1880, Ministro Tajani, presentato il 22-4-2026; poi A.C. 2958): RT non recuperata (atto presentato al Senato), comunicato CdM di approvazione del ddl non cercato. L’art. 3, c. 4 riporta il totale degli oneri dei cc. 1-3 (registrati separatamente come m01-m03); c. 5: per il resto invarianza. Copertura (art. 3, c. 4): fondo speciale di parte corrente, accantonamento MAECI.",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-11-13 — Normattiva (URN legge:2026-10-29;204, artt. 1-4) e pagina ELI GU 26G00220/SG: L. 29-10-2026 n. 204, titolo coincide, GU SG n. 263 dell’11-11-2026, entrata in vigore 12-11-2026 (art. 4), firme Meloni e Tajani; in vigore. Art. 3: tre oneri valutati (cc. 1-3), totale 125.411 euro annui al c. 4 non registrato come misura."
+    }
+  },
+  {
     "id": "dl-2026-193",
     "tipo": "decreto_legge",
     "numero": 193,
@@ -676,8 +2005,13 @@
     "cdm": {
       "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-191/32740"
     },
-    "stato": "in_conversione",
-    "conversione": null,
+    "stato": "convertito",
+    "conversione": {
+      "estremi": "L. 30 novembre 2026, n. 221 (GU n. 280 dell’1-12-2026)",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/SG"
+      }
+    },
     "relazioneTecnica": {
       "url": "https://documenti.camera.it/leg19/pdl/pdf/leg.19.pdl.camera.3133.19PDL0217500.pdf"
     },
@@ -716,16 +2050,72 @@
           {
             "anno": 2027,
             "mln": 11
+          },
+          {
+            "anno": 2028,
+            "mln": 11
+          },
+          {
+            "anno": 2029,
+            "mln": 11
+          },
+          {
+            "anno": 2030,
+            "mln": 11
+          },
+          {
+            "anno": 2031,
+            "mln": 11
+          },
+          {
+            "anno": 2032,
+            "mln": 11
+          },
+          {
+            "anno": 2033,
+            "mln": 11
+          },
+          {
+            "anno": 2034,
+            "mln": 11
+          },
+          {
+            "anno": 2035,
+            "mln": 11
+          },
+          {
+            "anno": 2036,
+            "mln": 11
+          },
+          {
+            "anno": 2037,
+            "mln": 11
+          },
+          {
+            "anno": 2038,
+            "mln": 11
+          },
+          {
+            "anno": 2039,
+            "mln": 11
+          },
+          {
+            "anno": 2040,
+            "mln": 11
+          },
+          {
+            "anno": 2041,
+            "mln": 11
           }
         ],
-        "continuaDopo": true,
-        "citazione": "con una dotazione di 11 milioni di euro annui a decorrere dall’anno 2027",
+        "continuaDopo": false,
+        "citazione": "con una dotazione di 11 milioni di euro per ciascuno degli anni dal 2027 al 2041",
         "fonte": {
-          "url": "http://www.gazzettaufficiale.it/eli/id/2026/10/08/26G00199/SG"
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06351/SG"
         },
         "verifica": {
           "livello": "V1",
-          "dettaglio": "V1✓ verificatore 2026-10-28 — art. 2, cc. 1 e 4 su Normattiva; 11 mln annui a decorrere dal 2027, citazione identica. Correzioni: aggiunta colonna a_decorrere = si."
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN decreto.legge:2026-10-08;177~art2, testo vigente dal 2-12-2026: cc. 1 e 4, 11 mln per ciascuno degli anni dal 2027 al 2041 (15 annualità), citazione identica, a_decorrere vuoto corretto. Correzioni: tolta dalle note la frase rimasta dal testo originario sull’importo a decorrere. | precedente: V1✓ verificatore 2026-10-28 — art. 2, cc. 1 e 4 su Normattiva; 11 mln annui a decorrere dal 2027, citazione identica. Correzioni: aggiunta colonna a_decorrere = si."
         }
       },
       {
@@ -803,10 +2193,10 @@
         }
       }
     ],
-    "note": "Trovato nel sommario GU n. 234 (pagina ELI del numero). Testo letto dal PDF del numero https://www.gazzettaufficiale.it/eli/gu/2026/10/08/234/sg/pdf. Deliberato nel CdM del 2 ottobre 2026 (n. 191, come da premesse). Ddl di conversione A.C. 3133 (presentato 8-10-2026); RT con verifica RGS positiva nel PDF A.C. 3133. Scadenza conversione: 60 giorni dalla pubblicazione (7-12-2026, calcolo mio, da confermare). Non registrati come misure: art. 1, c. 1, lett. b) (costi dei rimborsi dei diritti di istruttoria coperti «nel limite di 5 milioni di euro annui, a valere sui proventi delle tariffe») e art. 5, c. 3 (destinazione fino a 200 milioni di risorse già disponibili del fondo art. 1, c. 875, L. 207/2024). Coperture: fondi speciali di conto capitale e di parte corrente (accantonamenti MASE e MEF) e Fondo art. 1, c. 200, L. 190/2014. | Verificatore: scadenza conversione 7-12-2026 confermata (GU 8-10 + 60 giorni). Esclusioni di art. 1, c. 1, lett. b) e art. 5, c. 3 condivise (proventi tariffari / risorse già esistenti).",
+    "note": "Trovato nel sommario GU n. 234 (pagina ELI del numero). Testo letto dal PDF del numero https://www.gazzettaufficiale.it/eli/gu/2026/10/08/234/sg/pdf. Deliberato nel CdM del 2 ottobre 2026 (n. 191, come da premesse). Ddl di conversione A.C. 3133 (presentato 8-10-2026); RT con verifica RGS positiva nel PDF A.C. 3133. Scadenza conversione: 60 giorni dalla pubblicazione (7-12-2026, calcolo mio, da confermare). Non registrati come misure: art. 1, c. 1, lett. b) (costi dei rimborsi dei diritti di istruttoria coperti «nel limite di 5 milioni di euro annui, a valere sui proventi delle tariffe») e art. 5, c. 3 (destinazione fino a 200 milioni di risorse già disponibili del fondo art. 1, c. 875, L. 207/2024). Coperture: fondi speciali di conto capitale e di parte corrente (accantonamenti MASE e MEF) e Fondo art. 1, c. 200, L. 190/2014. | Verificatore: scadenza conversione 7-12-2026 confermata (GU 8-10 + 60 giorni). Esclusioni di art. 1, c. 1, lett. b) e art. 5, c. 3 condivise (proventi tariffari / risorse già esistenti). | Routine 2026-12-04: convertito con modificazioni dalla L. 30-11-2026 n. 221 (GU n. 280 dell’1-12-2026, a sei giorni dalla scadenza; in vigore dal 2-12-2026 per l’art. 1, c. 2 e per Normattiva), testo coordinato nella stessa GU (26A06351, pag. 64), letti dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/12/01/280/sg/pdf. Importo cambiato: m02 (art. 2, cc. 1 e 4: il fondo passa da 11 milioni «annui a decorrere dall’anno 2027» a 11 milioni «per ciascuno degli anni dal 2027 al 2041»). Importi invariati, con modifiche solo formali: m01 (art. 1, c. 2: «una spesa» diventa «la spesa»), m03 (art. 5, c. 4: «di 10 milioni di euro per l’anno 2026, di 10,9 milioni di euro per l’anno 2027 e di 9,7 milioni di euro per ciascuno degli anni 2028, 2029 e 2030»); m04 invariata. Misure con importo aggiunte in conversione (artt. 2-bis, 3, cc. 1-bis e 1-ter, 4-quater, 5, c. 4-bis) registrate nell’atto l-2026-221. Lavori preparatori: A.C. 3133, A.S. 2098.",
     "verifica": {
       "livello": "V1",
-      "dettaglio": "V1✓ verificatore 2026-10-28 — Normattiva (GET uri-res/N2Ls, URN ~artN, testo vigente): intestazione (DL 8-10-2026 n. 177, titolo, GU n. 234 dell'8-10-2026, in vigore dal 9-10-2026), premesse (CdM del 2-10-2026), artt. 1-6 riletti per intero, firma Meloni; gu_url, cdm_url (comunicato CdM n. 191 del 2-10-2026) e RT (A.C. 3133, presentato l'8-10-2026, verifica RGS «Positivo») aperti. Stato in_conversione (scade 7-12-2026). Nessuna correzione. | in_vigore_dal letta su Normattiva («Entrata in vigore del provvedimento») il 2026-10-28"
+      "dettaglio": "V1✓ verificatore 2026-10-28 — Normattiva (GET uri-res/N2Ls, URN ~artN, testo vigente): intestazione (DL 8-10-2026 n. 177, titolo, GU n. 234 dell'8-10-2026, in vigore dal 9-10-2026), premesse (CdM del 2-10-2026), artt. 1-6 riletti per intero, firma Meloni; gu_url, cdm_url (comunicato CdM n. 191 del 2-10-2026) e RT (A.C. 3133, presentato l'8-10-2026, verifica RGS «Positivo») aperti. Stato in_conversione (scade 7-12-2026). Nessuna correzione. | in_vigore_dal letta su Normattiva («Entrata in vigore del provvedimento») il 2026-10-28 | V1✓ verificatore 2026-12-04 — conversione: Normattiva (GET uri-res/N2Ls, URN legge:2026-11-30;221): L. 30-11-2026 n. 221, GU n. 280 dell’1-12-2026, 26G00243 come conversione_url; testo coordinato vigente dal 2-12-2026 (pagina ELI 26A06351 aperta): art. 2, cc. 1 e 4 a 11 mln «per ciascuno degli anni dal 2027 al 2041». Stato convertito confermato."
     }
   },
   {
@@ -1077,8 +2467,13 @@
     "cdm": {
       "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-190/32660"
     },
-    "stato": "in_conversione",
-    "conversione": null,
+    "stato": "convertito",
+    "conversione": {
+      "estremi": "L. 27 novembre 2026, n. 219 (GU n. 277 del 27-11-2026)",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00242/SG"
+      }
+    },
     "relazioneTecnica": null,
     "misure": [
       {
@@ -1091,7 +2486,7 @@
         "importi": [
           {
             "anno": 2026,
-            "mln": 30
+            "mln": 60
           },
           {
             "anno": 2027,
@@ -1099,13 +2494,13 @@
           }
         ],
         "continuaDopo": false,
-        "citazione": "è incrementato di 30 milioni di euro per l’anno 2026 e di 40 milioni di euro per l’anno 2027",
+        "citazione": "è incrementato di 60 milioni di euro per l’anno 2026 e di 40 milioni di euro per l’anno 2027",
         "fonte": {
-          "url": "http://www.gazzettaufficiale.it/eli/id/2026/09/30/26G00190/SG"
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/27/26A06314/SG"
         },
         "verifica": {
           "livello": "V1",
-          "dettaglio": "V1✓ verificatore 2026-10-29 — Normattiva (GET uri-res/N2Ls, URN ~art2, testo vigente dal 1-10-2026); art. 2, c. 1: 30 mln 2026 e 40 mln 2027, citazione identica; la quota coperta con il c. 2 è copertura, non misura. Nessuna correzione."
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN decreto.legge:2026-09-30;170~art2, testo vigente dal 28-11-2026: c. 1, 60 mln 2026 e 40 mln 2027, citazione identica; coperture del testo coordinato come nelle note. Nessuna correzione. | precedente: V1✓ verificatore 2026-10-29 — Normattiva (GET uri-res/N2Ls, URN ~art2, testo vigente dal 1-10-2026); art. 2, c. 1: 30 mln 2026 e 40 mln 2027, citazione identica; la quota coperta con il c. 2 è copertura, non misura. Nessuna correzione."
         }
       },
       {
@@ -1404,17 +2799,17 @@
         "importi": [
           {
             "anno": 2026,
-            "mln": 5
+            "mln": 10
           }
         ],
         "continuaDopo": false,
-        "citazione": "è incrementato, per l’anno 2026, di 5 milioni di euro",
+        "citazione": "nonché di 10 milioni di euro, al fine di remunerare lo svolgimento di prestazioni di lavoro straordinario rese dal personale delle istituzioni scolastiche",
         "fonte": {
-          "url": "http://www.gazzettaufficiale.it/eli/id/2026/09/30/26G00190/SG"
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/27/26A06314/SG"
         },
         "verifica": {
           "livello": "V1",
-          "dettaglio": "V1✓ verificatore 2026-10-29 — Normattiva (GET uri-res/N2Ls, URN ~art8, testo vigente dal 1-10-2026); art. 8, c. 2: 5 mln per l'anno 2026, citazione identica. Nessuna correzione."
+          "dettaglio": "V1✓ verificatore 2026-12-04 — Normattiva (GET uri-res/N2Ls) URN ~art8 del DL 170, testo vigente dal 28-11-2026: c. 2, 10 mln 2026 per lo straordinario, citazione identica; coperture 5 + 2,6 + 2,4 mln come nelle note. Nessuna correzione. | precedente: V1✓ verificatore 2026-10-29 — Normattiva (GET uri-res/N2Ls, URN ~art8, testo vigente dal 1-10-2026); art. 8, c. 2: 5 mln per l'anno 2026, citazione identica. Nessuna correzione."
         }
       },
       {
@@ -1560,10 +2955,10 @@
         }
       }
     ],
-    "note": "Recupero all'indietro: trovato nel sommario GU n. 227. Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/09/30/227/sg/pdf. Deliberato nel CdM del 24 settembre 2026 (n. 190). Ddl di conversione A.S. 2053 (dal dossier https://documenti.camera.it/leg19/dossier/Pdf/D26170.pdf): RT non recuperata perché senato.it risponde 202 senza contenuto alle GET. Legge di conversione non uscita in GU al 29-10-2026; scadenza conversione (calcolo mio): 29-11-2026. Quasi tutte le misure sono coperte riducendo altri fondi dell'istruzione (art. 1, cc. 158 e 202, L. 107/2015; art. 1, c. 717, L. 208/2015; art. 1, c. 205, L. 178/2020; art. 1, cc. 233 e 518, L. 199/2025; fondo art. 16-ter, c. 5, Dlgs 59/2017; autorizzazione L. 848/1957; Fondo art. 1, c. 200, L. 190/2014) o con il fondo speciale (accantonamenti MIM e MUR). Non registrati come misure: art. 2, c. 2 (l'autorizzazione dell'art. 7 L. 131/2025 non opera nel 2026-2027: 20 milioni l'anno usati come copertura dell'art. 2, c. 1); art. 4, c. 2 (fondo art. 1, c. 518, L. 199/2025 di 20 milioni annui spostato al MIM e fatto partire dal 2027: la quota 2026 copre l'art. 4, c. 1); art. 10, c. 1 (riduzioni degli importi 2027 della Struttura di missione PNRR, usate come copertura per 1.293.420 euro); art. 3, c. 3 (una tantum del 10% per la formazione incentivata, senza importo); art. 11, c. 2 (quota fino al 2% di risorse esistenti); art. 14, c. 3 (50 milioni annui già destinati al personale tecnico-amministrativo delle università, solo cambio di destinazione); artt. 1, 6, 9, cc. 1-2, 12 e 13, cc. 1-3 e 5-7 (senza importi o con invarianza). Il comunicato CdM cita solo i 3 milioni annui per l'educazione al rispetto, i 20 milioni annui del fondo libri dal 2027 e i 9,5 milioni per Horizon Europe e Piano Mattei: coerenti con la GU.",
+    "note": "Recupero all'indietro: trovato nel sommario GU n. 227. Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/09/30/227/sg/pdf. Deliberato nel CdM del 24 settembre 2026 (n. 190). Ddl di conversione A.S. 2053 (dal dossier https://documenti.camera.it/leg19/dossier/Pdf/D26170.pdf): RT non recuperata perché senato.it risponde 202 senza contenuto alle GET. Legge di conversione non uscita in GU al 29-10-2026; scadenza conversione (calcolo mio): 29-11-2026. Quasi tutte le misure sono coperte riducendo altri fondi dell'istruzione (art. 1, cc. 158 e 202, L. 107/2015; art. 1, c. 717, L. 208/2015; art. 1, c. 205, L. 178/2020; art. 1, cc. 233 e 518, L. 199/2025; fondo art. 16-ter, c. 5, Dlgs 59/2017; autorizzazione L. 848/1957; Fondo art. 1, c. 200, L. 190/2014) o con il fondo speciale (accantonamenti MIM e MUR). Non registrati come misure: art. 2, c. 2 (l'autorizzazione dell'art. 7 L. 131/2025 non opera nel 2026-2027: 20 milioni l'anno usati come copertura dell'art. 2, c. 1); art. 4, c. 2 (fondo art. 1, c. 518, L. 199/2025 di 20 milioni annui spostato al MIM e fatto partire dal 2027: la quota 2026 copre l'art. 4, c. 1); art. 10, c. 1 (riduzioni degli importi 2027 della Struttura di missione PNRR, usate come copertura per 1.293.420 euro); art. 3, c. 3 (una tantum del 10% per la formazione incentivata, senza importo); art. 11, c. 2 (quota fino al 2% di risorse esistenti); art. 14, c. 3 (50 milioni annui già destinati al personale tecnico-amministrativo delle università, solo cambio di destinazione); artt. 1, 6, 9, cc. 1-2, 12 e 13, cc. 1-3 e 5-7 (senza importi o con invarianza). Il comunicato CdM cita solo i 3 milioni annui per l'educazione al rispetto, i 20 milioni annui del fondo libri dal 2027 e i 9,5 milioni per Horizon Europe e Piano Mattei: coerenti con la GU. | Routine 2026-12-04: convertito con modificazioni dalla L. 27-11-2026 n. 219 (GU n. 277 del 27-11-2026; in vigore dal 28-11-2026 per l’art. 1, c. 2 e per Normattiva), testo coordinato nella stessa GU (26A06314, pag. 83), letti dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/11/27/277/sg/pdf. Importi cambiati: m01 (art. 2, c. 1: 2026 da 30 a 60 milioni, 2027 invariato a 40) e m13 (art. 8, c. 2: da 5 a 10 milioni). Importi invariati, con modifiche solo formali nel testo coordinato: m05 (art. 5, c. 3: «ed euro» diventa «e a euro»), m14 (art. 8, c. 3: soppressa la virgola dopo «1 milione di euro»), m18 (art. 13, c. 4: aggiunto «annui» dopo «euro 14.139.760»), m19 (art. 14, c. 2: «9,5 milioni euro» diventa «9,5 milioni di euro»); m09 (respinta) cambia solo nella forma (lett. d: «a euro 2.362.674», soppresse le parole «, per gli anni dal 2022 al 2027,»). Cambiano le coperture degli artt. 7, c. 1 (5,8 milioni da art. 1, c. 202, e 7 milioni da art. 1, c. 158, L. 107/2015; 1,2 milioni da art. 1, c. 717, L. 208/2015), 7, c. 4, e 8, cc. 1, 3 e 4. Misure con importo aggiunte in conversione (artt. 2, c. 2-bis, 4-bis, 7, c. 1-bis, 8, cc. 2 per 17,8 milioni e 2-bis) registrate nell’atto l-2026-219. Lavori preparatori: A.S. 2053, A.C. 3189.",
     "verifica": {
       "livello": "V1",
-      "dettaglio": "V1✓ verificatore 2026-10-29 — Normattiva (GET uri-res/N2Ls, URN ~art1-~art15, testo vigente): intestazione (DL 30-9-2026 n. 170, titolo, 26G00190, GU n. 227 del 30-9-2026, «Entrata in vigore del provvedimento: 01/10/2026»), premesse (deliberazione CdM del 24-9-2026), artt. 1-15 riletti per intero, firma Meloni (con Valditara, Bernini, Zangrillo, Foti); pagina ELI della GU (gu_url) e comunicato CdM n. 190 del 24-9-2026 (cdm_url) aperti; dossier Senato-Camera D26170 (A.S. 2053) aperto. Nessuna legge di conversione su Normattiva: stato in_conversione (scade 29-11-2026). Esclusioni delle note controllate sul testo (artt. 2 c. 2, 4 c. 2, 10 c. 1 coperture; 3 c. 3, 11 c. 2, 14 c. 3 senza importo). Nessuna correzione."
+      "dettaglio": "V1✓ verificatore 2026-10-29 — Normattiva (GET uri-res/N2Ls, URN ~art1-~art15, testo vigente): intestazione (DL 30-9-2026 n. 170, titolo, 26G00190, GU n. 227 del 30-9-2026, «Entrata in vigore del provvedimento: 01/10/2026»), premesse (deliberazione CdM del 24-9-2026), artt. 1-15 riletti per intero, firma Meloni (con Valditara, Bernini, Zangrillo, Foti); pagina ELI della GU (gu_url) e comunicato CdM n. 190 del 24-9-2026 (cdm_url) aperti; dossier Senato-Camera D26170 (A.S. 2053) aperto. Nessuna legge di conversione su Normattiva: stato in_conversione (scade 29-11-2026). Esclusioni delle note controllate sul testo (artt. 2 c. 2, 4 c. 2, 10 c. 1 coperture; 3 c. 3, 11 c. 2, 14 c. 3 senza importo). Nessuna correzione. | V1✓ verificatore 2026-12-04 — conversione: Normattiva (GET uri-res/N2Ls, URN legge:2026-11-27;219): L. 27-11-2026 n. 219, GU n. 277 del 27-11-2026, 26G00242 come conversione_url; testo coordinato vigente dal 28-11-2026 (pagina ELI 26A06314 aperta): art. 2, c. 1 a 60 mln 2026 e 40 mln 2027, art. 8, c. 2 a 10 mln. Stato convertito confermato."
     }
   },
   {
@@ -1642,8 +3037,13 @@
     "cdm": {
       "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-190/32660"
     },
-    "stato": "in_conversione",
-    "conversione": null,
+    "stato": "convertito",
+    "conversione": {
+      "estremi": "L. 27 novembre 2026, n. 218 (GU n. 277 del 27-11-2026)",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/27/26G00239/SG"
+      }
+    },
     "relazioneTecnica": {
       "url": "https://documenti.camera.it/leg19/pdl/pdf/leg.19.pdl.camera.3121.19PDL0215860.pdf"
     },
@@ -1676,10 +3076,10 @@
         }
       }
     ],
-    "note": "Recupero all'indietro: trovato nel sommario GU n. 226. Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/09/29/226/sg/pdf. Deliberato nel CdM del 24 settembre 2026 (n. 190). Ddl di conversione A.C. 3121 (presentato il 29-9-2026) con RT. Legge di conversione non uscita in GU al 29-10-2026; scadenza conversione (calcolo mio): 28-11-2026. Unica misura con importo: art. 1, c. 2; il resto del decreto ha clausola di invarianza (art. 6). Coperture (art. 1, c. 2, lett. a-e): fondo art. 1, c. 96, L. 190/2014, autorizzazione art. 8, c. 6, DL 92/2024, quote del Fondo unico giustizia, fondo art. 1, c. 457, L. 205/2017, fondo art. 16, c. 3, DL 75/2023. Il comunicato CdM non dà importi.",
+    "note": "Recupero all'indietro: trovato nel sommario GU n. 226. Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/09/29/226/sg/pdf. Deliberato nel CdM del 24 settembre 2026 (n. 190). Ddl di conversione A.C. 3121 (presentato il 29-9-2026) con RT. Legge di conversione non uscita in GU al 29-10-2026; scadenza conversione (calcolo mio): 28-11-2026. Unica misura con importo: art. 1, c. 2; il resto del decreto ha clausola di invarianza (art. 6). Coperture (art. 1, c. 2, lett. a-e): fondo art. 1, c. 96, L. 190/2014, autorizzazione art. 8, c. 6, DL 92/2024, quote del Fondo unico giustizia, fondo art. 1, c. 457, L. 205/2017, fondo art. 16, c. 3, DL 75/2023. Il comunicato CdM non dà importi. | Routine 2026-12-04: convertito con modificazioni dalla L. 27-11-2026 n. 218 (GU n. 277 del 27-11-2026; in vigore dal 28-11-2026 per l’art. 1, c. 2 e per Normattiva), testo coordinato nella stessa GU (26A06291, pag. 69), letti dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/11/27/277/sg/pdf. Importo invariato: nel testo coordinato l’art. 1, c. 2 resta «è autorizzata la spesa di euro 16.771.754 per l’anno 2026 e di euro 5.686.513 per l’anno 2027» (solo punteggiatura nelle lettere di copertura). Aggiunto in conversione l’art. 2-quater (palazzo di giustizia di Locri, 6 milioni 2027), registrato nell’atto l-2026-218; l’art. 6 (invarianza) ora fa salvi gli artt. 1 e 2-quater. Lavori preparatori: A.C. 3121, A.S. 2092.",
     "verifica": {
       "livello": "V1",
-      "dettaglio": "V1✓ verificatore 2026-10-29 — Normattiva (GET uri-res/N2Ls, URN ~artN, testo vigente al 29-10-2026): intestazione (DL 29-9-2026 n. 168, titolo, GU n. 226 del 29-9-2026, in vigore dal 30-9-2026), premesse (CdM del 24-9-2026), artt. 1-7 riletti, firma Meloni; cdm_url (CdM n. 190) e RT (A.C. 3121) aperti. Stato in_conversione (scade 28-11-2026). Nessuna correzione."
+      "dettaglio": "V1✓ verificatore 2026-10-29 — Normattiva (GET uri-res/N2Ls, URN ~artN, testo vigente al 29-10-2026): intestazione (DL 29-9-2026 n. 168, titolo, GU n. 226 del 29-9-2026, in vigore dal 30-9-2026), premesse (CdM del 24-9-2026), artt. 1-7 riletti, firma Meloni; cdm_url (CdM n. 190) e RT (A.C. 3121) aperti. Stato in_conversione (scade 28-11-2026). Nessuna correzione. | V1✓ verificatore 2026-12-04 — conversione: Normattiva (GET uri-res/N2Ls, URN legge:2026-11-27;218): L. 27-11-2026 n. 218, GU n. 277 del 27-11-2026, 26G00239 come conversione_url; testo coordinato vigente dal 28-11-2026: art. 1, c. 2 resta «è autorizzata la spesa di euro 16.771.754 per l’anno 2026 e di euro 5.686.513 per l’anno 2027». Stato convertito confermato."
     }
   },
   {
@@ -1811,8 +3211,13 @@
     "cdm": {
       "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-189/32596"
     },
-    "stato": "in_conversione",
-    "conversione": null,
+    "stato": "convertito",
+    "conversione": {
+      "estremi": "L. 13 novembre 2026, n. 209 (GU n. 267 del 16-11-2026)",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/16/26G00226/SG"
+      }
+    },
     "relazioneTecnica": {
       "url": "https://documenti.camera.it/leg19/pdl/pdf/leg.19.pdl.camera.3106.19PDL0214410.pdf"
     },
@@ -1891,10 +3296,10 @@
         }
       }
     ],
-    "note": "Recupero all'indietro: trovato nel sommario GU n. 216. Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/09/17/216/sg/pdf. Deliberato nel CdM del 16 settembre 2026 (n. 189). Ddl di conversione A.C. 3106 (presentato il 17-9-2026) con RT. Legge di conversione non uscita in GU al 29-10-2026; scadenza conversione (calcolo mio): 16-11-2026. Non registrati come misure: art. 1, cc. 4-5 (+21,2 milioni 2026 al credito gasolio dell'autotrasporto, fino a ottobre) e art. 4 (rinvio al 1-12-2026 del contributo sulle spedizioni di modico valore, 40,8 milioni 2026), soppressi dall'art. 1, c. 4, del DL 23-10-2026 n. 193 (GU n. 247), che riduce gli oneri 2026 dell'art. 7, c. 3, da 611,8 a 549,8 milioni e la lett. g) da 125,9 a 63,9 milioni; sono sostituiti dalle misure dl-2026-193-m01 e -m03, già nel registro. Normattiva (testo vigente al 29-10) non riporta ancora la soppressione. Non registrati: art. 7, c. 2 (Fondo per gli interventi strutturali di politica economica +36,8 milioni 2028, accantonamento per coperture future); art. 7, c. 1 (accertamento di 200 milioni 2026, 1.460 milioni 2027 e 38 milioni 2028 di risorse dell'art. 30, c. 3, DL 19/2026, usate come copertura); art. 3 (riparto del fondo frontalieri, senza nuovi importi). Coperture (art. 7, c. 3): maggiori entrate e minori spese dell'art. 1, fondi del programma 23.1 e 23.2 MEF, fondo art. 27, c. 17, DL 34/2020, fondo speciale di parte corrente (accantonamenti di 15 ministeri), Fondo art. 1, c. 200, L. 190/2014, Fondo per gli interventi strutturali di politica economica, versamento delle somme accertate al c. 1. Il comunicato CdM non cita gli artt. 3, 4 e 6 (Milano-Cortina) e non dà importi; dice che l'esenzione dal bollo è disposta «nella prospettiva di una successiva abolizione a regime del tributo». | Verificatore: soppressione dell'art. 1, cc. 4-5 e dell'art. 4 riletta su Normattiva nel DL 193/2026, art. 1, c. 4 (lett. a-c: alinea dell'art. 7, c. 3 da «1, 2, 4,» a «1, 2» e da 611,8 a 549,8 milioni 2026; lett. g da 125,9 a 63,9). La RT (A.C. 3106, p. 10) indica per l'esenzione dal bollo una perdita di gettito complessiva di 2.362 milioni 2027, di cui 2.293,5 ristorati alle regioni e 68,5 di quote erariali (Friuli-Venezia Giulia e 30% Sardegna).",
+    "note": "Recupero all'indietro: trovato nel sommario GU n. 216. Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/09/17/216/sg/pdf. Deliberato nel CdM del 16 settembre 2026 (n. 189). Ddl di conversione A.C. 3106 (presentato il 17-9-2026) con RT. Legge di conversione non uscita in GU al 29-10-2026; scadenza conversione (calcolo mio): 16-11-2026. Non registrati come misure: art. 1, cc. 4-5 (+21,2 milioni 2026 al credito gasolio dell'autotrasporto, fino a ottobre) e art. 4 (rinvio al 1-12-2026 del contributo sulle spedizioni di modico valore, 40,8 milioni 2026), soppressi dall'art. 1, c. 4, del DL 23-10-2026 n. 193 (GU n. 247), che riduce gli oneri 2026 dell'art. 7, c. 3, da 611,8 a 549,8 milioni e la lett. g) da 125,9 a 63,9 milioni; sono sostituiti dalle misure dl-2026-193-m01 e -m03, già nel registro. Normattiva (testo vigente al 29-10) non riporta ancora la soppressione. Non registrati: art. 7, c. 2 (Fondo per gli interventi strutturali di politica economica +36,8 milioni 2028, accantonamento per coperture future); art. 7, c. 1 (accertamento di 200 milioni 2026, 1.460 milioni 2027 e 38 milioni 2028 di risorse dell'art. 30, c. 3, DL 19/2026, usate come copertura); art. 3 (riparto del fondo frontalieri, senza nuovi importi). Coperture (art. 7, c. 3): maggiori entrate e minori spese dell'art. 1, fondi del programma 23.1 e 23.2 MEF, fondo art. 27, c. 17, DL 34/2020, fondo speciale di parte corrente (accantonamenti di 15 ministeri), Fondo art. 1, c. 200, L. 190/2014, Fondo per gli interventi strutturali di politica economica, versamento delle somme accertate al c. 1. Il comunicato CdM non cita gli artt. 3, 4 e 6 (Milano-Cortina) e non dà importi; dice che l'esenzione dal bollo è disposta «nella prospettiva di una successiva abolizione a regime del tributo». | Verificatore: soppressione dell'art. 1, cc. 4-5 e dell'art. 4 riletta su Normattiva nel DL 193/2026, art. 1, c. 4 (lett. a-c: alinea dell'art. 7, c. 3 da «1, 2, 4,» a «1, 2» e da 611,8 a 549,8 milioni 2026; lett. g da 125,9 a 63,9). La RT (A.C. 3106, p. 10) indica per l'esenzione dal bollo una perdita di gettito complessiva di 2.362 milioni 2027, di cui 2.293,5 ristorati alle regioni e 68,5 di quote erariali (Friuli-Venezia Giulia e 30% Sardegna). | Routine 2026-11-19: convertito con modificazioni dalla L. 13-11-2026 n. 209 (GU n. 267 del 16-11-2026, ultimo giorno utile; in vigore dal 17-11-2026 per l’art. 1, c. 2 e per Normattiva), testo coordinato nella stessa GU (26A06055, pag. 26), letti dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/11/16/267/sg/pdf. Importi invariati: nel testo coordinato art. 1, c. 3 («valutati in 111,8 milioni di euro per l’anno 2026 e 1,2 milioni di euro per l’anno 2028»), art. 5 (288 milioni 2026) e art. 6, c. 1 (150 milioni 2026) restano uguali, con sole modifiche formali (art. 5: «l’esercizio finanziario» diventa «l’anno»; art. 6: «nell’anno 2026,» soppresso e «per l’anno 2026» aggiunto in fine al primo periodo). Art. 2, c. 6 riscritto in conversione: «Agli oneri derivanti dal comma 4, valutati in 68,5 milioni di euro per l’anno 2027, e a quelli derivanti dal comma 5, pari a 2.293,5 milioni di euro per l’anno 2027, si provvede ai sensi dell’articolo 7» (vedi m02). Art. 7, c. 3: oneri complessivi invariati (549,8 milioni 2026, 2.362 milioni 2027 e 38 milioni 2028); la lett. c) (20 milioni 2026 dal programma «Fondi di riserva e speciali» (23.2) del MEF) è sostituita dalle lett. c) e c-bis) (10 milioni 2026 ciascuna dai fondi speciali per la riassegnazione dei residui passivi perenti di parte corrente e di conto capitale, art. 27, c. 1, L. 196/2009); alla lett. d) «del fondo» diventa «dell’autorizzazione di spesa». Norma aggiunta in conversione senza importo: art. 6, c. 1-bis (gli enti territoriali possono trasferire alla Fondazione Milano-Cortina un contributo anche con i fondi accantonati a garanzia): la L. 209/2026 non entra nel registro come atto a sé (nessuna misura con importo introdotta in conversione). Lavori preparatori: A.C. 3106, A.S. 2085.",
     "verifica": {
       "livello": "V1",
-      "dettaglio": "V1✓ verificatore 2026-10-29 — Normattiva (GET uri-res/N2Ls, URN ~artN, testo vigente al 29-10-2026): intestazione (DL 17-9-2026 n. 162, titolo, GU n. 216 del 17-9-2026, in vigore dal 18-9-2026), premesse (CdM del 16-9-2026), artt. 1-8 riletti, firma Meloni; cdm_url (CdM n. 189) e RT (A.C. 3106) aperti; DL 193/2026 art. 1, c. 4 riletto. Stato in_conversione (scade 16-11-2026). Correzione: aggiunta alle note."
+      "dettaglio": "V1✓ verificatore 2026-10-29 — Normattiva (GET uri-res/N2Ls, URN ~artN, testo vigente al 29-10-2026): intestazione (DL 17-9-2026 n. 162, titolo, GU n. 216 del 17-9-2026, in vigore dal 18-9-2026), premesse (CdM del 16-9-2026), artt. 1-8 riletti, firma Meloni; cdm_url (CdM n. 189) e RT (A.C. 3106) aperti; DL 193/2026 art. 1, c. 4 riletto. Stato in_conversione (scade 16-11-2026). Correzione: aggiunta alle note. | V1✓ verificatore 2026-11-19 — conversione: L. 13-11-2026 n. 209 letta su Normattiva (URN legge:2026-11-13;209: Entrata in vigore del provvedimento 17/11/2026, GU n. 267 del 16-11-2026, allegato delle modificazioni riletto per intero) e sulla pagina ELI 26G00226; testo coordinato degli artt. 1, 2, 5, 6 e 7 su Normattiva (in vigore dal 17-11-2026) e art. 7 originario: importi di m01, m03 e m04 invariati, art. 2, c. 6 e art. 7, c. 3 come nelle note, nessuna misura con importo aggiunta in conversione (solo l'art. 6, c. 1-bis, senza importo); sommari GU nn. 267, 268 e 269 letti sulle pagine ELI: nessun'altra legge, decreto-legge o decreto legislativo."
     }
   },
   {

@@ -1,10 +1,10 @@
 {
   "file": "out/documenti.jsonl",
-  "documenti": 2161,
-  "sha256": "93e109e42da351fb75c2f5ba7fb157d8d4203db7f551ea3a43621221ddd85df8",
+  "documenti": 2162,
+  "sha256": "2c4326f8f136378fd9ef30620c192bee5b749cce4aed92a4f3fff63675e81c9f",
   "perDataset": {
     "correzioni": 47,
-    "finanza-pubblica": 1105,
+    "finanza-pubblica": 1106,
     "governi": 69,
     "leggi-bilancio": 146,
     "legislature": 20,

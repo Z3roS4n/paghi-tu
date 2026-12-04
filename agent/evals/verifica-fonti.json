@@ -1,6 +1,6 @@
 {
-  "domandeSha256": "3f151181ef02691f4e5192c2a5f048d0d7620d8b2e35200ca9997ede10a9a099",
-  "verificatoIl": "2026-11-27",
+  "domandeSha256": "2babf16645836bde7a320143eef4ae4da0dbe01cf5479ec985b7b6894eddf560",
+  "verificatoIl": "2026-12-04",
   "fonti": [
     {
       "url": "http://dati.camera.it/ocd/attocamera.rdf/ac01_1391",
@@ -266,29 +266,32 @@
     {
       "url": "https://archivio.quirinale.it/aspr/presidente/nomine/giovanni-gronchi",
       "esito": "ok",
-      "via": "diretto",
-      "http": 200,
-      "urlLetto": "https://archivio.quirinale.it/aspr/presidente/nomine/giovanni-gronchi",
+      "via": "archivio",
+      "http": 403,
+      "urlLetto": "data/raw/agent-sources/quirinale-gronchi-20261031.txt",
       "tipo": "html",
-      "caratteri": 14634
+      "caratteri": 8521,
+      "errore": "Fonte diretta non leggibile; copia verificata il 2026-10-31, sha256 c91bc179a69e8f6443d67cf4586b7ce235b2e01f5b536ace49da9580467ec25d"
     },
     {
       "url": "https://archivio.quirinale.it/aspr/presidente/nomine/giovanni-leone",
       "esito": "ok",
-      "via": "diretto",
-      "http": 200,
-      "urlLetto": "https://archivio.quirinale.it/aspr/presidente/nomine/giovanni-leone",
+      "via": "archivio",
+      "http": 403,
+      "urlLetto": "data/raw/agent-sources/quirinale-leone-20261101.txt",
       "tipo": "html",
-      "caratteri": 12844
+      "caratteri": 7407,
+      "errore": "Fonte diretta non leggibile; copia verificata il 2026-11-01, sha256 65eecb38e50591593a4c6ede7b06e5868dde205b292d36e018679289aba90e55"
     },
     {
       "url": "https://archivio.quirinale.it/aspr/presidente/nomine/giuseppe-saragat",
       "esito": "ok",
-      "via": "diretto",
-      "http": 200,
-      "urlLetto": "https://archivio.quirinale.it/aspr/presidente/nomine/giuseppe-saragat",
+      "via": "archivio",
+      "http": 403,
+      "urlLetto": "data/raw/agent-sources/quirinale-saragat-20261101.txt",
       "tipo": "html",
-      "caratteri": 12667
+      "caratteri": 7234,
+      "errore": "Fonte diretta non leggibile; copia verificata il 2026-11-01, sha256 28738e3314e28f459dd10adc3a6a1babb532b60a3818e38b26213a8999218f92"
     },
     {
       "url": "https://corrierelivornese.it/toscana/dalla-toscana/avs-lancia-bolletta-sociale-fratoianni-e-bonelli-in-italia-28-milioni-famiglie-in-poverta-energetica-che-meloni-non-vuole-vedere/",
@@ -297,7 +300,7 @@
       "http": 200,
       "urlLetto": "https://corrierelivornese.it/toscana/dalla-toscana/avs-lancia-bolletta-sociale-fratoianni-e-bonelli-in-italia-28-milioni-famiglie-in-poverta-energetica-che-meloni-non-vuole-vedere/",
       "tipo": "html",
-      "caratteri": 12262
+      "caratteri": 12232
     },
     {
       "url": "https://dati.camera.it/sparql",
@@ -310,12 +313,13 @@
     },
     {
       "url": "https://decidiamo.com/processes/energia-pulita-e-popolare/f/52/proposals/2003",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
-      "urlLetto": "https://decidiamo.com/it/processes/energia-pulita-e-popolare/f/52/proposals/2003",
-      "tipo": "html",
-      "caratteri": 16469
+      "http": 0,
+      "urlLetto": "https://decidiamo.com/processes/energia-pulita-e-popolare/f/52/proposals/2003",
+      "tipo": "binario",
+      "caratteri": 0,
+      "errore": "Error: Command failed: curl --silent --show-error --location --connect-timeout 30 --max-time 90 --user-agent PaghiTu-verifica/1.0 (+https://www.paghitu.it/metodo) --output /tmp/paghi-tu-verifica-m6PRQP/a9944316eb0423c5134fd4a777aa0c5b2e70bca1b3bed97d1fc0fa96e5bef322.body --write-out %{http_code}\n%{url_effective}\n%{content_type} https://decidiamo.com/processes/energia-pulita-e-popolare/f/52/proposals/2003\ncurl: (35) Recv failure: Connection reset by peer\n"
     },
     {
       "url": "https://demo.istat.it/app/?a=2026&i=POS&l=it",
@@ -324,7 +328,7 @@
       "http": 200,
       "urlLetto": "https://demo.istat.it/app/?a=2026&i=POS&l=it",
       "tipo": "html",
-      "caratteri": 19559
+      "caratteri": 19560
     },
     {
       "url": "https://documenti.camera.it/apps/nuovosito/attigoverno/Schedalavori/getTesto.ashx?file=0333_F001.pdf&leg=XVIII",
@@ -342,7 +346,7 @@
       "http": 200,
       "urlLetto": "https://documenti.camera.it/leg17/dossier/pdf/VQ2433.pdf",
       "tipo": "pdf",
-      "caratteri": 506469
+      "caratteri": 506477
     },
     {
       "url": "https://documenti.camera.it/leg18/dossier/Testi/D19004c.htm",
@@ -445,22 +449,22 @@
     },
     {
       "url": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,164_164_DF_DCIS_RICPOPRES2011_1,1.0/A.IT....?startPeriod=2002&endPeriod=2018",
-      "esito": "ok",
-      "via": "diretto",
-      "http": 200,
-      "urlLetto": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,164_164_DF_DCIS_RICPOPRES2011_1,1.0/A.IT....?startPeriod=2002&endPeriod=2018",
-      "tipo": "html",
-      "caratteri": 78117
-    },
-    {
-      "url": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,164_279_DF_DCIS_RICPOPRES1991_1,1.0/A.IT...?startPeriod=1982&endPeriod=1991",
       "esito": "ko",
       "via": "diretto",
       "http": 0,
-      "urlLetto": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,164_279_DF_DCIS_RICPOPRES1991_1,1.0/A.IT...?startPeriod=1982&endPeriod=1991",
+      "urlLetto": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,164_164_DF_DCIS_RICPOPRES2011_1,1.0/A.IT....?startPeriod=2002&endPeriod=2018",
       "tipo": "binario",
       "caratteri": 0,
-      "errore": "Error: Command failed: curl --silent --show-error --location --connect-timeout 30 --max-time 90 --user-agent PaghiTu-verifica/1.0 (+https://www.paghitu.it/metodo) --output /var/folders/l2/yb0pvjl128df1nt5j0d3sgjm0000gn/T/paghi-tu-verifica-RbzHTN/893a94693f4ffa8957e11b84d61c6308e8d665831303603da2ce34b1761f94b8.body --write-out %{http_code}\n%{url_effective}\n%{content_type} https://esploradati.istat.it/SDMXWS/rest/data/IT1,164_279_DF_DCIS_RICPOPRES1991_1,1.0/A.IT...?startPeriod=1982&endPeriod=1991\ncurl: (28) Operation timed out after 90000 milliseconds with 0 bytes received\n"
+      "errore": "Error: Command failed: curl --silent --show-error --location --connect-timeout 30 --max-time 90 --user-agent PaghiTu-verifica/1.0 (+https://www.paghitu.it/metodo) --output /tmp/paghi-tu-verifica-m6PRQP/3d60e7f6f700f2c8f3a7fbff99de0880aac91376db1b8f32c7c260b52cdc22ff.body --write-out %{http_code}\n%{url_effective}\n%{content_type} https://esploradati.istat.it/SDMXWS/rest/data/IT1,164_164_DF_DCIS_RICPOPRES2011_1,1.0/A.IT....?startPeriod=2002&endPeriod=2018\ncurl: (28) Operation timed out after 90002 milliseconds with 6143 bytes received\n"
+    },
+    {
+      "url": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,164_279_DF_DCIS_RICPOPRES1991_1,1.0/A.IT...?startPeriod=1982&endPeriod=1991",
+      "esito": "ok",
+      "via": "diretto",
+      "http": 200,
+      "urlLetto": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,164_279_DF_DCIS_RICPOPRES1991_1,1.0/A.IT...?startPeriod=1982&endPeriod=1991",
+      "tipo": "html",
+      "caratteri": 15081
     },
     {
       "url": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,164_305_DF_DCIS_RICPOPRES2001_1,1.0/A.IT...?startPeriod=1992&endPeriod=2001",
@@ -510,21 +514,21 @@
     },
     {
       "url": "https://finanzalocale.interno.gov.it/docum/studi/varie/soppressione_ici.pdf",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
+      "http": 403,
       "urlLetto": "https://finanzalocale.interno.gov.it/docum/studi/varie/soppressione_ici.pdf",
-      "tipo": "pdf",
-      "caratteri": 10323
+      "tipo": "html",
+      "caratteri": 0
     },
     {
       "url": "https://futuronazionale.it/wp-content/uploads/2026/09/GIUSTIFICATO_SLOT-1-e-2_Base-Programmatica-di-Futuro-Nazionale-24-agosto-2026.pdf",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
+      "http": 202,
       "urlLetto": "https://futuronazionale.it/wp-content/uploads/2026/09/GIUSTIFICATO_SLOT-1-e-2_Base-Programmatica-di-Futuro-Nazionale-24-agosto-2026.pdf",
-      "tipo": "pdf",
-      "caratteri": 383165
+      "tipo": "html",
+      "caratteri": 0
     },
     {
       "url": "https://ildomaniditalia.eu/manovra-conte-la-targa-personalizzata-del-governo-e-carovita-me-ne-frego/",
@@ -533,7 +537,7 @@
       "http": 200,
       "urlLetto": "https://ildomaniditalia.eu/manovra-conte-la-targa-personalizzata-del-governo-e-carovita-me-ne-frego/",
       "tipo": "html",
-      "caratteri": 9908
+      "caratteri": 10963
     },
     {
       "url": "https://ivl24.it/calenda-a-potenza-gas-release-per-la-basilicata-stellantis-melfi-rischia-la-chiusura-critiche-anche-alla-giunta-bardi/",
@@ -542,7 +546,7 @@
       "http": 200,
       "urlLetto": "https://ivl24.it/calenda-a-potenza-gas-release-per-la-basilicata-stellantis-melfi-rischia-la-chiusura-critiche-anche-alla-giunta-bardi/",
       "tipo": "html",
-      "caratteri": 26296
+      "caratteri": 26242
     },
     {
       "url": "https://lapresse.it/politica/2026/10/25/lega-oggi-al-congresso-gli-interventi-di-salvini-e-garavaglia-poi-il-voto-sulla-segreteria-del-partito-la-diretta",
@@ -551,7 +555,7 @@
       "http": 200,
       "urlLetto": "https://www.lapresse.it/politica/2026/10/25/lega-oggi-al-congresso-gli-interventi-di-salvini-e-garavaglia-poi-il-voto-sulla-segreteria-del-partito-la-diretta/",
       "tipo": "html",
-      "caratteri": 90476
+      "caratteri": 90508
     },
     {
       "url": "https://legaonline.it/la-settimana-leghista-38/",
@@ -596,7 +600,7 @@
       "http": 200,
       "urlLetto": "https://www.noimoderati.it/news-e-media/42",
       "tipo": "html",
-      "caratteri": 2890
+      "caratteri": 2891
     },
     {
       "url": "https://noimoderati.it/news-e-media/86",
@@ -623,7 +627,7 @@
       "http": 200,
       "urlLetto": "https://partitoliberaldemocratico.com/irpef-il-pld-aveva-ragione-abbassare-laliquota-al-33/",
       "tipo": "html",
-      "caratteri": 7774
+      "caratteri": 7776
     },
     {
       "url": "https://poterealpopolo.org/notizie/news-e-media/2026/09/04/rincorsa-mobilitazione-autunno-elezioni-politiche-2027/",
@@ -632,7 +636,7 @@
       "http": 200,
       "urlLetto": "https://poterealpopolo.org/notizie/news-e-media/2026/09/04/rincorsa-mobilitazione-autunno-elezioni-politiche-2027/",
       "tipo": "html",
-      "caratteri": 16393
+      "caratteri": 16395
     },
     {
       "url": "https://poterealpopolo.org/notizie/news-e-media/2026/10/27/24-ottobre-piazze-30-ottobre-sciopero-generale/",
@@ -641,7 +645,7 @@
       "http": 200,
       "urlLetto": "https://poterealpopolo.org/notizie/news-e-media/2026/10/27/24-ottobre-piazze-30-ottobre-sciopero-generale/",
       "tipo": "html",
-      "caratteri": 12689
+      "caratteri": 12691
     },
     {
       "url": "https://progettocivicoitalia.it/2026/09/07/onorato-con-gli-amministratori-di-tutta-italia-aiutiamo-il-centrosinistra-a-vincere/",
@@ -650,7 +654,7 @@
       "http": 200,
       "urlLetto": "https://progettocivicoitalia.it/2026/09/07/onorato-con-gli-amministratori-di-tutta-italia-aiutiamo-il-centrosinistra-a-vincere/",
       "tipo": "html",
-      "caratteri": 20519
+      "caratteri": 20489
     },
     {
       "url": "https://storia.camera.it/deputato/antonio-bellocchio-19271109/leg-repubblica-VII",
@@ -677,34 +681,34 @@
       "http": 200,
       "urlLetto": "https://www.agenziagiornalisticaopinione.it/opinionews-tn-aa/scalfi-ora-segreteria-nazionale-delega-alla-scuola-docenti-trento-protesta-e-bolzano-aumenta-pagare-il-lavoro-in-piu-e-misurare-che-cosa-compra/",
       "tipo": "html",
-      "caratteri": 21188
+      "caratteri": 20244
     },
     {
       "url": "https://www.agi.it/vista-tv/video/2026-09-21/schlein-faremo-un-grande-piano-casa-come-ai-tempi-di-fanfani-39164621/",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
+      "http": 202,
       "urlLetto": "https://www.agi.it/vista-tv/video/2026-09-21/schlein-faremo-un-grande-piano-casa-come-ai-tempi-di-fanfani-39164621/",
       "tipo": "html",
-      "caratteri": 5748
+      "caratteri": 0
     },
     {
       "url": "https://www.alanews.it/2026/10/23/politica/bonus-ai-genitori-proposta-salvini",
       "esito": "ok",
       "via": "diretto",
       "http": 200,
-      "urlLetto": "https://www.alanews.it/2026/10/23/politica/bonus-ai-genitori-proposta-salvini",
+      "urlLetto": "https://www.alanews.it/2026/10/23/politica/bonus-ai-genitori-proposta-salvini/",
       "tipo": "html",
-      "caratteri": 15101
+      "caratteri": 15126
     },
     {
       "url": "https://www.ansa.it/sito/notizie/politica/2026/10/29/ansa-box-vannacci-lancia-un-segnale-a-meloni-vuol-far-vincere-la-sinistra_4e83c538-b12b-48ba-994f-6a3b659ad59c.html",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
+      "http": 404,
       "urlLetto": "https://www.ansa.it/sito/notizie/politica/2026/10/29/ansa-box-vannacci-lancia-un-segnale-a-meloni-vuol-far-vincere-la-sinistra_4e83c538-b12b-48ba-994f-6a3b659ad59c.html",
       "tipo": "html",
-      "caratteri": 54584
+      "caratteri": 0
     },
     {
       "url": "https://www.azione.it/le-nostre-proposte-immigrazione/",
@@ -713,7 +717,7 @@
       "http": 200,
       "urlLetto": "https://www.azione.it/le-nostre-proposte-immigrazione/",
       "tipo": "html",
-      "caratteri": 20658
+      "caratteri": 20686
     },
     {
       "url": "https://www.azione.it/meno-distrazione-piu-azione/",
@@ -722,7 +726,7 @@
       "http": 200,
       "urlLetto": "https://www.azione.it/meno-distrazione-piu-azione/",
       "tipo": "html",
-      "caratteri": 9500
+      "caratteri": 9528
     },
     {
       "url": "https://www.bancaditalia.it/statistiche/tematiche/stat-storiche/stat-storiche-economia/NA150_2.0.zip",
@@ -753,21 +757,21 @@
     },
     {
       "url": "https://www.fanpage.it/politica/pensioni-forza-italia-vuole-alzare-le-minime-a-850-euro-nella-legge-di-bilancio-2027/",
-      "esito": "ok",
-      "via": "archivio",
+      "esito": "ko",
+      "via": "diretto",
       "http": 403,
-      "urlLetto": "http://web.archive.org/web/20260911101757/https://www.fanpage.it/politica/pensioni-forza-italia-vuole-alzare-le-minime-a-850-euro-nella-legge-di-bilancio-2027/",
+      "urlLetto": "https://www.fanpage.it/politica/pensioni-forza-italia-vuole-alzare-le-minime-a-850-euro-nella-legge-di-bilancio-2027/",
       "tipo": "html",
-      "caratteri": 21105
+      "caratteri": 0
     },
     {
       "url": "https://www.fratelli-italia.it/migranti-condannati-e-detenuti-sconteranno-pena-in-paesi-dorigine/",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
-      "urlLetto": "https://www.fratelli-italia.it/migranti-condannati-e-detenuti-sconteranno-pena-in-paesi-dorigine/",
+      "http": 403,
+      "urlLetto": "https://www.fratelli-italia.it/migranti-condannati-e-detenuti-sconteranno-pena-in-paesi-dorigine/?__r=5.0e10fba2ca03c23939829b396d55bd63",
       "tipo": "html",
-      "caratteri": 14657
+      "caratteri": 0
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/gu/2022/07/21/169/sg/pdf",
@@ -794,106 +798,106 @@
       "http": 200,
       "urlLetto": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/i-governi-nelle-legislature/192",
       "tipo": "html",
-      "caratteri": 16698
+      "caratteri": 16696
     },
     {
       "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/ii-legislatura-25-giugno-1953-14-marzo-1958/governo-pella/3223",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
+      "http": 403,
       "urlLetto": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/ii-legislatura-25-giugno-1953-14-marzo-1958/governo-pella/3223",
       "tipo": "html",
-      "caratteri": 14232
+      "caratteri": 0
     },
     {
       "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/iii-legislatura-12-giugno-1958-18-febbraio-1963/governo-fanfani-iii/3214",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
+      "http": 403,
       "urlLetto": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/iii-legislatura-12-giugno-1958-18-febbraio-1963/governo-fanfani-iii/3214",
       "tipo": "html",
-      "caratteri": 14876
+      "caratteri": 0
     },
     {
       "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/iii-legislatura-12-giugno-1958-18-febbraio-1963/governo-segni-ii/3216",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
+      "http": 403,
       "urlLetto": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/iii-legislatura-12-giugno-1958-18-febbraio-1963/governo-segni-ii/3216",
       "tipo": "html",
-      "caratteri": 15011
+      "caratteri": 0
     },
     {
       "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/ordinamento-provvisorio-25-luglio-1943-23-maggio-1948-assemblea-3",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
+      "http": 403,
       "urlLetto": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/ordinamento-provvisorio-25-luglio-1943-23-maggio-1948-assemblea-3",
       "tipo": "html",
-      "caratteri": 15653
+      "caratteri": 0
     },
     {
       "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/v-legislatura-5-giugno-1968-28-febbraio-1972/governo-colombo/3202",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
+      "http": 403,
       "urlLetto": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/v-legislatura-5-giugno-1968-28-febbraio-1972/governo-colombo/3202",
       "tipo": "html",
-      "caratteri": 15205
+      "caratteri": 0
     },
     {
       "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/v-legislatura-5-giugno-1968-28-febbraio-1972/governo-rumor-ii/3204",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
+      "http": 403,
       "urlLetto": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/v-legislatura-5-giugno-1968-28-febbraio-1972/governo-rumor-ii/3204",
       "tipo": "html",
-      "caratteri": 14821
+      "caratteri": 0
     },
     {
       "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/vii-legislatura-5-luglio-1976-2-aprile-1979/governo-andreotti-iii/3191",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
+      "http": 403,
       "urlLetto": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/vii-legislatura-5-luglio-1976-2-aprile-1979/governo-andreotti-iii/3191",
       "tipo": "html",
-      "caratteri": 16117
+      "caratteri": 0
     },
     {
       "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/viii-legislatura-20-giugno-1979-4-maggio-1983/governo-fanfani-v/3181",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
+      "http": 403,
       "urlLetto": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/viii-legislatura-20-giugno-1979-4-maggio-1983/governo-fanfani-v/3181",
       "tipo": "html",
-      "caratteri": 15170
+      "caratteri": 0
     },
     {
       "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xi-legislatura-23-aprile-1992-16-gennaio-1994/governo-amato/3169",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
+      "http": 403,
       "urlLetto": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xi-legislatura-23-aprile-1992-16-gennaio-1994/governo-amato/3169",
       "tipo": "html",
-      "caratteri": 15184
+      "caratteri": 0
     },
     {
       "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xvi-legislatura-dal-29-aprile-2008-al-23-dicembre-2012/governo-berlusconi",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
+      "http": 403,
       "urlLetto": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xvi-legislatura-dal-29-aprile-2008-al-23-dicembre-2012/governo-berlusconi",
       "tipo": "html",
-      "caratteri": 17859
+      "caratteri": 0
     },
     {
       "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xvii-legislatura-dal-15032013/governo-letta/330",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
+      "http": 403,
       "urlLetto": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xvii-legislatura-dal-15032013/governo-letta/330",
       "tipo": "html",
-      "caratteri": 15855
+      "caratteri": 0
     },
     {
       "url": "https://www.hdmotori.it/bollo-tajani-estendere-esenzione-prime-auto/",
@@ -902,7 +906,7 @@
       "http": 200,
       "urlLetto": "https://www.hdmotori.it/bollo-tajani-estendere-esenzione-prime-auto/",
       "tipo": "html",
-      "caratteri": 30068
+      "caratteri": 29841
     },
     {
       "url": "https://www.ilgiornale.it/news/interni/fdi-reato-di-associazione-a-delinquere-per-chi-devasta-e-aggredisce-le-forze-dellordine/",
@@ -911,7 +915,7 @@
       "http": 200,
       "urlLetto": "https://www.ilgiornale.it/news/interni/fdi-reato-di-associazione-a-delinquere-per-chi-devasta-e-aggredisce-le-forze-dellordine/",
       "tipo": "html",
-      "caratteri": 8635
+      "caratteri": 8766
     },
     {
       "url": "https://www.ilmessaggero.it/politica/onorato_proposte_mutui_case_popolari_sport-9848214.html",
@@ -920,7 +924,7 @@
       "http": 200,
       "urlLetto": "https://www.ilmessaggero.it/politica/onorato_proposte_mutui_case_popolari_sport-9848214.html",
       "tipo": "html",
-      "caratteri": 37935
+      "caratteri": 37683
     },
     {
       "url": "https://www.ilmessaggero.it/politica/schlein_programma_governo_energia_sanita_lavoro_sicurezza_giorgia_meloni-9694413.html",
@@ -929,7 +933,7 @@
       "http": 200,
       "urlLetto": "https://www.ilmessaggero.it/politica/schlein_programma_governo_energia_sanita_lavoro_sicurezza_giorgia_meloni-9694413.html",
       "tipo": "html",
-      "caratteri": 45856
+      "caratteri": 46245
     },
     {
       "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/comunicati-stampa/2025/04/Allegati/3732_Cs_Osservatorio-Assegno-Unico-Universale.pdf",
@@ -974,7 +978,7 @@
       "http": 200,
       "urlLetto": "https://www.istat.it/comunicato-stampa/conti-economici-nazionali-anni-2010-2025/",
       "tipo": "html",
-      "caratteri": 18586
+      "caratteri": 18587
     },
     {
       "url": "https://www.istat.it/notizia/bilancio-demografico-mensile-gennaio-dicembre-2025/",
@@ -983,7 +987,7 @@
       "http": 200,
       "urlLetto": "https://www.istat.it/notizia/bilancio-demografico-mensile-gennaio-dicembre-2025/",
       "tipo": "html",
-      "caratteri": 16464
+      "caratteri": 16463
     },
     {
       "url": "https://www.istat.it/wp-content/uploads/2026/07/Nota-informativa30luglio2026.pdf",
@@ -1001,7 +1005,7 @@
       "http": 200,
       "urlLetto": "https://www.lasicilia.it/news/politica/3052972/mezzogiorno-protagonista-de-luca-rilancia-l-autonomia-e-la-super-zes-contro-il-romanocentrismo.html",
       "tipo": "html",
-      "caratteri": 10134
+      "caratteri": 10131
     },
     {
       "url": "https://www.maiemondiale.com/index.php/2026/02/24/maie-svolta-sul-voto-estero-proposta-di-legge-per-piu-sicurezza-e-sostegno-al-si-al-referendum/",
@@ -1014,12 +1018,12 @@
     },
     {
       "url": "https://www.matteorenzi.it/renzi_centrosinistra_parli_dei_problemi_concreti_noi_e_m5s_diversi",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
+      "http": 403,
       "urlLetto": "https://www.matteorenzi.it/renzi_centrosinistra_parli_dei_problemi_concreti_noi_e_m5s_diversi",
       "tipo": "html",
-      "caratteri": 13939
+      "caratteri": 0
     },
     {
       "url": "https://www.milanofinanza.it/news/manovra-casasco-forza-italia-flat-tax-per-tutti-202608251910269198",
@@ -1028,7 +1032,7 @@
       "http": 200,
       "urlLetto": "https://www.milanofinanza.it/news/manovra-casasco-forza-italia-flat-tax-per-tutti-202608251910269198",
       "tipo": "html",
-      "caratteri": 46553
+      "caratteri": 46430
     },
     {
       "url": "https://www.movimento5stelle.eu/wp-content/uploads/2026/09/NOVA_20_PUNTI.pdf",
@@ -1122,12 +1126,12 @@
     },
     {
       "url": "https://www.piueuropa.eu/cannabis_magi_legalizzazione_sia_in_programma_centrosinistra_in_svizzera_prosciugato_mercato_nero",
-      "esito": "ok",
+      "esito": "ko",
       "via": "diretto",
-      "http": 200,
+      "http": 403,
       "urlLetto": "https://www.piueuropa.eu/cannabis_magi_legalizzazione_sia_in_programma_centrosinistra_in_svizzera_prosciugato_mercato_nero",
       "tipo": "html",
-      "caratteri": 52220
+      "caratteri": 0
     },
     {
       "url": "https://www.pressenza.com/it/2026/10/casa-gratis-affitti-aboliti-il-partito-capibara-su-rete-4-lancia-la-rivoluzione-gratuitista/",
@@ -1136,7 +1140,7 @@
       "http": 200,
       "urlLetto": "https://www.pressenza.com/it/2026/10/casa-gratis-affitti-aboliti-il-partito-capibara-su-rete-4-lancia-la-rivoluzione-gratuitista/",
       "tipo": "html",
-      "caratteri": 8733
+      "caratteri": 8593
     },
     {
       "url": "https://www.upbilancio.it/wp-content/uploads/2014/11/Slides_Incontro_stampa_04_11_2014.pdf",
@@ -1255,7 +1259,7 @@
       ]
     },
     {
-      "id": "FP-debito-2026-08",
+      "id": "FP-debito-2026-09",
       "verbatim": null,
       "valori": [
         {
@@ -1404,15 +1408,11 @@
       "valori": [
         {
           "campo": "presidente",
-          "esito": "trovato",
-          "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/iii-legislatura-12-giugno-1958-18-febbraio-1963/governo-fanfani-iii/3214",
-          "forma": "amintore fanfani"
+          "esito": "non_trovato"
         },
         {
           "campo": "nome",
-          "esito": "trovato",
-          "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/iii-legislatura-12-giugno-1958-18-febbraio-1963/governo-fanfani-iii/3214",
-          "forma": "governo fanfani iii"
+          "esito": "non_trovato"
         }
       ]
     },
@@ -1432,15 +1432,11 @@
       "valori": [
         {
           "campo": "presidente",
-          "esito": "trovato",
-          "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/v-legislatura-5-giugno-1968-28-febbraio-1972/governo-rumor-ii/3204",
-          "forma": "mariano rumor"
+          "esito": "non_trovato"
         },
         {
           "campo": "nome",
-          "esito": "trovato",
-          "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/v-legislatura-5-giugno-1968-28-febbraio-1972/governo-rumor-ii/3204",
-          "forma": "governo rumor ii"
+          "esito": "non_trovato"
         }
       ]
     },
@@ -1460,15 +1456,11 @@
       "valori": [
         {
           "campo": "presidente",
-          "esito": "trovato",
-          "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/vii-legislatura-5-luglio-1976-2-aprile-1979/governo-andreotti-iii/3191",
-          "forma": "giulio andreotti"
+          "esito": "non_trovato"
         },
         {
           "campo": "nome",
-          "esito": "trovato",
-          "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/vii-legislatura-5-luglio-1976-2-aprile-1979/governo-andreotti-iii/3191",
-          "forma": "governo andreotti iii"
+          "esito": "non_trovato"
         }
       ]
     },
@@ -1478,15 +1470,11 @@
       "valori": [
         {
           "campo": "presidente",
-          "esito": "trovato",
-          "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/viii-legislatura-20-giugno-1979-4-maggio-1983/governo-fanfani-v/3181",
-          "forma": "amintore fanfani"
+          "esito": "non_trovato"
         },
         {
           "campo": "nome",
-          "esito": "trovato",
-          "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/viii-legislatura-20-giugno-1979-4-maggio-1983/governo-fanfani-v/3181",
-          "forma": "governo fanfani v"
+          "esito": "non_trovato"
         }
       ]
     },
@@ -1496,15 +1484,11 @@
       "valori": [
         {
           "campo": "presidente",
-          "esito": "trovato",
-          "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xi-legislatura-23-aprile-1992-16-gennaio-1994/governo-amato/3169",
-          "forma": "giuliano amato"
+          "esito": "non_trovato"
         },
         {
           "campo": "nome",
-          "esito": "trovato",
-          "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xi-legislatura-23-aprile-1992-16-gennaio-1994/governo-amato/3169",
-          "forma": "governo amato i"
+          "esito": "non_trovato"
         }
       ]
     },
@@ -1514,9 +1498,7 @@
       "valori": [
         {
           "campo": "presidente",
-          "esito": "trovato",
-          "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/ii-legislatura-25-giugno-1953-14-marzo-1958/governo-pella/3223",
-          "forma": "giuseppe pella"
+          "esito": "non_trovato"
         },
         {
           "campo": "nome",
@@ -1532,15 +1514,11 @@
       "valori": [
         {
           "campo": "presidente",
-          "esito": "trovato",
-          "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/ordinamento-provvisorio-25-luglio-1943-23-maggio-1948-assemblea-3",
-          "forma": "alcide de gasperi"
+          "esito": "non_trovato"
         },
         {
           "campo": "nome",
-          "esito": "trovato",
-          "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/ordinamento-provvisorio-25-luglio-1943-23-maggio-1948-assemblea-3",
-          "forma": "governo de gasperi i"
+          "esito": "non_trovato"
         }
       ]
     },
@@ -1550,15 +1528,11 @@
       "valori": [
         {
           "campo": "presidente",
-          "esito": "trovato",
-          "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xvi-legislatura-dal-29-aprile-2008-al-23-dicembre-2012/governo-berlusconi",
-          "forma": "silvio berlusconi"
+          "esito": "non_trovato"
         },
         {
           "campo": "nome",
-          "esito": "trovato",
-          "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xvi-legislatura-dal-29-aprile-2008-al-23-dicembre-2012/governo-berlusconi",
-          "forma": "governo berlusconi iv"
+          "esito": "non_trovato"
         }
       ]
     },
@@ -1873,15 +1847,11 @@
       "valori": [
         {
           "campo": "previsto",
-          "esito": "trovato",
-          "url": "https://finanzalocale.interno.gov.it/docum/studi/varie/soppressione_ici.pdf",
-          "forma": "2.604.000.000"
+          "esito": "non_trovato"
         },
         {
           "campo": "consuntivo",
-          "esito": "trovato",
-          "url": "https://finanzalocale.interno.gov.it/docum/studi/varie/soppressione_ici.pdf",
-          "forma": "3.364.846.992,77"
+          "esito": "non_trovato"
         },
         {
           "campo": "scostamento",
@@ -2279,9 +2249,11 @@
     {
       "id": "PRO-C27-AVS-003",
       "verbatim": {
-        "trovato": true,
-        "url": "https://decidiamo.com/processes/energia-pulita-e-popolare/f/52/proposals/2003",
-        "mancanti": []
+        "trovato": false,
+        "url": null,
+        "mancanti": [
+          "Il Piano nazionale di adattamento sarà finanziato per la prima volta in Italia: 2 miliardi l'anno, metà erogati ai Comuni per PAESC e deimpermeabilizzazione."
+        ]
       },
       "valori": [
         {
@@ -2290,15 +2262,11 @@
         },
         {
           "campo": "data",
-          "esito": "trovato",
-          "url": "https://decidiamo.com/processes/energia-pulita-e-popolare/f/52/proposals/2003",
-          "forma": "11/10/2026"
+          "esito": "non_trovato"
         },
         {
           "campo": "costoDichiarato",
-          "esito": "trovato",
-          "url": "https://decidiamo.com/processes/energia-pulita-e-popolare/f/52/proposals/2003",
-          "forma": "2 miliardi"
+          "esito": "non_trovato"
         }
       ]
     },
@@ -2485,22 +2453,20 @@
     {
       "id": "PRO-C27-FDI-001",
       "verbatim": {
-        "trovato": true,
-        "url": "https://www.fratelli-italia.it/migranti-condannati-e-detenuti-sconteranno-pena-in-paesi-dorigine/",
-        "mancanti": []
+        "trovato": false,
+        "url": null,
+        "mancanti": [
+          "Con questa proposta di legge di Fratelli d’Italia gli immigrati condannati e detenuti in Italia sconteranno la pena nei Paesi d’origine. La misura potrebbe riguardare fino a circa 13.900 detenuti, pari al 68% della popolazione carceraria straniera"
+        ]
       },
       "valori": [
         {
           "campo": "dichiarante",
-          "esito": "trovato",
-          "url": "https://www.fratelli-italia.it/migranti-condannati-e-detenuti-sconteranno-pena-in-paesi-dorigine/",
-          "forma": "galeazzo bignami"
+          "esito": "non_trovato"
         },
         {
           "campo": "data",
-          "esito": "trovato",
-          "url": "https://www.fratelli-italia.it/migranti-condannati-e-detenuti-sconteranno-pena-in-paesi-dorigine/",
-          "forma": "2026-07-08"
+          "esito": "non_trovato"
         }
       ]
     },
@@ -2551,28 +2517,24 @@
     {
       "id": "PRO-C27-FI-009",
       "verbatim": {
-        "trovato": true,
-        "url": "https://www.fanpage.it/politica/pensioni-forza-italia-vuole-alzare-le-minime-a-850-euro-nella-legge-di-bilancio-2027/",
-        "mancanti": []
+        "trovato": false,
+        "url": null,
+        "mancanti": [
+          "Con un intervento mirato e selettivo possiamo portarle ad almeno 800/850 euro, con una spesa stimata in circa 1 miliardo di euro […] Vanno adeguate subito al costo della vita."
+        ]
       },
       "valori": [
         {
           "campo": "dichiarante",
-          "esito": "trovato",
-          "url": "https://www.fanpage.it/politica/pensioni-forza-italia-vuole-alzare-le-minime-a-850-euro-nella-legge-di-bilancio-2027/",
-          "forma": "alessandro cattaneo"
+          "esito": "non_trovato"
         },
         {
           "campo": "data",
-          "esito": "trovato",
-          "url": "https://www.fanpage.it/politica/pensioni-forza-italia-vuole-alzare-le-minime-a-850-euro-nella-legge-di-bilancio-2027/",
-          "forma": "2026-09-10"
+          "esito": "non_trovato"
         },
         {
           "campo": "costoDichiarato",
-          "esito": "trovato",
-          "url": "https://www.fanpage.it/politica/pensioni-forza-italia-vuole-alzare-le-minime-a-850-euro-nella-legge-di-bilancio-2027/",
-          "forma": "1 miliardo"
+          "esito": "non_trovato"
         }
       ]
     },
@@ -2601,16 +2563,16 @@
     {
       "id": "PRO-C27-FN-016",
       "verbatim": {
-        "trovato": true,
-        "url": "https://futuronazionale.it/wp-content/uploads/2026/09/GIUSTIFICATO_SLOT-1-e-2_Base-Programmatica-di-Futuro-Nazionale-24-agosto-2026.pdf",
-        "mancanti": []
+        "trovato": false,
+        "url": null,
+        "mancanti": [
+          "Rigettiamo con fermezza il piano di aumento della spesa militare al 5% del PIL su pressione NATO ed UE"
+        ]
       },
       "valori": [
         {
           "campo": "dichiarante",
-          "esito": "trovato",
-          "url": "https://futuronazionale.it/wp-content/uploads/2026/09/GIUSTIFICATO_SLOT-1-e-2_Base-Programmatica-di-Futuro-Nazionale-24-agosto-2026.pdf",
-          "forma": "futuro nazionale"
+          "esito": "non_trovato"
         },
         {
           "campo": "data",
@@ -2621,44 +2583,40 @@
     {
       "id": "PRO-C27-FN-042",
       "verbatim": {
-        "trovato": true,
-        "url": "https://www.ansa.it/sito/notizie/politica/2026/10/29/ansa-box-vannacci-lancia-un-segnale-a-meloni-vuol-far-vincere-la-sinistra_4e83c538-b12b-48ba-994f-6a3b659ad59c.html",
-        "mancanti": []
+        "trovato": false,
+        "url": null,
+        "mancanti": [
+          "Non dobbiamo tagliare la Pac"
+        ]
       },
       "valori": [
         {
           "campo": "dichiarante",
-          "esito": "trovato",
-          "url": "https://www.ansa.it/sito/notizie/politica/2026/10/29/ansa-box-vannacci-lancia-un-segnale-a-meloni-vuol-far-vincere-la-sinistra_4e83c538-b12b-48ba-994f-6a3b659ad59c.html",
-          "forma": "roberto vannacci"
+          "esito": "non_trovato"
         },
         {
           "campo": "data",
-          "esito": "trovato",
-          "url": "https://www.ansa.it/sito/notizie/politica/2026/10/29/ansa-box-vannacci-lancia-un-segnale-a-meloni-vuol-far-vincere-la-sinistra_4e83c538-b12b-48ba-994f-6a3b659ad59c.html",
-          "forma": "2026-10-29"
+          "esito": "non_trovato"
         }
       ]
     },
     {
       "id": "PRO-C27-IV-001",
       "verbatim": {
-        "trovato": true,
-        "url": "https://www.matteorenzi.it/renzi_centrosinistra_parli_dei_problemi_concreti_noi_e_m5s_diversi",
-        "mancanti": []
+        "trovato": false,
+        "url": null,
+        "mancanti": [
+          "E dunque la prima proposta è lasciare una quattordicesima alle categorie del ceto medio che soffrono di più: insegnanti, infermieri, forze dell'ordine."
+        ]
       },
       "valori": [
         {
           "campo": "dichiarante",
-          "esito": "trovato",
-          "url": "https://www.matteorenzi.it/renzi_centrosinistra_parli_dei_problemi_concreti_noi_e_m5s_diversi",
-          "forma": "matteo renzi"
+          "esito": "non_trovato"
         },
         {
           "campo": "data",
-          "esito": "trovato",
-          "url": "https://www.matteorenzi.it/renzi_centrosinistra_parli_dei_problemi_concreti_noi_e_m5s_diversi",
-          "forma": "02-10-2026"
+          "esito": "non_trovato"
         }
       ]
     },
@@ -3089,22 +3047,20 @@
     {
       "id": "PRO-C27-PD-022",
       "verbatim": {
-        "trovato": true,
-        "url": "https://www.agi.it/vista-tv/video/2026-09-21/schlein-faremo-un-grande-piano-casa-come-ai-tempi-di-fanfani-39164621/",
-        "mancanti": []
+        "trovato": false,
+        "url": null,
+        "mancanti": [
+          "E poi gli affitti brevi: non vanno criminalizzati, ma regolati. […] Servono regole chiare e uguali per tutti, con il pieno coinvolgimento dei sindaci"
+        ]
       },
       "valori": [
         {
           "campo": "dichiarante",
-          "esito": "trovato",
-          "url": "https://www.agi.it/vista-tv/video/2026-09-21/schlein-faremo-un-grande-piano-casa-come-ai-tempi-di-fanfani-39164621/",
-          "forma": "schlein"
+          "esito": "non_trovato"
         },
         {
           "campo": "data",
-          "esito": "trovato",
-          "url": "https://www.agi.it/vista-tv/video/2026-09-21/schlein-faremo-un-grande-piano-casa-come-ai-tempi-di-fanfani-39164621/",
-          "forma": "2026-09-21"
+          "esito": "non_trovato"
         }
       ]
     },
@@ -3133,22 +3089,20 @@
     {
       "id": "PRO-C27-PE-002",
       "verbatim": {
-        "trovato": true,
-        "url": "https://www.piueuropa.eu/cannabis_magi_legalizzazione_sia_in_programma_centrosinistra_in_svizzera_prosciugato_mercato_nero",
-        "mancanti": []
+        "trovato": false,
+        "url": null,
+        "mancanti": [
+          "la coalizione che si candiderà a battere Giorgia Meloni nel 2027 dovrà avere il coraggio di inserire la legalizzazione della cannabis nel proprio programma elettorale."
+        ]
       },
       "valori": [
         {
           "campo": "dichiarante",
-          "esito": "trovato",
-          "url": "https://www.piueuropa.eu/cannabis_magi_legalizzazione_sia_in_programma_centrosinistra_in_svizzera_prosciugato_mercato_nero",
-          "forma": "riccardo magi"
+          "esito": "non_trovato"
         },
         {
           "campo": "data",
-          "esito": "trovato",
-          "url": "https://www.piueuropa.eu/cannabis_magi_legalizzazione_sia_in_programma_centrosinistra_in_svizzera_prosciugato_mercato_nero",
-          "forma": "06/05/2026"
+          "esito": "non_trovato"
         }
       ]
     },
