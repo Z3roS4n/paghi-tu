@@ -77,12 +77,12 @@ sotto), la spesa per «Ordine pubblico e sicurezza» per residente di /spesa (gi
 |---|---|---|---|---|
 | 1 | 0-4 s | Il gancio | fondo carta; ritaglio della transenna bianca e rossa a 820 px, in basso al centro (y 1220-1560); domanda 64 px in alto (y 320); cifra al centro (y 760); sotto «l'unica spesa scritta nel decreto» 56 px | «4.933.831 €» 190 px, l'unico conteggio del video |
 | 2 | 4-12 s | A cosa serve | taglio; titolo «Militari in più a Milano» 64 px; sotto la cifra «fino al 31 dicembre 2026» 56 px; la transenna resta nello stesso punto | «500» 300 px (y 760) |
-| 3 | 12-24 s | Il conto del decreto | scena principale: titolo «DL 190: le norme e le cifre» 56 px; una colonna di cinque cartellini di carta 920 × 150 px, Figtree 48 px: «art. 8 · 4.933.831 €» nell'accento in cima, sotto «le altre norme», «art. 7-bis · social e minori», «art. 8-bis · cybersicurezza e grandi eventi», «art. 9 · invarianza»; su ognuno dei quattro sotto si stampa il timbro di carta «senza nuovi oneri» 48 px mentre Giulio dice «nessuna spesa» | «4.933.831 €» 64 px nell'accento |
+| 3 | 12-24 s | Il conto del decreto | scena principale: titolo «DL 190: le norme e le cifre» 56 px; due cartellini di carta 920 × 320 px uno sotto l'altro, Figtree 48 px: «art. 8 · 4.933.831 €» nell'accento in cima, sotto «tutto il resto · clausola di invarianza (art. 9)»; sul secondo si stampa il timbro di carta «senza nuovi oneri» 48 px mentre Giulio dice «non ci sono nuovi costi» (gli articoli 7-bis e 8-bis, aggiunti in commissione e non ancora legge, restano alle scene 6-7) | «4.933.831 €» 64 px nell'accento |
 | 4 | 24-31 s | Sul sito | registrazione dello schermo di paghitu.it/atti su telefono, 760 px di larghezza, ferma sulla scheda del DL 190 («Spese ed entrate in meno, somma delle misure 2026: 4,934 mln €») e poi sulla misura `m01`; titolo «DL 190, ottobre 2026» 64 px in alto | «4,934 mln €» 160 px sopra il telefono, a y 420 |
-| 5 | 31-36 s | Da dove vengono | taglio; titolo «Copertura» 64 px; due cartellini 920 × 180 px: «fondo speciale di parte corrente» e «accantonamento del Ministero della difesa» nell'accento | nessuna cifra nuova |
+| 5 | 31-36 s | Da dove vengono | taglio; titolo «Copertura» 64 px; due cartellini 920 × 300 px: «fondo speciale di parte corrente» e «accantonamento del Ministero della difesa» nell'accento | nessuna cifra nuova |
 | 6 | 36-44 s | Alla Camera | taglio; titolo «Aggiunti in commissione» 64 px; ritaglio dello smartphone a schermo spento a 640 px al centro (y 900-1450); sopra due etichette 48 px: «verifica dell'età per i social» e «cybersicurezza nei grandi eventi» | nessuna cifra nuova |
 | 7 | 44-52 s | Chi controlla, con quali soldi | taglio; titolo «AGCOM» 96 px; sotto «con i contributi degli operatori» 56 px; lo smartphone resta nello stesso punto e alla stessa misura | nessuna cifra nuova |
-| 8 | 52-56 s | Il parere | taglio; titolo «Commissione Bilancio, 3 dicembre» 56 px; al centro «parere favorevole» 96 px; sotto «testo C. 3159-A, per l'Aula» 48 px | nessuna cifra nuova |
+| 8 | 52-56 s | Il parere | taglio; titolo «Commissione Bilancio, 3 dicembre» 56 px; lo smartphone della scena 7 resta nello stesso punto e alla stessa misura; sopra «parere favorevole» 96 px e «testo C. 3159-A, per l'Aula» 48 px | nessuna cifra nuova |
 | 9 | 56-60 s | Chiusura | torna la transenna della scena 1, stesso punto e stessa misura; torna «4.933.831 €» 190 px a y 760, già pronta (senza conteggio); il timbro «TU» si stampa | «paghitu.it» 64 px, «Hai visto un errore? Segnalalo» 40 px |
 
 Transizioni: tagli e dissolvenze brevi, nessun morph. Un solo conteggio, la cifra della scena 1. Le cifre protagoniste
@@ -102,12 +102,14 @@ Allora: servono per cinquecento militari in più a Milano, per il controllo del 
 E il resto del decreto? Il testo dice che non ci sono nuovi costi: si fa con le risorse che ci sono già. Sul sito trovi anche da dove vengono i soldi: un fondo del ministero della Difesa.
 [pausa] Ora il decreto è alla Camera. In commissione hanno aggiunto la verifica dell'età per i social, e la cybersicurezza nei grandi eventi.
 Chi controlla i social? L'Autorità per le comunicazioni. Con quali soldi? Per il governo, con i contributi che pagano gli operatori.
-Anche qui, NESSUNA spesa nuova.
+Anche qui, NESSUNA risorsa in più.
 Quindi, ricapitolando: una sola cifra, e molte regole senza costi scritti. Su paghitu punto it.
 ```
-138 parole (conteggio con `wc -w` sul solo testo della voce, `[pausa]` compreso), due cifre (4.933.831 euro,
+139 parole (conteggio con `wc -w` sul solo testo della voce, `[pausa]` compreso), due cifre (4.933.831 euro,
 500 militari; la data del 31 dicembre non conta), sotto le sette del formato. La cifra che regge è 4.933.831 euro,
-detta intera come la scrive la norma. Nessun «quasi» né «più di». Il maiuscolo è su «nessuna». «Un fondo del ministero
+detta intera come la scrive la norma. Nessun «quasi» né «più di». Il maiuscolo è su «nessuna»: «nessuna risorsa in più» segue «per il governo» e rende «nell'ambito delle risorse
+disponibili nel proprio bilancio» (AGCOM) e «senza nuovi o maggiori oneri» (Agenzia) del bollettino, non un
+accertamento del sito. «Un fondo del ministero
 della Difesa» semplifica «fondo speciale di parte corrente, accantonamento Ministero della difesa» delle note del sito;
 «il testo dice che non ci sono nuovi costi» rende la clausola di invarianza dell'art. 9; «per il governo» attribuisce
 il chiarimento a chi l'ha dato in seduta, senza giudicarlo. Nessun nome di partito, ministro o sottosegretario, nessun

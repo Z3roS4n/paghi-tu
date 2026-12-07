@@ -110,17 +110,18 @@ Quante persone usano l'APE sociale? Per il duemilaventisette la stima è… circ
 Allora: si chiede dai sessantatré anni e mezzo, se sei disoccupato, assisti un familiare con disabilità grave, hai un'invalidità grave o fai un lavoro gravoso.
 E le domande crescono: diciassettemila nel duemilaventiquattro, venticinquemila quest'anno.
 [pausa] La manovra la proroga di un anno. E il conto più alto non arriva subito: trecentosettanta milioni nel duemilaventotto.
-Il tre dicembre il governo ha proposto di aprirla anche a chi ha il primo contributo dal novantasei, con una pensione minima.
+Il tre dicembre il governo ha proposto di aprirla anche a chi ha il primo contributo dal novantasei, se la pensione arriva a una soglia.
 Sul sito, fra gli atti: a ottobre il decreto sull'ex ILVA l'aveva già rifinanziata.
 Quindi, ricapitolando: più domande ogni anno, e una proposta per allargarla. Che NON è ancora legge. Su paghitu punto it.
 ```
-121 parole (conteggio con `wc -w` sul solo testo della voce, `[pausa]` compreso), sei cifre (27.000, 63 anni e
+124 parole (conteggio con `wc -w` sul solo testo della voce, `[pausa]` compreso), sei cifre (27.000, 63 anni e
 mezzo, 17.000, 25.000, 370 milioni, 1996), sotto le sette del formato. La cifra che regge è circa 27.000, detta intera
 con il «circa» della relazione tecnica. «Diciassettemila» è 17.200 arrotondato; «venticinquemila» è il «25.000 circa»
 della relazione; «sessantatré anni e mezzo» è 63 anni e 6 mesi detto semplice (a schermo resta «63 anni e 6 mesi»);
 «trecentosettanta milioni» è la cifra della relazione. Un solo «circa» e nessun «quasi» o «più di». Il maiuscolo è su
-«non». «Con una pensione minima» semplifica «a condizione che l'importo della pensione […] risulti non inferiore
-all'importo soglia»: se il titolare preferisce, «se la pensione supera una soglia». «Il governo ha proposto» è il fatto
+«non». «Se la pensione arriva a una soglia» semplifica «a condizione che l'importo della pensione […] risulti non
+inferiore all'importo soglia» (corretto dal verificatore il 7/12: «con una pensione minima» si poteva confondere con il
+trattamento minimo). «Il governo ha proposto» è il fatto
 del bollettino (deposito dell'emendamento), senza motivi attribuiti; nessun nome di partito o di ministro.
 
 ## Ritagli

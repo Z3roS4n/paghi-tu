@@ -74,7 +74,7 @@ gli anni, come fa l'UPB), qualunque nome di governo o ministro degli anni con gl
 | # | Tempi | Soggetto | Grafico o ritaglio | Cifra protagonista |
 |---|---|---|---|---|
 | 1 | 0-4 s | Il gancio | fondo carta; ritaglio del bersaglio con la freccetta piantata fuori dal centro a 720 px, in basso al centro (y 1180-1560); domanda 64 px in alto (y 320); cifra al centro (y 760); sotto «punti di PIL: l'errore medio, 2000-2025» 56 px | «0,91» 300 px, l'unico conteggio del video |
-| 2 | 4-12 s | Cosa si confronta | taglio; titolo «Previsto contro misurato» 64 px; due cartellini di carta 920 × 220 px uno sotto l'altro, Figtree 48 px: «autunno · la previsione del MEF» e «aprile dopo · il primo dato ISTAT»; entrano mentre Giulio li dice; il bersaglio resta nello stesso punto | nessuna cifra nuova |
+| 2 | 4-12 s | Cosa si confronta | taglio; titolo «La stima e il dato» 64 px; due cartellini di carta 920 × 220 px uno sotto l'altro, Figtree 48 px: «autunno · la previsione del MEF» e «aprile dopo · il primo dato ISTAT»; entrano mentre Giulio li dice; il bersaglio resta nello stesso punto | nessuna cifra nuova |
 | 3 | 12-20 s | Ottimiste | taglio; titolo «Il disavanzo è venuto più alto» 56 px; il bersaglio è al centro a 900 px già al taglio (stessa immagine, più grande: nessun movimento di camera); un cerchio nell'accento intorno alla freccetta fuori centro | «0,91» 96 px accanto alla freccetta |
 | 4 | 20-27 s | Quanto pesa | taglio; titolo «Disavanzo 2025» 64 px; sotto «sul sito, in % del PIL» 48 px; a destra, piccola, «errore medio 0,91 punti» 64 px in ardesia | «-3,1%» 260 px (y 760) |
 | 5 | 27-35 s | Gli anni eccezionali | taglio; titolo «Anni esclusi» 64 px; quattro cartellini 920 × 150 px, Figtree 48 px: «2009 · crisi finanziaria», «2020 · pandemia», «2022 · bonus edilizi», «2023 · bonus edilizi»; sotto «senza questi anni» 48 px | «0,37» 160 px (y 1250) |
@@ -101,14 +101,15 @@ In media il disavanzo è venuto più alto del previsto. Previsioni ottimiste.
 Quanto pesa quasi un punto? Sul sito, il disavanzo del duemilaventicinque è intorno al tre per cento del PIL.
 [pausa] Togli gli anni eccezionali: la crisi, la pandemia, i bonus edilizi. Fino al duemilaquattordici l'errore resta di più di mezzo punto. Dopo, va sotto zero: i conti vengono un po' MEGLIO delle previsioni.
 E sugli interessi, nessun errore sistematico.
-Quindi, ricapitolando: per anni ottimiste, negli ultimi dieci molto meno. Su paghitu punto it.
+Quindi, ricapitolando: per anni ottimiste. Tolti gli anni eccezionali, negli ultimi dieci no. Su paghitu punto it.
 ```
-128 parole (conteggio con `wc -w` sul solo testo della voce, `[pausa]` compreso), quattro cifre (0,91; 3%;
+131 parole (conteggio con `wc -w` sul solo testo della voce, `[pausa]` compreso), quattro cifre (0,91; 3%;
 più di mezzo punto; sotto zero; gli anni non contano), sotto le sette del formato. La cifra che regge è 0,91, detta
 intera come la scrive l'UPB. «Quasi un punto» è 0,91 detto semplice; «intorno al tre per cento» è il -3,1% del sito
 arrotondato e senza il segno (il disavanzo detto in positivo, come fa R48); «più di mezzo punto» è 0,65; «sotto zero» è
 -0,14, con la spiegazione del segno data dall'UPB. «Quasi» e «più di» sono uno ciascuno su quattro cifre. «Negli ultimi
-dieci» è il periodo 2015-2025 detto semplice (a schermo resta «2015-2025»). Il maiuscolo è su «meglio». Nessun nome di
+dieci» è il periodo 2015-2025 detto semplice (a schermo resta «2015-2025»), sempre con «tolti gli anni eccezionali»:
+con tutti gli anni l'errore medio del MEF nel 2015-2025 è 1,03 (Tab. 2), più alto che nel 2000-2014 (0,82). Il maiuscolo è su «meglio». Nessun nome di
 governo o ministro: l'UPB parla del MEF come istituzione, e nessuna causa del miglioramento oltre a quelle che l'UPB
 scrive (le riforme del 2014 si citano solo in didascalia, con le parole dell'UPB «possano aver contribuito»).
 

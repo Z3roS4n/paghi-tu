@@ -1,4 +1,4 @@
-# R62 — Quanto spende lo Stato per le lingue minoritarie
+# R62 — Lingue minoritarie: quanto divide lo Stato con la legge 482
 
 - **Uscita prevista:** venerdì 18 dicembre 2026
 - **Stato:** idea (7/12/2026, routine, binario 4: idea dalla notizia del DPCM del 5 ottobre 2026 che ripartisce i fondi
@@ -8,8 +8,9 @@
   e la scheda spiega perché) · la cifra viene dalla Gazzetta Ufficiale (fonte primaria)
 - **Perché adesso:** l'1 dicembre la Gazzetta ha pubblicato il decreto del Presidente del Consiglio che divide i soldi
   del 2026 per le lingue e le culture tutelate dalla legge 482 del 1999: quanto c'è, a chi va, e quanto valevano i
-  progetti presentati. È una delle voci più piccole del bilancio, con un riparto scritto riga per riga. La domanda:
-  quanto spende lo Stato per le lingue minoritarie, e basta?
+  progetti presentati, con un riparto scritto riga per riga. La domanda: quanto dà lo Stato con la legge sulle lingue
+  minoritarie? (È il fondo degli artt. 9 e 15 della legge 482, non tutta la spesa pubblica per le minoranze: per
+  questo il gancio dice «con la legge 482»; correzione del verificatore del 7/12.)
 - **Cosa c'è di nuovo rispetto ai video già fatti:** nessun video ha parlato di minoranze linguistiche, della legge
   482/1999 o di un riparto fra regioni. R09 ha raccontato le voci piccole della spesa per residente (difesa, sicurezza,
   ambiente, cultura, casa): qui nessuna cifra per residente e nessuna voce COFOG. La cifra protagonista (2.622.506
@@ -33,27 +34,27 @@
 - **La legge:** art. 2 della legge 482/1999 (Normattiva): «la Repubblica tutela la lingua e la cultura delle popolazioni
   albanesi, catalane, germaniche, greche, slovene e croate e di quelle parlanti il francese, il franco-provenzale, il
   friulano, il ladino, l'occitano e il sardo».
-- **Fonte primaria:** Gazzetta Ufficiale, Serie generale n. 280 dell'1/12/2026, DPCM 5 ottobre 2026 (premesse p. 13,
-  artt. 1-2 pp. 13-14); legge 15 dicembre 1999, n. 482, art. 2.
+- **Fonte primaria:** Gazzetta Ufficiale, Serie generale n. 280 dell'1/12/2026, DPCM 5 ottobre 2026 (premesse pp. 13-14,
+  artt. 1-2 pp. 14-15); legge 15 dicembre 1999, n. 482, art. 2.
 - **Data:** martedì 1 dicembre 2026 (decreto del 5 ottobre).
 - **Link:** PDF della Gazzetta https://www.gazzettaufficiale.it/eli/gu/2026/12/01/280/sg/pdf · sommario
   https://www.gazzettaufficiale.it/eli/gu/2026/12/01/280/SG/html · legge 482/1999, art. 2
   https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999-12-15;482~art2 · https://www.paghitu.it/atti
 
 ## Gancio
-Domanda a 64 px in alto (y 320): «Quanto spende lo Stato per le lingue minoritarie?» (0-1,5 s). Poi al centro (y 760)
+Domanda a 64 px in alto (y 320): «Lingue minoritarie: quanto dà lo Stato con la legge 482?» (0-1,5 s). Poi al centro (y 760)
 «2.622.506 €» a 200 px con la maschera e il conteggio, sotto «nel 2026, in tutto» a 56 px (1,5-4 s). In basso il
 ritaglio del dizionario aperto.
 
 ## Numeri e fatti (letti sulla Gazzetta e sul sito il 7/12/2026)
 | Valore | Cosa | Pagina o fonte | Dove |
 |---|---|---|---|
-| «per un totale di euro 2.622.506,00» · art. 1: «relativi all'anno 2026, pari ad euro 2.622.506,00, sono ripartiti» | **cifra protagonista** | GU n. 280, DPCM 5/10/2026 | premesse e art. 1, p. 13 |
+| «per un totale di euro 2.622.506,00» · art. 1: «relativi all'anno 2026, pari ad euro 2.622.506,00, sono ripartiti» | **cifra protagonista** | GU n. 280, DPCM 5/10/2026 | premesse e art. 1, p. 14 |
 | «la Repubblica tutela la lingua e la cultura delle popolazioni albanesi, catalane, germaniche, greche, slovene e croate e di quelle parlanti il francese, il franco-provenzale, il friulano, il ladino, l'occitano e il sardo» | quali lingue | Normattiva, L. 482/1999 | art. 2 |
-| «Regione autonoma Friuli-Venezia Giulia della somma di euro 512.451,06 e alla Regione autonoma della Sardegna della somma di euro 649.160,24, per un importo complessivo di euro 1.161.611,30» | le quote dirette delle due regioni autonome | GU n. 280, DPCM | premesse, p. 13 |
-| art. 2: «Sardegna 649.160,24» · «Friuli-Venezia Giulia 512.451,06» · «Piemonte 505.524,13» · «Calabria 285.711,49» · «Veneto 200.137,38» · «Puglia 168.635,62» · «Totale 2.595.708,40» | le sei barre del riparto (le quote più grandi) | GU n. 280, DPCM | art. 2, tabella, p. 14 |
-| «sono risultati ammissibili per un importo di euro 2.883.693,84 a fronte della somma agli stessi destinata pari ad euro 1.382.219,70, e che tale ultima somma non è dunque sufficiente a finanziare tutti i progetti» | il «non lo sapevo»: i progetti ammessi valgono molto più dei soldi per regioni e comuni (si mostrano le due cifre accanto, senza rapporto calcolato) | GU n. 280, DPCM | premesse, p. 13 |
-| «procedere alla riduzione proporzionale dei finanziamenti per le lingue albanese, francoprovenzale, greca e occitana» | cosa succede quando i soldi non bastano | GU n. 280, DPCM | premesse, p. 13 |
+| «Regione autonoma Friuli-Venezia Giulia della somma di euro 512.451,06 e alla Regione autonoma della Sardegna della somma di euro 649.160,24, per un importo complessivo di euro 1.161.611,30» | le quote dirette delle due regioni autonome | GU n. 280, DPCM | premesse, p. 14 |
+| art. 2: «Sardegna 649.160,24» · «Friuli-Venezia Giulia 512.451,06» · «Piemonte 505.524,13» · «Calabria 285.711,49» · «Veneto 200.137,38» · «Puglia 168.635,62» · «Totale 2.595.708,40» | le sei barre del riparto (le quote più grandi) | GU n. 280, DPCM | art. 2, tabella, pp. 14-15 |
+| «sono risultati ammissibili per un importo di euro 2.883.693,84 a fronte della somma agli stessi destinata pari ad euro 1.382.219,70, e che tale ultima somma non è dunque sufficiente a finanziare tutti i progetti» | il «non lo sapevo»: i progetti ammessi valgono molto più dei soldi per regioni e comuni (si mostrano le due cifre accanto, senza rapporto calcolato) | GU n. 280, DPCM | premesse, p. 14 |
+| «procedere alla riduzione proporzionale dei finanziamenti per le lingue albanese, francoprovenzale, greca e occitana» | cosa succede quando i soldi non bastano | GU n. 280, DPCM | premesse, p. 14 |
 | «capitoli 484 «Spese connesse agli interventi di tutela delle minoranze linguistiche storiche» e 486 «Fondo nazionale per la tutela delle minoranze linguistiche»» · «bilancio di previsione della Presidenza del Consiglio dei ministri» | dove sono i soldi: già nel bilancio | GU n. 280, DPCM | premesse, pp. 12-13 |
 | «I decreti-legge, le leggi e i decreti legislativi che autorizzano una spesa o cambiano un'entrata» | perché sul sito non c'è: il registro non conta i DPCM che dividono soldi già stanziati | /atti | intestazione della pagina |
 
@@ -81,7 +82,7 @@ euro, i nomi dei dirigenti nelle premesse, qualunque dato su quante persone parl
 | 5 | 30-42 s | Più progetti che soldi | taglio; titolo «Regioni e comuni» 64 px; due colonne 920 × 760 px, larghe 300 px, asse da zero: «progetti ammessi · 2.883.693,84 €» in ardesia, «soldi disponibili · 1.382.219,70 €» nell'accento; etichette 48 px sotto, cifre 64 px sopra; la seconda cresce mentre Giulio dice «un milione e trecentottantamila» | «1.382.219,70 €» 64 px nell'accento |
 | 6 | 42-48 s | Il taglio | taglio; titolo «Ridotti in proporzione» 64 px; quattro cartellini 920 × 140 px, Figtree 48 px: «albanese», «francoprovenzale», «greco», «occitano», con una riga di forbici di carta che li attraversa | nessuna cifra nuova |
 | 7 | 48-55 s | Perché non è sul sito | registrazione dello schermo di paghitu.it/atti su telefono, 760 px di larghezza, ferma sull'intestazione («I decreti-legge, le leggi e i decreti legislativi che autorizzano una spesa…»); titolo «Leggi e decreti con una spesa» 56 px in alto; il cartello stradale resta nello stesso punto della scena 4 | nessuna cifra nuova |
-| 8 | 55-57 s | Dove trovarlo | taglio; titolo «Gazzetta Ufficiale, 1° dicembre» 64 px; sotto «DPCM 5 ottobre 2026» 56 px | nessuna cifra nuova |
+| 8 | 55-57 s | Dove trovarlo | taglio; titolo «Gazzetta Ufficiale, 1° dicembre» 64 px; frontespizio stilizzato del decreto (carta, 760 × 800 px, Courier 48 px) con «DPCM 5 ottobre 2026» e «legge 482/1999, artt. 9 e 15» | nessuna cifra nuova |
 | 9 | 57-61 s | Chiusura | torna il dizionario della scena 1, stesso punto e stessa misura; torna «2.622.506 €» 200 px a y 760, già pronta (senza conteggio); il timbro «TU» si stampa | «paghitu.it» 64 px, «Hai visto un errore? Segnalalo» 40 px |
 
 Transizioni: tagli e dissolvenze brevi, nessun morph. Un solo conteggio, la cifra della scena 1. Le cifre protagoniste
@@ -97,7 +98,7 @@ con «Allora» e «Quindi, ricapitolando», un solo maiuscolo, «…» prima del
 post (banda stretta, un po' di stanza, compressione, saturazione morbida, rumore rosa basso); musica a 0,3 fino alla
 fine. Traccia unica, mai spezzata.
 ```
-Quanto spende lo Stato per le lingue minoritarie? Per il duemilaventisei… due milioni seicentoventiduemila cinquecentosei euro.
+Quanto dà lo Stato con la legge sulle lingue minoritarie? Per il duemilaventisei… due milioni seicentoventiduemila cinquecentosei euro.
 Allora: una legge del novantanove tutela, fra le altre, le lingue albanese, greca, friulana, ladina, occitana e sarda.
 Il riparto è uscito in Gazzetta il primo dicembre. Le quote più grandi: Sardegna, Friuli Venezia Giulia e Piemonte.
 Sardegna e Friuli hanno una quota diretta: insieme, un milione e centosessantamila euro.
@@ -105,7 +106,7 @@ Sardegna e Friuli hanno una quota diretta: insieme, un milione e centosessantami
 Fra gli atti del sito non lo trovi: lì ci sono leggi e decreti con una spesa nuova, questo decreto divide soldi già in bilancio.
 Quindi, ricapitolando: una voce PICCOLA, e più progetti che soldi. Su paghitu punto it.
 ```
-137 parole (conteggio con `wc -w` sul solo testo della voce, `[pausa]` compreso), cinque cifre (2.622.506,
+139 parole (conteggio con `wc -w` sul solo testo della voce, `[pausa]` compreso), cinque cifre (2.622.506,
 1999, 1.160.000, quasi 3 milioni, 1.380.000), sotto le sette del formato. La cifra che regge è 2.622.506 euro, detta
 intera come la scrive il decreto. «Un milione e centosessantamila» è 1.161.611,30 arrotondato; «quasi tre milioni» è
 2.883.693,84; «un milione e trecentottantamila» è 1.382.219,70 arrotondato: un solo «quasi» su cinque cifre. Il
@@ -136,7 +137,7 @@ Fonte: https://www.gazzettaufficiale.it/eli/gu/2026/12/01/280/sg/pdf
 ```
 
 ## Da controllare prima del montaggio
-- **Tabella dell'art. 2:** rileggere sul PDF della Gazzetta (p. 14) le sei quote delle barre; la tabella dell'art. 4
+- **Tabella dell'art. 2:** rileggere sul PDF della Gazzetta (pp. 14-15) le sei quote delle barre; la tabella dell'art. 4
   divide le stesse somme per capitolo (Veneto 106.057,39 e 94.079,99): non mescolarle.
 - **Regola del registro:** l'esclusione dei DPCM è scritta nel runbook (binario 5) e nell'intestazione di /atti in forma
   positiva («I decreti-legge, le leggi e i decreti legislativi…»); se il titolare preferisce, la scena 7 si toglie e la
