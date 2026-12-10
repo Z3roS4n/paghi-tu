@@ -1,5 +1,502 @@
 [
   {
+    "id": "l-2026-228",
+    "tipo": "legge",
+    "numero": 228,
+    "data": "2026-11-27",
+    "titoloUfficiale": "Misure di consolidamento e sviluppo del settore agricolo.",
+    "titolo": "Settore agricolo: filiere, zootecnia, olivicoltura, Xylella e ricerca CREA",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 286,
+      "data": "2026-12-09",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG"
+      }
+    },
+    "inVigoreDal": "2026-12-24",
+    "cdm": null,
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": {
+      "url": "https://documenti.camera.it/leg19/pdl/pdf/leg.19.pdl.camera.2670.19PDL0169260.pdf"
+    },
+    "misure": [
+      {
+        "id": "l-2026-228-m01",
+        "articolo": "art. 1, c. 1",
+        "descrizione": "Incremento della dotazione del Fondo per la sovranità alimentare (art. 1, c. 424, L. 197/2022)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 30
+          },
+          {
+            "anno": 2027,
+            "mln": 40
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "La dotazione del Fondo per la sovranità alimentare, di cui all’articolo 1, comma 424, della legge 29 dicembre 2022, n. 197, è incrementata di 30 milioni di euro per l’anno 2026 e di 40 milioni di euro per l’anno 2027.",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-27;228~art1: c. 1, 30 mln 2026 e 40 mln 2027, citazione identica; coperture del c. 2 come in nota."
+        }
+      },
+      {
+        "id": "l-2026-228-m02",
+        "articolo": "art. 1, c. 3 (art. 1, cc. 425-bis e 425-quater, L. 197/2022)",
+        "descrizione": "Investimenti per l’aumento della produzione agricola nazionale, le filiere locali, le colture strategiche e l’allevamento di vitelli autoctoni",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 100
+          },
+          {
+            "anno": 2028,
+            "mln": 150
+          },
+          {
+            "anno": 2029,
+            "mln": 50
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 100 milioni di euro per l’anno 2027, di 150 milioni di euro per l’anno 2028 e di 50 milioni di euro per l’anno 2029.",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-27;228~art1: c. 3 (cc. 425-bis e 425-quater), 100, 150 e 50 mln 2027-2029, citazione identica, copertura FSC."
+        }
+      },
+      {
+        "id": "l-2026-228-m03",
+        "articolo": "art. 2, cc. 1 e 7",
+        "descrizione": "Credito d’imposta per le imprese di trasformazione che concludono contratti di filiera triennali-quinquennali per il frumento italiano (investimenti dal 1-2 al 15-11-2027, dal 20 al 40%)",
+        "natura": "minori_entrate",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 10
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è concesso, per l’anno 2027, un contributo, sotto forma di credito d’imposta, nel limite massimo di spesa di 10 milioni di euro per l’anno 2027.",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-27;228~art2: cc. 1 e 7, credito d’imposta nel limite di 10 mln 2027, aliquote 20-40% e investimenti dal 1-2 al 15-11-2027, citazione identica; credito d’imposta quindi minori_entrate, tetto."
+        }
+      },
+      {
+        "id": "l-2026-228-m04",
+        "articolo": "art. 3, cc. 5-7",
+        "descrizione": "Contributi agli allevatori con contratti di filiera per la carne bovina (linea vacca-vitello), compreso il contributo all’AGEA per l’assistenza tecnica",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 50
+          },
+          {
+            "anno": 2028,
+            "mln": 200
+          },
+          {
+            "anno": 2029,
+            "mln": 50
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Per le finalità di cui al comma 1 è autorizzata la spesa di 50 milioni di euro per l’anno 2027, di 200 milioni di euro per l’anno 2028 e di 50 milioni di euro per l’anno 2029.",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-27;228~art3: c. 5, 50, 200 e 50 mln 2027-2029; c. 6 AGEA 2, 8 e 2 mln a valere sulle stesse risorse; c. 7 FSC; citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-228-m05",
+        "articolo": "art. 4",
+        "descrizione": "Mutui agevolati (65%) e contributi a fondo perduto (35%) per le imprese agricole giovanili o femminili (titolo I, capo III, D.Lgs. 185/2000)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 50
+          },
+          {
+            "anno": 2028,
+            "mln": 50
+          },
+          {
+            "anno": 2029,
+            "mln": 50
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 50 milioni di euro per ciascuno degli anni 2027, 2028 e 2029",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-27;228~art4: 50 mln per ciascuno degli anni 2027-2029, quote 65% mutui e 35% fondo perduto, citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-228-m06",
+        "articolo": "art. 5, cc. 1, 4 e 5",
+        "descrizione": "Piano olivicolo nazionale 2026-2030: investimenti e contenimento delle fitopatie, compreso il contributo all’AGEA per l’assistenza tecnica",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 50
+          },
+          {
+            "anno": 2028,
+            "mln": 200
+          },
+          {
+            "anno": 2029,
+            "mln": 50
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 50 milioni di euro per l’anno 2027, di 200 milioni di euro per l’anno 2028 e di 50 milioni di euro per l’anno 2029 per l’attuazione degli investimenti del Piano olivicolo nazionale 2026-2030",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-27;228~art5: c. 1, 50, 200 e 50 mln 2027-2029; c. 4 AGEA dentro le stesse risorse; c. 5 FSC; citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-228-m07",
+        "articolo": "art. 7, cc. 6-8",
+        "descrizione": "Commissario straordinario nazionale per l’emergenza Xylella fastidiosa (fino al 31-12-2028): compenso, missioni di sub-commissari e struttura, spese di funzionamento",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.568
+          },
+          {
+            "anno": 2027,
+            "mln": 1.136
+          },
+          {
+            "anno": 2028,
+            "mln": 1.636
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri di cui al presente articolo, complessivamente pari a 568.000 euro per l’anno 2026, a 1.136.000 euro per l’anno 2027 e a 1.636.000 euro per l’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-27;228~art7: c. 8, totale 568.000, 1.136.000 e 1.636.000 euro 2026-2028 (compenso 70.000 annui, missioni 33.000/66.000, funzionamento 0,5/1/1,5 mln), Commissario fino al 31-12-2028, citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-228-m08",
+        "articolo": "art. 9, c. 1, lett. a) (art. 26, c. 2-ter, DL 4/2022)",
+        "descrizione": "Peste suina africana: recinzioni e strutture temporanee per contenere gli spostamenti dei cinghiali, sulla contabilità speciale del Commissario straordinario",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 1
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 1 milione di euro per l’anno 2026, a carico della contabilità speciale intestata al Commissario straordinario",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-27;228~art9: c. 1, lett. a), c. 2-ter, 1 mln 2026 sulla contabilità speciale del Commissario, copertura fondo speciale di conto capitale, citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-228-m09",
+        "articolo": "art. 9, c. 1, lett. b) (art. 26, cc. 3-bis e 3-ter, DL 4/2022)",
+        "descrizione": "Peste suina africana: contributo ai macelli per congelamento e stoccaggio di suini macellati provenienti da zone di restrizione",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 1
+          },
+          {
+            "anno": 2027,
+            "mln": 1
+          },
+          {
+            "anno": 2028,
+            "mln": 1
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è concesso un contributo in favore delle aziende del settore della macellazione per il congelamento e lo stoccaggio, per un periodo minimo di quindici giorni, di suini macellati provenienti da zone di restrizione, nel limite di 1 milione di euro per ciascuno degli anni 2026, 2027 e 2028.",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-27;228~art9: c. 1, lett. b), cc. 3-bis e 3-ter, 1 mln per ciascuno degli anni 2026-2028, citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-228-m10",
+        "articolo": "art. 12, cc. 1 e 3",
+        "descrizione": "Enoturismo e oleoturismo: l’ospitalità delle imprese agricole fuori dai centri con più di 50.000 abitanti entra nell’attività enoturistica (art. 1, c. 502, L. 205/2017) e nel suo regime fiscale",
+        "natura": "minori_entrate",
+        "tipoOnere": "stima",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.6
+          },
+          {
+            "anno": 2027,
+            "mln": 5.3
+          },
+          {
+            "anno": 2028,
+            "mln": 3.3
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Agli oneri derivanti dal comma 1, valutati in 0,6 milioni di euro per l’anno 2026, in 5,3 milioni di euro per l’anno 2027 e in 3,3 milioni di euro annui a decorrere dall’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-27;228~art12: c. 3, oneri valutati 0,6 mln 2026, 5,3 mln 2027 e 3,3 mln annui dal 2028, citazione identica. Natura confermata: art. 1, c. 503, L. 205/2017 (Normattiva, testo vigente) applica all’attività enoturistica le disposizioni fiscali dell’art. 5 L. 413/1991, quindi l’estensione dell’ospitalità costa in gettito: minori_entrate, stima, a decorrere."
+        }
+      },
+      {
+        "id": "l-2026-228-m11",
+        "articolo": "art. 13",
+        "descrizione": "CREA: assunzione a tempo indeterminato di 50 unità (25 ricercatori e tecnologi, 25 tecnici e amministrativi) per il ricambio generazionale",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.943036
+          },
+          {
+            "anno": 2027,
+            "mln": 2.829108
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "pari a 943.036 euro per l’anno 2026 e a 2.829.108 euro annui a decorrere dall’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-27;228~art13: c. 2, 943.036 euro 2026 e 2.829.108 euro annui dal 2027; 50 unità (25 ricercatori e tecnologi, 10+11+4 tecnici e amministrativi); citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-228-m12",
+        "articolo": "art. 14, cc. 1 e 3",
+        "descrizione": "CREA: rinnovamento e digitalizzazione delle aziende agricole sperimentali e dei laboratori, anche con sistemi di intelligenza artificiale",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 10
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 10 milioni di euro per l’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-27;228~art14: c. 1, 10 mln 2026; c. 3 totale 11,5 mln con il c. 2; citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-228-m13",
+        "articolo": "art. 14, cc. 2 e 3",
+        "descrizione": "Contributo agli istituti tecnici agrari per rinnovare impianti e macchinari delle aziende agricole annesse",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "09",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 1.5
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è concesso un contributo per investimenti, nel limite massimo di spesa di 1,5 milioni di euro per l’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-27;228~art14: c. 2, limite di 1,5 mln 2026 per gli istituti tecnici agrari, citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-228-m14",
+        "articolo": "art. 16, c. 1, lett. c) (art. 4, c. 6-bis, D.Lgs. 52/2018)",
+        "descrizione": "Realizzazione della Banca dati unica zootecnica",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 0.5
+          },
+          {
+            "anno": 2028,
+            "mln": 0.5
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di euro 500.000, quale limite massimo di spesa, per ciascuno degli anni 2027 e 2028.",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-27;228~art16: c. 1, lett. c), c. 6-bis, 500.000 euro per ciascuno degli anni 2027 e 2028, gestione senza oneri, citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-228-m15",
+        "articolo": "art. 17, cc. 2 e 4",
+        "descrizione": "Banca di dati nazionale dei profili analitici di autenticità dei prodotti agroalimentari (ICQRF), comprese le convenzioni con università ed enti di ricerca",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 0.55
+          },
+          {
+            "anno": 2028,
+            "mln": 0.1
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa complessiva di 550.000 euro per l’anno 2027 e di 100.000 euro per l’anno 2028.",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-27;228~art17: c. 4, 550.000 euro 2027 e 100.000 euro 2028 (convenzioni del c. 2 dentro l’importo), citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-228-m16",
+        "articolo": "art. 29, cc. 2, lett. i), e 4",
+        "descrizione": "Delega sul regolamento UE sulla deforestazione: due nuovi uffici dirigenziali al MASAF con 2 dirigenti, 30 funzionari e 6 assistenti",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 1.711206
+          },
+          {
+            "anno": 2028,
+            "mln": 2.424411
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "pari a euro 1.711.206 per l’anno 2027, di cui euro 1.138.899 per oneri assunzionali ed euro 572.307 per spese di funzionamento, e a euro 2.424.411 annui a decorrere dall’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-27;228~art29: c. 4, 1.711.206 euro 2027 e 2.424.411 euro annui dal 2028 (lett. i del c. 2: 2 dirigenti, 30 funzionari, 6 assistenti), citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-228-m17",
+        "articolo": "art. 30, cc. 2, 4, 6 e 8",
+        "descrizione": "Controlli sui certificati di cattura dei prodotti della pesca importati: 20 militari delle Capitanerie di porto e un contrammiraglio in soprannumero al MASAF",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 1.791327
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "è autorizzata, a decorrere dall’anno 2027, la spesa di euro 1.791.327 annui, di cui euro 1.748.420 per oneri stipendiali ed euro 42.907 per spese di funzionamento.",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-27;228~art30: c. 6, 1.791.327 euro annui dal 2027 (1.748.420 + 42.907), 20 militari (1+3+1+4+3+8) e un contrammiraglio, citazione identica."
+        }
+      }
+    ],
+    "note": "Trovata nel sommario GU n. 286 del 9-12-2026 (pag. 1, unico atto normativo; nessun supplemento ordinario). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/12/09/286/sg/pdf (pagg. 1-16; note fino a pag. 41). Nessun articolo sull’entrata in vigore: vacatio ordinaria; Normattiva: «Entrata in vigore del provvedimento: 24/12/2026». Disegno di legge del Governo (Lollobrigida, Foti), A.C. 2670 presentato il 17-10-2025, approvato dalla Camera il 6-8-2026, A.S. 2015 approvato definitivamente il 4-11-2026: comunicato del CdM di approvazione del ddl non cercato (cdm_url vuoto). relazione_tecnica_url: RT del ddl originario (A.C. 2670), che ha profili temporali diversi dal testo finale (per esempio art. 1, c. 424-bis: 50, 100 e 150 mln 2026-2028; art. 3: 50, 50 e 200 mln 2026-2028; art. 4: 50 mln 2026-2028; art. 5: 50, 50 e 200 mln 2026-2028): valgono gli importi della GU; l’art. 12 (enoturismo e oleoturismo) non c’era nel ddl originario, RT sugli emendamenti non recuperata. L’art. 34, c. 1 elenca gli articoli con oneri (1, 2, 3, 4, 5, 7, 9, 12, 13, 14, 16, 17, 29, c. 4, e 30): tutti registrati. Totali degli oneri scritti negli stessi articoli e non registrati a parte: art. 3, c. 6 e art. 5, c. 4 (contributo all’AGEA di 2, 8 e 2 mln 2027-2029, a valere sulle risorse del c. 5 e del c. 1, dentro m04 e m06); art. 7, c. 6 (compenso del Commissario 70.000 euro annui; missioni 33.000 euro 2026 e 66.000 euro 2027 e 2028) e c. 7 (500.000 euro 2026, 1 mln 2027, 1.500.000 euro 2028), totale nel c. 8 (m07); art. 17, c. 2 (convenzioni entro 50.000 euro 2027 e 100.000 euro 2028), dentro il c. 4 (m15). Non registrati: art. 8 (sospensione delle rate dei mutui per le imprese colpite da epizoozie e fitopatie nel 2025, senza oneri per le parti e senza importo); art. 31 (regioni autorizzate a usare le risorse residue dell’art. 12, c. 5, lett. a), DL 61/2023, già disponibili, senza importo); art. 9, c. 1, lett. a), c. 2-bis (uso del Fondo di parte capitale esistente per biosicurezza); art. 11 e art. 25 (invarianza); artt. 6, 10, 15, 18-24, 26-28, 32 e 33 (senza importi). Coperture: fondo speciale di parte corrente, accantonamento MASAF (artt. 1, c. 2, lett. a), 7, 9 (c. 3-ter), 12, 13, 17 e 30); fondo speciale di conto capitale, accantonamento MASAF (artt. 2, 9 (c. 2-ter), 14, 16 e 17); residue disponibilità del fondo per la riassicurazione dei rischi (art. 127, c. 3, L. 388/2000), 10 mln 2026 e 2027 versati all’entrata (art. 1, c. 2, lett. b); FSC 2021-2027 (artt. 1, c. 3, 3, 4 e 5); fondo per il recepimento della normativa europea, art. 41-bis L. 234/2012 (art. 29, c. 4). Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-11-27;228",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-11-27;228: titolo, codice 26G00246, GU n. 286 del 09-12-2026, «Entrata in vigore del provvedimento: 24/12/2026», firma Meloni (art. 34), art. 34, c. 1 con gli articoli onerosi (1, 2, 3, 4, 5, 7, 9, 12, 13, 14, 16, 17, 29, c. 4, e 30) tutti registrati; sommario ELI della GU n. 286: unico atto normativo, nessun supplemento. Nessuna correzione."
+    }
+  },
+  {
     "id": "l-2026-222",
     "tipo": "legge",
     "numero": 222,
@@ -6794,6 +7291,598 @@
     "verifica": {
       "livello": "V1",
       "dettaglio": "V1✓ verificatore 2026-11-07 — Normattiva (GET uri-res/N2Ls, decreto.legislativo 2026-04-03;74~art19): titolo identico, GU n. 109 del 13-5-2026, «Entrata in vigore del provvedimento: 28/05/2026», art. 19 riletto; firma Meloni (con Crosetto, Zangrillo, Giorgetti, Schillaci, Calderone) e assenza di altri importi lette nel PDF della GU n. 109; pagina GU 26G00088 aperta. Corretto nelle note il numero degli articoli: 20, non 21."
+    }
+  },
+  {
+    "id": "l-2026-70",
+    "tipo": "legge",
+    "numero": 70,
+    "data": "2026-05-07",
+    "titoloUfficiale": "Valorizzazione della risorsa mare.",
+    "titolo": "Risorsa mare: politiche del mare, subacquea, pesca e nautica",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 106,
+      "data": "2026-05-09",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00091/SG"
+      }
+    },
+    "inVigoreDal": "2026-05-10",
+    "cdm": null,
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": null,
+    "misure": [
+      {
+        "id": "l-2026-70-m01",
+        "articolo": "art. 30",
+        "descrizione": "Sgravio contributivo del 50% per 24 mesi alle imprese di pesca che reimbarcano marittimi di unità demolite con arresto definitivo",
+        "natura": "minori_entrate",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 1.54
+          },
+          {
+            "anno": 2027,
+            "mln": 1.54
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è riconosciuto, nel limite massimo di 1,54 milioni di euro per ciascuno degli anni 2026 e 2027, per ognuno dei suddetti marittimi uno sgravio contributivo pari al 50 per cento degli oneri previdenziali e assistenziali dovuti per ventiquattro mesi",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00091/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-05-07;70~art30: limite di 1,54 mln per ciascuno degli anni 2026 e 2027, sgravio del 50% per 24 mesi, citazione identica; sgravio contributivo quindi minori_entrate, tetto. Copertura del c. 2 (2,2 mln annui dal Fondo sociale) in nota."
+        }
+      },
+      {
+        "id": "l-2026-70-m02",
+        "articolo": "art. 33, c. 2",
+        "descrizione": "Missioni del rappresentante della Federazione italiana pesca sportiva e attività subacquee nelle commissioni di riserva delle aree marine protette",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "05",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.054
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Agli oneri derivanti dal trattamento di missione da corrispondere al rappresentante della Federazione italiana pesca sportiva e attività subacquee di cui al comma 339 dell’articolo 2 della legge n. 244 del 2007, come modificato dal comma 1 del presente articolo, pari a 54.000 euro annui a decorrere dall’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00091/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-05-07;70~art33: c. 2, 54.000 euro annui a decorrere dal 2026, citazione identica, copertura fondo speciale di parte corrente, accantonamento MASE."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (maggio 2026): trovata nel sommario GU n. 106 del 9-5-2026 (pag. 1; nessun supplemento ordinario). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/05/09/106/sg/pdf (pagg. 1-16; lavori preparatori pag. 16, note fino a pag. 39). Entrata in vigore il giorno successivo alla pubblicazione (art. 37): 10-5-2026, confermata su Normattiva («Entrata in vigore del provvedimento: 10/05/2026», verificatore 2026-12-10). Disegno di legge del Governo (Ministro Musumeci), A.S. 1624 presentato l’11-8-2025, approvato dal Senato il 25-3-2026; A.C. 2855 approvato definitivamente il 29-4-2026: comunicato del CdM non cercato; RT del ddl al Senato non recuperata (senato.it risponde 202). L’art. 35 esclude dalla clausola di invarianza solo gli artt. 30 e 33: entrambi registrati. Non registrate le sanzioni amministrative dell’art. 15 (senza stima dei proventi) e i diritti di 23,70 euro dell’art. 16 (senza stima). Coperture: art. 30, c. 2, riduzione di 2,2 mln 2026 e 2027 del Fondo sociale per occupazione e formazione (art. 18, c. 1, lett. a), DL 185/2008), per compensare gli effetti su indebitamento netto e fabbisogno; art. 33, c. 2, fondo speciale di parte corrente, accantonamento MASE. Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-05-07;70",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-05-07;70: titolo, codice 26G00091, GU n. 106 del 09-05-2026, «Entrata in vigore del provvedimento: 10/05/2026» (art. 37, giorno successivo), firma Meloni e Musumeci; art. 35 esclude dall’invarianza solo gli artt. 30 e 33, entrambi registrati. Corretta la nota sull’entrata in vigore, ora riscontrata."
+    }
+  },
+  {
+    "id": "l-2026-71",
+    "tipo": "legge",
+    "numero": 71,
+    "data": "2026-05-08",
+    "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 11 marzo 2026, n. 32, recante disposizioni urgenti in materia di commissari straordinari e concessioni.",
+    "titolo": "Conversione DL 32/2026: commissari straordinari, opere stradali e ferroviarie",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 106,
+      "data": "2026-05-09",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+      }
+    },
+    "inVigoreDal": "2026-05-10",
+    "cdm": null,
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": null,
+    "misure": [
+      {
+        "id": "l-2026-71-m01",
+        "articolo": "all.: art. 1, c. 10-bis, DL 32/2026",
+        "descrizione": "Progettazione della circonvallazione di San Vito dei Normanni (direttrice Mar Ionio-Mar Adriatico, provincia di Brindisi)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.6
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 0,6 milioni di euro per l’anno 2026 per l’avvio delle attività progettuali relative alla realizzazione della circumvallazione di San Vito dei Normanni",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) testo coordinato URN decreto.legge:2026-03-11;32~art1: c. 10-bis, 0,6 mln 2026 per la circonvallazione di San Vito dei Normanni, citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-71-m02",
+        "articolo": "all.: art. 1, c. 17-bis, lett. a), DL 32/2026",
+        "descrizione": "Incremento del fondo MIT per interventi urgenti su strutture e infrastrutture pubbliche (art. 1, c. 302, L. 213/2023), parte in conto capitale",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 8.7
+          },
+          {
+            "anno": 2027,
+            "mln": 8
+          },
+          {
+            "anno": 2028,
+            "mln": 3.5
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "relativamente alla parte in conto capitale di competenza del Ministero delle infrastrutture e dei trasporti, è incrementata di euro 8.700.000 per l’anno 2026, di euro 8.000.000 per l’anno 2027 e di euro 3.500.000 per l’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) testo coordinato URN decreto.legge:2026-03-11;32~art1: c. 17-bis, lett. a), 8,7, 8 e 3,5 mln 2026-2028, citazione identica; c. 17-ter, lett. d), riduce la stessa autorizzazione di 7,5 mln nel 2029, il resto è coperto dal fondo speciale (lett. m): aumento netto, misura confermata."
+        }
+      },
+      {
+        "id": "l-2026-71-m03",
+        "articolo": "all.: art. 1, c. 17-bis, lett. b), DL 32/2026",
+        "descrizione": "Interventi sugli immobili del patrimonio storico-artistico di regioni e altri soggetti pubblici",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "08",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 2.291597
+          },
+          {
+            "anno": 2027,
+            "mln": 2.291597
+          },
+          {
+            "anno": 2028,
+            "mln": 2
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di euro 2.291.597 per ciascuno degli anni 2026 e 2027 e di euro 2.000.000 per l’anno 2028, per la realizzazione di interventi sugli immobili che interessano il patrimonio storico-artistico delle regioni o di altri soggetti pubblici",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) testo coordinato URN decreto.legge:2026-03-11;32~art1: c. 17-bis, lett. b), 2.291.597 euro 2026 e 2027 e 2.000.000 euro 2028, citazione identica; autorizzazione autonoma."
+        }
+      },
+      {
+        "id": "l-2026-71-m04",
+        "articolo": "all.: art. 1, c. 17-bis, lett. c), DL 32/2026",
+        "descrizione": "Incremento dell’autorizzazione per la tutela del patrimonio culturale e storico (art. 1, c. 241, L. 190/2014)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "08",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 8.16775
+          },
+          {
+            "anno": 2027,
+            "mln": 13.444986
+          },
+          {
+            "anno": 2028,
+            "mln": 13.444986
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "l’autorizzazione di spesa di cui all’articolo 1, comma 241, della legge 23 dicembre 2014, n. 190, è incrementata di euro 8.167.750 per l’anno 2026 e di euro 13.444.986 per ciascuno degli anni 2027 e 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) testo coordinato URN decreto.legge:2026-03-11;32~art1: c. 17-bis, lett. c), 8.167.750 euro 2026 e 13.444.986 euro 2027 e 2028, citazione identica; c. 241 L. 190/2014 riletto su Normattiva (tutela del patrimonio culturale e storico). Riduzione del c. 17-ter, lett. f), minore dell’aumento: misura confermata."
+        }
+      },
+      {
+        "id": "l-2026-71-m05",
+        "articolo": "all.: art. 1, c. 17-bis, lett. d), DL 32/2026",
+        "descrizione": "Incremento della quota MIT dell’art. 1, c. 95, L. 145/2018 per conservazione, manutenzione, restauro e valorizzazione dei beni culturali",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "08",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 4.31038
+          },
+          {
+            "anno": 2027,
+            "mln": 7.614218
+          },
+          {
+            "anno": 2028,
+            "mln": 7.929996
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è incrementata di euro 4.310.380 per l’anno 2026, di euro 7.614.218 per l’anno 2027 e di euro 7.929.996 per l’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) testo coordinato URN decreto.legge:2026-03-11;32~art1: c. 17-bis, lett. d), 4.310.380, 7.614.218 e 7.929.996 euro 2026-2028, citazione identica. Riduzione del c. 17-ter, lett. g), minore dell’aumento: misura confermata."
+        }
+      },
+      {
+        "id": "l-2026-71-m06",
+        "articolo": "all.: art. 1, c. 17-bis, lett. e), DL 32/2026",
+        "descrizione": "Incremento della quota MIT dell’art. 32, c. 1, DL 98/2011 per piccole e medie opere nel Mezzogiorno",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 3.82341
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è incrementata di euro 3.823.410 per l’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) testo coordinato URN decreto.legge:2026-03-11;32~art1: c. 17-bis, lett. e), 3.823.410 euro 2026, citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-71-m07",
+        "articolo": "all.: art. 1, c. 17-bis, lett. f), DL 32/2026",
+        "descrizione": "Incremento del programma di interventi a titolarità MIT dell’allegato 2 al DM MIT n. 330 del 12-12-2025",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 1.33
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "la dotazione finanziaria del programma degli interventi a titolarità del Ministero delle infrastrutture e dei trasporti di cui all’allegato 2 al decreto del Ministro delle infrastrutture e dei trasporti n. 330 del 12 dicembre 2025 è incrementata di euro 1.330.000 per l’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) testo coordinato URN decreto.legge:2026-03-11;32~art1: c. 17-bis, lett. f), 1.330.000 euro 2026 (allegato 2 al DM MIT 330/2025), citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-71-m09",
+        "articolo": "all.: art. 1, c. 17-bis, lett. h), DL 32/2026",
+        "descrizione": "Incremento del Fondo investimenti stradali nei piccoli comuni (art. 19, c. 1, DL 104/2023) per lo scorrimento della graduatoria 2025",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 40
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "la dotazione del Fondo di cui all’articolo 19, comma 1, del decreto-legge 10 agosto 2023, n. 104, convertito, con modificazioni, dalla legge 9 ottobre 2023, n. 136, è incrementata di euro 40.000.000 per l’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) testo coordinato URN decreto.legge:2026-03-11;32~art1: c. 17-bis, lett. h), 40.000.000 euro 2026, scorrimento della graduatoria 2025, lavori entro il 31-12-2026, citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-71-m11",
+        "articolo": "all.: art. 4, c. 2-quater, DL 32/2026",
+        "descrizione": "Completamento del collegamento di ultimo miglio tra il porto di Genova e l’area di Campasso (Autorità di sistema portuale del Mar Ligure occidentale)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 0.3
+          },
+          {
+            "anno": 2028,
+            "mln": 5
+          },
+          {
+            "anno": 2029,
+            "mln": 7.7
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 300.000 euro per l’anno 2027, di 5 milioni di euro per l’anno 2028 e di 7,7 milioni di euro per l’anno 2029 in favore dell’Autorità di sistema portuale del Mare Ligure occidentale",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) testo coordinato URN decreto.legge:2026-03-11;32~art4: c. 2-quater, 300.000 euro 2027, 5 mln 2028 e 7,7 mln 2029, coperture come in nota, citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-71-m12",
+        "articolo": "all.: art. 4, c. 2-quinquies, DL 32/2026",
+        "descrizione": "Progettazione e ripristino della linea ferroviaria Priverno-Terracina",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 9
+          },
+          {
+            "anno": 2028,
+            "mln": 51
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 9 milioni di euro per l’anno 2027 e di 51 milioni di euro per l’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) testo coordinato URN decreto.legge:2026-03-11;32~art4: c. 2-quinquies, 9 mln 2027 e 51 mln 2028, citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-71-m13",
+        "articolo": "all.: art. 4, c. 2-sexies, DL 32/2026",
+        "descrizione": "ANAS: manutenzione straordinaria e riapertura della S.P. 2 (ex SS 112) tra Platì e Santa Cristina d’Aspromonte",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.5
+          },
+          {
+            "anno": 2027,
+            "mln": 11.5
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata, in favore della società ANAS S.p.A., la spesa complessiva di 12 milioni di euro, di cui 0,5 milioni di euro per l’anno 2026 e 11,5 milioni di euro per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) testo coordinato URN decreto.legge:2026-03-11;32~art4: c. 2-sexies, 12 mln (0,5 mln 2026 e 11,5 mln 2027) ad ANAS, citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-71-m14",
+        "articolo": "all.: art. 4, c. 2-septies, DL 32/2026",
+        "descrizione": "Soppressione di passaggi a livello sulle linee Alessandria-Piacenza, Bologna-Padova e Codogno-Mantova",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 31
+          },
+          {
+            "anno": 2028,
+            "mln": 39
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 31 milioni di euro per l’anno 2027 e di 39 milioni di euro per l’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) testo coordinato URN decreto.legge:2026-03-11;32~art4: c. 2-septies, 31 mln 2027 e 39 mln 2028, tre linee indicate, citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-71-m15",
+        "articolo": "all.: art. 4, c. 2-octies, DL 32/2026",
+        "descrizione": "Progettazione del prolungamento verso Gaeta della variante alla SS 7 Appia a Formia (Pedemontana)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 9
+          },
+          {
+            "anno": 2028,
+            "mln": 3
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 9 milioni di euro per l’anno 2027 e di 3 milioni di euro per l’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) testo coordinato URN decreto.legge:2026-03-11;32~art4: c. 2-octies, 9 mln 2027 e 3 mln 2028, citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-71-m16",
+        "articolo": "all.: art. 4, c. 2-novies, DL 32/2026",
+        "descrizione": "Ricostruzione del Pontile di Marina di Massa (sindaco commissario straordinario)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 1.05
+          },
+          {
+            "anno": 2027,
+            "mln": 7.52
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa complessiva di 8,57 milioni di euro, di cui 1,05 milioni di euro per l’anno 2026 e 7,52 milioni di euro per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) testo coordinato URN decreto.legge:2026-03-11;32~art4: c. 2-novies, 8,57 mln (1,05 mln 2026 e 7,52 mln 2027), coperture come in nota, citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-71-m17",
+        "articolo": "all.: art. 4, c. 2-decies, DL 32/2026",
+        "descrizione": "Progettazione e ricostruzione del ponte sul fiume Trigno",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 10.5
+          },
+          {
+            "anno": 2028,
+            "mln": 10
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 10,5 milioni di euro per l’anno 2027 e di 10 milioni di euro per l’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) testo coordinato URN decreto.legge:2026-03-11;32~art4: c. 2-decies, 10,5 mln 2027 e 10 mln 2028, citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-71-m18",
+        "articolo": "all.: art. 4, c. 2-undecies, DL 32/2026",
+        "descrizione": "Messa in sicurezza e riapertura del viadotto Sente Longo",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 7
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 7 milioni di euro per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) testo coordinato URN decreto.legge:2026-03-11;32~art4: c. 2-undecies, 7 mln 2027, citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-71-m19",
+        "articolo": "all.: art. 9, cc. 5-ter e 5-quater, DL 32/2026",
+        "descrizione": "Proroga al 31-8-2027 del Commissario straordinario per la ricostruzione di Genova (art. 1, c. 1, DL 109/2018) e delle sue funzioni su Tunnel sub-portuale e Diga foranea",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.5
+          },
+          {
+            "anno": 2027,
+            "mln": 1
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal comma 5-ter, pari a 500.000 euro per l’anno 2026 e a 1 milione di euro per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) testo coordinato URN decreto.legge:2026-03-11;32~art9: cc. 5-ter (proroga al 31-8-2027) e 5-quater, 500.000 euro 2026 e 1 mln 2027, citazione identica."
+        }
+      },
+      {
+        "id": "l-2026-71-m20",
+        "articolo": "all.: art. 9, c. 5-quinquies, DL 32/2026",
+        "descrizione": "Diga foranea di Genova, fase A: consolidamento dei fondali e attività della variante di progetto",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 63
+          },
+          {
+            "anno": 2028,
+            "mln": 100
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata l’ulteriore spesa di 63 milioni di euro per l’anno 2027 e di 100 milioni di euro per l’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/09/26G00092/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) testo coordinato URN decreto.legge:2026-03-11;32~art9: c. 5-quinquies, 63 mln 2027 e 100 mln 2028, citazione identica."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (maggio 2026). Legge di conversione: converte il DL 11 marzo 2026, n. 32 (GU n. 58 dell’11-3-2026), che è prima di `dal` e non è ancora nel registro. Trovata nel sommario GU n. 106 del 9-5-2026 (pag. 40; nessun supplemento ordinario); testo coordinato nella stessa GU (pag. 89). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/05/09/106/sg/pdf (pagg. 40-46). In vigore dal giorno successivo alla pubblicazione (art. 1, c. 2): 10-5-2026, confermata su Normattiva («Entrata in vigore del provvedimento: 10/05/2026», verificatore 2026-12-10). Lavori preparatori: A.S. 1832 (presentato l’11-3-2026, approvato il 29-4-2026), A.C. 2910 (approvato definitivamente il 7-5-2026): RT sugli emendamenti non recuperata. Registrate solo le misure con importo introdotte in conversione. L’art. 1, c. 17-ter riporta il totale degli oneri del c. 17-bis (83.005.735 euro 2026, 32.656.983 euro 2027, 39.029.194 euro 2028, 46.805.735 euro 2029, 37.851.248 euro 2030, 21.529.194 euro 2031), lettere a)-f) e h) registrate separatamente (m02-m07, m09). Il c. 17-bis è in larga parte una rimodulazione nel tempo: le lettere c), d), g) e i) aumentano autorizzazioni che il c. 17-ter riduce negli anni successivi (c. 241 L. 190/2014 ridotto di 7.167.750 euro 2029 e 7.444.986 euro 2030 e 2031; c. 95 L. 145/2018, beni culturali, di 1.310.380, 1.614.218 e 1.929.996 euro 2029-2031; c. 95 L. 145/2018, dissesto, di 14.382.598, 1.306.182 e 12.154.212 euro 2029-2031; c. 394 L. 234/2021 ridotto di 80.000.000, 10.656.983 e 15.529.194 euro 2026-2028 e aumentato nel 2029-2031): decisione del verificatore 2026-12-10: le lettere g) (m08) e i) (m10) sono rimodulazioni pure, perché la stessa autorizzazione è ridotta degli stessi importi in altri anni (lett. g contro c. 17-ter, lett. l; lett. i contro c. 17-ter, lett. a, 106.186.177 euro in tutto), quindi restano solo qui e le righe sono respinte; le lettere a), c) e d) aggiungono risorse nette e restano misure con gli importi lordi della norma, con la riduzione degli anni successivi scritta nelle note della misura. Non registrati: art. 2-bis (procedura per la concessione A22), art. 4, cc. 2-bis e 2-ter (ANAS commissario, senza oneri), art. 6-bis (case e ospedali di comunità PNRR), art. 8-bis e art. 9, c. 5-bis (termini e fresato d’asfalto), art. 9-bis (gasdotti), allegati 2-bis e 4 (elenchi delle opere commissariate), senza importi. Coperture: fondo speciale di conto capitale, accantonamento MIT (art. 1, cc. 10-bis e 17-ter, lett. m); art. 4, cc. 2-quater, lett. a), 2-sexies, lett. a), 2-novies, lett. a)); fondo speciale di parte corrente, accantonamento MIT (art. 9, c. 5-quater); riduzione dell’autorizzazione art. 1, c. 394, L. 234/2021 (AV/AC adriatica, RFI) per art. 1, c. 17-ter, lett. a), e art. 4, cc. 2-quinquies, 2-sexies, lett. b), 2-septies, 2-octies, 2-novies, lett. b), 2-decies, 2-undecies, e art. 9, c. 5-quinquies; Fondo per la strategia di mobilità sostenibile, art. 1, c. 392, L. 234/2021 (art. 1, c. 17-ter, lett. c), art. 4, c. 2-quater, lett. b)); Fondo di conto capitale art. 34-ter, c. 5, L. 196/2009 (art. 1, c. 17-ter, lett. b), e), h), i)); riduzione dell’art. 1, c. 302, L. 213/2023 (lett. d). Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-05-08;71",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-05-08;71 e testo coordinato decreto.legge:2026-03-11;32 (artt. 1, 4 e 9): titolo, codice 26G00092, GU n. 106 del 09-05-2026, «Entrata in vigore del provvedimento: 10/05/2026», governo Meloni. Corrette le note: entrata in vigore riscontrata; c. 17-bis deciso (lett. g e i fuori dalle misure, solo nelle note)."
     }
   }
 ]
