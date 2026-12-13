@@ -7884,5 +7884,239 @@
       "livello": "V1",
       "dettaglio": "V1✓ verificatore 2026-12-10 — Normattiva (GET uri-res/N2Ls) URN legge:2026-05-08;71 e testo coordinato decreto.legge:2026-03-11;32 (artt. 1, 4 e 9): titolo, codice 26G00092, GU n. 106 del 09-05-2026, «Entrata in vigore del provvedimento: 10/05/2026», governo Meloni. Corrette le note: entrata in vigore riscontrata; c. 17-bis deciso (lett. g e i fuori dalle misure, solo nelle note)."
     }
+  },
+  {
+    "id": "dl-2026-66",
+    "tipo": "decreto_legge",
+    "numero": 66,
+    "data": "2026-05-07",
+    "titoloUfficiale": "Disposizioni urgenti per il Piano Casa.",
+    "titolo": "Piano Casa: recupero alloggi popolari, Commissario, morosità e Fondo housing",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 104,
+      "data": "2026-05-07",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/07/26G00090/SG"
+      }
+    },
+    "inVigoreDal": "2026-05-08",
+    "cdm": {
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-173/31698"
+    },
+    "stato": "convertito",
+    "conversione": {
+      "estremi": "L. 2 luglio 2026, n. 116 (GU n. 152 del 3-7-2026)",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/07/03/26G00137/SG"
+      }
+    },
+    "relazioneTecnica": {
+      "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=2920"
+    },
+    "misure": [
+      {
+        "id": "dl-2026-66-m01",
+        "articolo": "art. 2, c. 4",
+        "descrizione": "Programma straordinario nazionale di recupero e manutenzione del patrimonio di edilizia residenziale pubblica e sociale (conto corrente Invitalia)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "06",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 116
+          },
+          {
+            "anno": 2027,
+            "mln": 216
+          },
+          {
+            "anno": 2028,
+            "mln": 228
+          },
+          {
+            "anno": 2029,
+            "mln": 180
+          },
+          {
+            "anno": 2030,
+            "mln": 230
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "in ragione di 116 milioni di euro per l’anno 2026, 216 milioni di euro per l’anno 2027, 228 milioni di euro per l’anno 2028, 180 milioni di euro per l’anno 2029 e 230 milioni di euro per l’anno 2030",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/07/26G00090/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-13 — Normattiva (testo originario @originale~artN e testo vigente ~artN): importi anno per anno e citazione riletti parola per parola; conversione senza cambi di importo; natura e tipo di onere confermati."
+        }
+      },
+      {
+        "id": "dl-2026-66-m02",
+        "articolo": "art. 3, c. 1",
+        "descrizione": "Commissario straordinario per la ricognizione dei fabbisogni e il programma di interventi ERP: compensi del Commissario e del sub-commissario",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "06",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.386
+          },
+          {
+            "anno": 2027,
+            "mln": 0.661714
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal presente comma, pari a 386.000 euro per l’anno 2026 e a 661.714 euro per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/07/26G00090/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-13 — Normattiva (testo originario @originale~artN e testo vigente ~artN): importi anno per anno e citazione riletti parola per parola; conversione senza cambi di importo; natura e tipo di onere confermati."
+        }
+      },
+      {
+        "id": "dl-2026-66-m03",
+        "articolo": "art. 3, c. 7",
+        "descrizione": "Struttura di supporto del Commissario straordinario (fino a tre unità di personale)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "06",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.217518
+          },
+          {
+            "anno": 2027,
+            "mln": 0.372886
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal presente comma, pari a euro 217.518 per l’anno 2026 e a euro 372.886 per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/07/26G00090/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-13 — Normattiva (testo originario @originale~artN e testo vigente ~artN): importi anno per anno e citazione riletti parola per parola; conversione senza cambi di importo; natura e tipo di onere confermati."
+        }
+      },
+      {
+        "id": "dl-2026-66-m04",
+        "articolo": "art. 3, c. 9",
+        "descrizione": "Dotazione del Commissario straordinario per convenzioni ed esperti",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "06",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.5
+          },
+          {
+            "anno": 2027,
+            "mln": 1
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "al Commissario straordinario è riconosciuta una dotazione, nel limite di spesa di 500.000 euro per l’anno 2026 e di 1 milione di euro per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/07/26G00090/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-13 — Normattiva (testo originario @originale~artN e testo vigente ~artN): importi anno per anno e citazione riletti parola per parola; conversione senza cambi di importo; natura e tipo di onere confermati."
+        }
+      },
+      {
+        "id": "dl-2026-66-m05",
+        "articolo": "art. 4, c. 1",
+        "descrizione": "Fondo di garanzia per la morosità incolpevole nei contratti di locazione di edilizia residenziale pubblica (MEF)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "10",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 22
+          },
+          {
+            "anno": 2027,
+            "mln": 2
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è istituito, nell’ambito dello stato di previsione del Ministero dell’economia e delle finanze, un Fondo di garanzia con una dotazione iniziale pari a 22 milioni di euro per l’anno 2026 e 2 milioni di euro per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/07/26G00090/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-13 — Normattiva (testo originario @originale~artN e testo vigente ~artN): importi anno per anno e citazione riletti parola per parola; conversione senza cambi di importo; natura e tipo di onere confermati."
+        }
+      },
+      {
+        "id": "dl-2026-66-m06",
+        "articolo": "art. 7, c. 1",
+        "descrizione": "Sottoscrizione da parte del Dipartimento per le politiche di coesione di quote del «Fondo housing coesione» istituito da INVIMIT SGR",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "06",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 100
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzato a sottoscrivere nell’anno 2026 quote per un importo pari a 100 milioni di euro di un apposito fondo denominato «Fondo housing coesione»",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/07/26G00090/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-13 — Normattiva (testo originario @originale~artN e testo vigente ~artN): importi anno per anno e citazione riletti parola per parola; conversione senza cambi di importo; natura e tipo di onere confermati."
+        }
+      },
+      {
+        "id": "dl-2026-66-m07",
+        "articolo": "art. 9, c. 8",
+        "descrizione": "Struttura di supporto del Commissario straordinario per i programmi di edilizia integrata di preminente interesse strategico nazionale",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "06",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.572148
+          },
+          {
+            "anno": 2027,
+            "mln": 0.980824
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "comunque non oltre l’importo complessivo di euro 572.148 per l’anno 2026 e di 980.824 euro annui a decorrere dal 2027, per il funzionamento della struttura di supporto",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/07/26G00090/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-13 — Normattiva (testo originario @originale~artN e testo vigente ~artN): importi anno per anno e citazione riletti parola per parola; conversione senza cambi di importo; natura e tipo di onere confermati."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (maggio 2026): trovato nel sommario GU n. 104 del 7-5-2026 (pag. 1; nessun supplemento ordinario). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/05/07/104/sg/pdf (pagg. 1-11 della GU, pagine 5-15 del PDF). Deliberato nel CdM del 30-4-2026 (premesse; comunicato CdM n. 173, lo stesso di l-2026-116, non riletto per le cifre). Entrata in vigore il giorno successivo alla pubblicazione (art. 12); Normattiva: «Entrata in vigore del provvedimento: 08/05/2026». Convertito dalla L. 116/2026, già nel registro (l-2026-116) con le sole misure introdotte in conversione; Normattiva: «convertito con modificazioni dalla L. 2 luglio 2026, n. 116 (in G.U. 03/07/2026, n. 152)». Testo coordinato (Normattiva, artt. 2, 3, 4, 7 e 9) riletto: nessun importo cambiato in conversione. Le modifiche segnalate nelle note di l-2026-116 toccano solo la formula: art. 3, c. 1 (copertura sul fondo speciale «per l’anno 2026» invece che «per gli anni 2026 e 2027»), c. 7 (ora «Agli oneri per il personale di cui al secondo periodo del presente comma»), c. 9 (riscritto: «è assegnata una dotazione nel limite di spesa di 500.000 euro per l’anno 2026 e di 1 milione di euro per l’anno 2027»), art. 9, c. 8 («a decorrere dall’anno 2027,»). Le citazioni delle misure sono del testo originario in GU. relazione_tecnica_url: scheda A.C. 2920 (ddl di conversione con la RT del DL originario, come in l-2026-116), RT non riletta in questa esecuzione. Non registrati: art. 2, c. 5 (50 per cento della quota ERP del Fondo sociale per il clima, senza importo); art. 2, c. 6 (conferimento al conto corrente di una quota delle risorse già stanziate dall’art. 1, c. 42, L. 160/2019, «nel limite di spesa di 500 milioni di euro per ciascuno degli anni dal 2027 al 2030 e di 700 milioni di euro per ciascuno degli anni dal 2031 al 2034»: risorse esistenti riassegnate con decreto, non una spesa nuova); art. 3, c. 9 e art. 9, c. 8 (compenso massimo di 80.000 euro annui per singolo esperto, senza un importo complessivo distinto); art. 7, cc. 2, 4 e 5 (altre quote del Fondo housing coesione a valere su risorse esistenti, senza importo); art. 5 (riscatto degli alloggi ERP, proventi a riduzione del debito, senza importo); art. 10, c. 1, lett. e) (onorari notarili ridotti alla metà, non pubblici). Coperture: art. 2, c. 4, lett. a) riduzione dell’autorizzazione art. 1, c. 403, primo periodo, L. 207/2024 (116 milioni 2026, 166 nel 2027, 178 nel 2028, 180 nel 2029 e 230 nel 2030) e lett. b) dell’art. 1, c. 284, L. 213/2023 (50 milioni per ciascuno degli anni 2027 e 2028); l’art. 8, cc. 6-8 abroga l’art. 1, c. 283, L. 213/2023 e il c. 403-bis e il secondo e terzo periodo del c. 403 dell’art. 1, L. 207/2024; art. 3, cc. 1, 7 e 9: fondo speciale di parte corrente, accantonamento MIT; art. 4, c. 1: riduzione del Fondo inquilini morosi incolpevoli (art. 6, c. 5, DL 102/2013); art. 7, c. 1: riduzione del FSC 2021-2027; art. 9, c. 8: fondo art. 1, c. 200, L. 190/2014. Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-05-07;66",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-13 — Normattiva (GET uri-res/N2Ls, URN decreto.legge:2026-05-07;66, testo originario @originale~artN e testo vigente ~artN): titolo, GU n. 104 del 07-05-2026, in vigore dal 08-05-2026 («Entrata in vigore del provvedimento»), firme Meloni, premesse (CdM del 30-4-2026, comunicato n. 173), conversione L. 2-7-2026 n. 116 (GU n. 152, pagina ELI 26G00137). Esclusioni di art. 2, cc. 5 e 6 condivise (quota del Fondo sociale per il clima; risorse già stanziate dalla L. 160/2019)."
+    }
   }
 ]
