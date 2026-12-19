@@ -2147,8 +2147,13 @@
     "cdm": {
       "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-192/32836"
     },
-    "stato": "in_conversione",
-    "conversione": null,
+    "stato": "convertito",
+    "conversione": {
+      "estremi": "L. 14 dicembre 2026, n. 230 (GU n. 291 del 15-12-2026)",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00248/SG"
+      }
+    },
     "relazioneTecnica": null,
     "misure": [
       {
@@ -2354,17 +2359,17 @@
         "importi": [
           {
             "anno": 2027,
-            "mln": 1
+            "mln": 2
           }
         ],
         "continuaDopo": true,
-        "citazione": "è autorizzata la spesa di 1 milione di euro a decorrere dal 2027 in favore dell’Istituto di ricerche Tecnopolo mediterraneo per lo sviluppo sostenibile",
+        "citazione": "è autorizzata la spesa di 2 milioni di euro annui a decorrere dall’anno 2027 in favore dell’Istituto di ricerche Tecnopolo mediterraneo per lo sviluppo sostenibile",
         "fonte": {
-          "url": "http://www.gazzettaufficiale.it/eli/id/2026/10/16/26G00208/SG"
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06560/SG"
         },
         "verifica": {
           "livello": "V1",
-          "dettaglio": "V1✓ verificatore 2026-10-28 — art. 9, cc. 1-2 su Normattiva: «a decorrere dal 2027» in entrambi i commi, quindi 2027:1 con a_decorrere = si; il «dal 2026» del dossier è sbagliato. Correzioni: aggiunta colonna a_decorrere = si."
+          "dettaglio": "V1✓ verificatore 2026-12-19 — Normattiva DL 185 art. 9 testo vigente dal 16-12-2026: «((2 milioni di euro annui a decorrere dall'anno 2027))» ai cc. 1 e 2, citazione identica; 26A06560 nel sommario ELI GU n. 291; spesa / tetto, a_decorrere si. | precedente: V1✓ verificatore 2026-10-28 — art. 9, cc. 1-2 su Normattiva: «a decorrere dal 2027» in entrambi i commi, quindi 2027:1 con a_decorrere = si; il «dal 2026» del dossier è sbagliato. Correzioni: aggiunta colonna a_decorrere = si."
         }
       },
       {
@@ -2399,10 +2404,10 @@
         }
       }
     ],
-    "note": "Trovato nel sommario GU n. 241. Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/10/16/241/sg/pdf. Deliberato nel CdM del 13 ottobre 2026 (n. 192). Ddl di conversione A.S. 2065 (dal dossier Servizio Studi http://documenti.camera.it/leg19/dossier/Pdf/D26185.pdf): RT non recuperata perché senato.it risponde 202 senza contenuto alle GET. Il dossier indica per l’art. 9 «a decorrere dal 2026», il testo GU dice «a decorrere dal 2027»: fa fede la GU, da controllare. Art. 8: secondo il dossier eleva da 100,5 a 141 milioni le risorse che il MIMIT può trasferire nel 2026 ad Acciaierie d’Italia in a.s. (art. 2 DL 133/2026). Coperture: Fondo sociale per occupazione e formazione (con riduzioni maggiorate per compensare indebitamento netto e fabbisogno), maggiori entrate derivanti dall’art. 3, fondo art. 27, c. 17, DL 34/2020, fondo speciale parte corrente (MIMIT), autorizzazione art. 1, c. 203, L. 232/2016 e fondo art. 1, c. 3, lett. f), L. 247/2007. Scadenza conversione (calcolo mio): 15-12-2026. | Verificatore: art. 9 su Normattiva dice «a decorrere dal 2027» sia al c. 1 sia al c. 2: vale 2027, il dossier è impreciso. Art. 8 verificato anche su Normattiva DL 133/2026 art. 2 vigente: «sino a ulteriori ((141 milioni di euro)) per l'anno 2026, a titolo di finanziamento oneroso». Le «maggiori entrate derivanti dal comma 1» dell'art. 3, c. 8, lett. a) sono copertura, non misura. RT ancora non disponibile (senato.it non interrogabile).",
+    "note": "Trovato nel sommario GU n. 241. Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/10/16/241/sg/pdf. Deliberato nel CdM del 13 ottobre 2026 (n. 192). Ddl di conversione A.S. 2065 (dal dossier Servizio Studi http://documenti.camera.it/leg19/dossier/Pdf/D26185.pdf): RT non recuperata perché senato.it risponde 202 senza contenuto alle GET. Il dossier indica per l’art. 9 «a decorrere dal 2026», il testo GU dice «a decorrere dal 2027»: fa fede la GU, da controllare. Art. 8: secondo il dossier eleva da 100,5 a 141 milioni le risorse che il MIMIT può trasferire nel 2026 ad Acciaierie d’Italia in a.s. (art. 2 DL 133/2026). Coperture: Fondo sociale per occupazione e formazione (con riduzioni maggiorate per compensare indebitamento netto e fabbisogno), maggiori entrate derivanti dall’art. 3, fondo art. 27, c. 17, DL 34/2020, fondo speciale parte corrente (MIMIT), autorizzazione art. 1, c. 203, L. 232/2016 e fondo art. 1, c. 3, lett. f), L. 247/2007. Scadenza conversione (calcolo mio): 15-12-2026. | Verificatore: art. 9 su Normattiva dice «a decorrere dal 2027» sia al c. 1 sia al c. 2: vale 2027, il dossier è impreciso. Art. 8 verificato anche su Normattiva DL 133/2026 art. 2 vigente: «sino a ulteriori ((141 milioni di euro)) per l'anno 2026, a titolo di finanziamento oneroso». Le «maggiori entrate derivanti dal comma 1» dell'art. 3, c. 8, lett. a) sono copertura, non misura. RT ancora non disponibile (senato.it non interrogabile). | Routine 2026-12-19: convertito con modificazioni dalla L. 14-12-2026 n. 230 (GU n. 291 del 15-12-2026, ultimo giorno utile; in vigore dal 16-12-2026 per l’art. 1, c. 2 e per Normattiva «Entrata in vigore del provvedimento: 16/12/2026»), testo coordinato nella stessa GU (26A06560, pag. 36), letti dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/12/15/291/sg/pdf. Importo cambiato: m08 (art. 9, cc. 1 e 2: da 1 milione «a decorrere dal 2027» a «2 milioni di euro annui a decorrere dall’anno 2027»). Importi invariati, con modifiche solo formali: m04 (art. 3, c. 1: «2029, di» diventa «2029 e di»; c. 8: punteggiatura e «2029 e 1,3»), m07 (art. 8, c. 1, lett. b) soppressa: modificava l’art. 2, c. 2, DL 133/2026 già portato a 141 milioni; c. 2 «dell’autorizzazione di spesa» invece di «del Fondo», 40,5 milioni 2026 invariati), m09 (art. 10, c. 2: punteggiatura); m01, m02, m03, m05 e m06 invariate. Art. 5, c. 1 (capoverso art. 3): la soglia degli investimenti del Piano passa da 10 milioni a 1 milione, non è un importo di spesa. Norme aggiunte in conversione senza importi (art. 1, c. 7-bis e art. 2, c. 1-bis, centri per l’impiego; art. 5, accordi per lo sviluppo territoriale): la L. 230/2026 non entra nel registro come atto a sé. Lavori preparatori: A.S. 2065, A.C. 3199 (approvato con modificazioni il 2-12-2026), A.S. 2065-B (approvato definitivamente il 10-12-2026); RT sulle modifiche non cercata. Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-12-14;230",
     "verifica": {
       "livello": "V1",
-      "dettaglio": "V1✓ verificatore 2026-10-28 — Normattiva (GET uri-res/N2Ls, URN ~artN, testo vigente): intestazione (DL 16-10-2026 n. 185, titolo, GU n. 241 del 16-10-2026, in vigore dal 17-10-2026), premesse (CdM del 13-10-2026), artt. 1-11 riletti, firma Meloni; gu_url e cdm_url (comunicato CdM n. 192 del 13-10-2026) aperti. Stato in_conversione (scade 15-12-2026). Nessuna correzione. | in_vigore_dal letta su Normattiva («Entrata in vigore del provvedimento») il 2026-10-28"
+      "dettaglio": "V1✓ verificatore 2026-12-19 — conversione: Normattiva L. 14-12-2026 n. 230 (titolo, art. 1, firme, «Entrata in vigore del provvedimento: 16/12/2026», GU n. 291 del 15-12-2026) e DL 185 testo vigente dal 16-12-2026 artt. 1-3, 8-10 (importi di m01-m07 e m09 invariati, art. 8, c. 1, lett. b) soppressa); sommario ELI GU n. 291 (26G00248 e testo coordinato 26A06560). Stato convertito. | V1✓ verificatore 2026-10-28 — Normattiva (GET uri-res/N2Ls, URN ~artN, testo vigente): intestazione (DL 16-10-2026 n. 185, titolo, GU n. 241 del 16-10-2026, in vigore dal 17-10-2026), premesse (CdM del 13-10-2026), artt. 1-11 riletti, firma Meloni; gu_url e cdm_url (comunicato CdM n. 192 del 13-10-2026) aperti. Stato in_conversione (scade 15-12-2026). Nessuna correzione. | in_vigore_dal letta su Normattiva («Entrata in vigore del provvedimento») il 2026-10-28"
     }
   },
   {
@@ -8117,6 +8122,492 @@
     "verifica": {
       "livello": "V1",
       "dettaglio": "V1✓ verificatore 2026-12-13 — Normattiva (GET uri-res/N2Ls, URN decreto.legge:2026-05-07;66, testo originario @originale~artN e testo vigente ~artN): titolo, GU n. 104 del 07-05-2026, in vigore dal 08-05-2026 («Entrata in vigore del provvedimento»), firme Meloni, premesse (CdM del 30-4-2026, comunicato n. 173), conversione L. 2-7-2026 n. 116 (GU n. 152, pagina ELI 26G00137). Esclusioni di art. 2, cc. 5 e 6 condivise (quota del Fondo sociale per il clima; risorse già stanziate dalla L. 160/2019)."
+    }
+  },
+  {
+    "id": "dl-2026-62",
+    "tipo": "decreto_legge",
+    "numero": 62,
+    "data": "2026-04-30",
+    "titoloUfficiale": "Disposizioni urgenti in materia di salario giusto, di incentivi all’occupazione e di contrasto del caporalato digitale.",
+    "titolo": "Salario giusto, bonus assunzioni di donne, giovani e ZES, caporalato digitale",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 99,
+      "data": "2026-04-30",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/30/26G00082/SG"
+      }
+    },
+    "inVigoreDal": "2026-05-01",
+    "cdm": {
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-172/31675"
+    },
+    "stato": "convertito",
+    "conversione": {
+      "estremi": "L. 25 giugno 2026, n. 112 (GU n. 147 del 27-6-2026)",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/06/27/26G00128/SG"
+      }
+    },
+    "relazioneTecnica": {
+      "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=2911"
+    },
+    "misure": [
+      {
+        "id": "dl-2026-62-m01",
+        "articolo": "art. 1, c. 8",
+        "descrizione": "Bonus donne 2026: esonero contributivo fino a 24 mesi (650 euro al mese, 800 nella ZES unica) per chi assume a tempo indeterminato donne svantaggiate nel 2026",
+        "natura": "minori_entrate",
+        "tipoOnere": "tetto",
+        "cofog": "10",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 26.5
+          },
+          {
+            "anno": 2027,
+            "mln": 63.7
+          },
+          {
+            "anno": 2028,
+            "mln": 51.3
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "I benefici contributivi di cui al presente articolo sono riconosciuti nel limite di spesa di 26,5 milioni di euro per l’anno 2026, 63,7 milioni di euro per l’anno 2027 e di 51,3 milioni di euro per l’anno 2028, a valere sul Programma nazionale giovani donne e lavoro 2021-2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/30/26G00082/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-19 — Normattiva art. 1, c. 8 originario e vigente: 26,5 / 63,7 / 51,3 mln 2026-2028, citazione identica al testo originario (GU n. 99); minori_entrate / tetto; RT A.C. 2911 conferma l'effetto. A valere sul PN giovani, donne e lavoro: coperta da risorse già programmate, non da altri fondi del registro."
+        }
+      },
+      {
+        "id": "dl-2026-62-m02",
+        "articolo": "art. 2, cc. 9 e 12",
+        "descrizione": "Bonus giovani 2026: esonero contributivo fino a 24 mesi (500 euro al mese, 650 nella ZES unica e in Marche e Umbria) per chi assume a tempo indeterminato under 35 nel 2026",
+        "natura": "minori_entrate",
+        "tipoOnere": "tetto",
+        "cofog": "10",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 109.7
+          },
+          {
+            "anno": 2027,
+            "mln": 252.4
+          },
+          {
+            "anno": 2028,
+            "mln": 135.4
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "I benefici contributivi di cui al presente articolo sono riconosciuti nel limite di spesa di 109,7 milioni di euro per l’anno 2026, 252,4 milioni di euro per l’anno 2027 e di 135,4 milioni di euro per l’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/30/26G00082/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-19 — Normattiva art. 2, cc. 9 e 12 originario e vigente: 109,7 / 252,4 / 135,4 mln 2026-2028, citazione identica (GU n. 99); minori_entrate / tetto."
+        }
+      },
+      {
+        "id": "dl-2026-62-m03",
+        "articolo": "art. 3, cc. 8 e 11",
+        "descrizione": "Bonus ZES 2026: esonero contributivo fino a 24 mesi (650 euro al mese) per i datori fino a 10 dipendenti della ZES unica che assumono over 35 disoccupati da 24 mesi",
+        "natura": "minori_entrate",
+        "tipoOnere": "tetto",
+        "cofog": "10",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 26
+          },
+          {
+            "anno": 2027,
+            "mln": 60
+          },
+          {
+            "anno": 2028,
+            "mln": 34
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "I benefici contributivi di cui al presente articolo sono riconosciuti nel limite di spesa di 26 milioni di euro per l’anno 2026, 60 milioni di euro per l’anno 2027 e di 34 milioni di euro per l’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/30/26G00082/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-19 — Normattiva art. 3, cc. 2, 8 e 11 originario e vigente: 26 / 60 / 34 mln 2026-2028, citazione identica (GU n. 99); minori_entrate / tetto."
+        }
+      },
+      {
+        "id": "dl-2026-62-m04",
+        "articolo": "art. 4, cc. 8 e 10",
+        "descrizione": "Esonero contributivo fino a 24 mesi (500 euro al mese) per la trasformazione a tempo indeterminato di contratti a termine di under 35, dal 1° agosto al 31 dicembre 2026",
+        "natura": "minori_entrate",
+        "tipoOnere": "tetto",
+        "cofog": "10",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 18.2
+          },
+          {
+            "anno": 2027,
+            "mln": 87.5
+          },
+          {
+            "anno": 2028,
+            "mln": 69.3
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Il beneficio contributivo di cui al presente articolo è riconosciuto nel limite di spesa di 18,2 milioni di euro per l’anno 2026, 87,5 milioni di euro per l’anno 2027 e di 69,3 milioni di euro per l’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/30/26G00082/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-19 — Normattiva art. 4, cc. 8 e 10 originario e vigente: 18,2 / 87,5 / 69,3 mln 2026-2028, citazione identica (GU n. 99); minori_entrate / tetto. Art. 17: 160,9 / 411,9 / 250,7 = m02+m03+m04+m05."
+        }
+      },
+      {
+        "id": "dl-2026-62-m05",
+        "articolo": "art. 6, cc. 1 e 3",
+        "descrizione": "Esonero contributivo fino all’1% (massimo 50.000 euro annui) per le aziende con la certificazione della parità di genere",
+        "natura": "minori_entrate",
+        "tipoOnere": "tetto",
+        "cofog": "10",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 7
+          },
+          {
+            "anno": 2027,
+            "mln": 12
+          },
+          {
+            "anno": 2028,
+            "mln": 12
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "L’esonero di cui al comma 1 è riconosciuto nel limite di euro 7 milioni per l’anno 2026 e di euro 12 milioni per ciascuno degli anni 2027 e 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/30/26G00082/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-19 — Normattiva art. 6, c. 3 originario e vigente: 7 mln 2026 e 12 mln 2027 e 2028, citazione identica (GU n. 99); minori_entrate / tetto."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (aprile 2026): trovato nel sommario GU n. 99 del 30-4-2026 (pag. 28; nessun supplemento ordinario). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/04/30/99/sg/pdf (pagg. 28-37). Deliberato nel CdM del 28-4-2026 (premesse; comunicato CdM n. 172, che parla di «risorse per circa 934 milioni di euro»: cifra non riconducibile a una somma del testo, valgono gli importi della GU). Entrata in vigore il giorno successivo alla pubblicazione (art. 19); Normattiva: «Entrata in vigore del provvedimento: 01/05/2026». Convertito con modificazioni dalla L. 25-6-2026 n. 112, già nel registro (l-2026-112) con la sola misura introdotta in conversione (art. 16-sexies); Normattiva: «Decreto-Legge convertito con modificazioni dalla L. 25 giugno 2026, n. 112 (in G.U. 27/06/2026, n. 147)». Testo vigente su Normattiva (artt. 1, 2, 3, 4, 6 e 17) riletto: importi invariati, in conversione cambiano solo preposizioni e punteggiatura («di 63,7 milioni», «a 252,4 milioni», ecc.) e all’art. 1, c. 8 «a valere sulle risorse destinate al Programma nazionale giovani, donne e lavoro 2021-2027». Le citazioni sono del testo originario in GU. L’art. 17 scrive il totale degli oneri degli artt. 2, 3, 4 e 6 (160,9 milioni 2026, 411,9 nel 2027 e 250,7 nel 2028), registrati separatamente (m02-m05). L’art. 1 (m01) è fuori da quel totale perché pagato con le risorse del Programma nazionale giovani, donne e lavoro 2021-2027 (fondi europei e cofinanziamento già programmati): da valutare se tenerlo come misura. Non registrati: art. 5 (abrogazione dell’art. 14, c. 1-bis, DL 200/2025, senza importo); art. 6, c. 5 (promozione ICE, invarianza); artt. 7-15 (salario giusto, monitoraggio, caporalato digitale: invarianza o sanzioni senza stima di gettito); art. 16 (versamenti di gennaio-giugno 2026 considerati tempestivi, senza importo). Coperture (art. 17): riduzione delle autorizzazioni art. 22, c. 7, art. 23, c. 4 e art. 24, c. 7, DL 60/2024; risorse art. 1, c. 208, L. 207/2024 con compensazione sul Fondo art. 1, c. 511, L. 296/2006; fondo art. 19, c. 3, DL 223/2006; autorizzazione art. 1, c. 153, L. 199/2025. relazione_tecnica_url: scheda A.C. 2911 (ddl di conversione con la RT del DL originario, la stessa di l-2026-112), RT non riletta in questa esecuzione. Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-04-30;62",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-19 — Normattiva @originale~artN e ~artN (testo vigente) artt. 1-4, 6, 17 e 19: titolo, premesse (CdM 28-4-2026), firma Meloni, «Entrata in vigore del provvedimento: 01/05/2026», convertito dalla L. 112/2026; sommario ELI GU n. 99 e GU n. 147 (26G00128); comunicato CdM n. 172 e scheda A.C. 2911 (RT, art. 1 a valere sul PN giovani, donne e lavoro) aperti."
+    }
+  },
+  {
+    "id": "dl-2026-63",
+    "tipo": "decreto_legge",
+    "numero": 63,
+    "data": "2026-04-30",
+    "titoloUfficiale": "Disposizioni urgenti in materia di prezzi petroliferi connessi al protrarsi della crisi dei mercati internazionali.",
+    "titolo": "Accise su benzina, gasolio, GPL e metano dal 2 al 10 maggio 2026",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 99,
+      "data": "2026-04-30",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/30/26G00083/SG"
+      }
+    },
+    "inVigoreDal": "2026-05-01",
+    "cdm": {
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-173/31698"
+    },
+    "stato": "convertito",
+    "conversione": {
+      "estremi": "L. 25 giugno 2026, n. 113 (GU n. 147 del 27-6-2026)",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/06/27/26G00129/SG"
+      }
+    },
+    "relazioneTecnica": null,
+    "misure": [
+      {
+        "id": "dl-2026-63-m01",
+        "articolo": "art. 1, cc. 1-3",
+        "descrizione": "Accise su benzina (622,90 euro per mille litri), gasolio (472,90), GPL (242,77 per mille chilogrammi) e gas naturale (zero) usati come carburanti, dal 2 al 10 maggio 2026",
+        "natura": "minori_entrate",
+        "tipoOnere": "stima",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 146.5
+          },
+          {
+            "anno": 2028,
+            "mln": 2
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dai commi 1 e 2, valutati in 146,5 milioni di euro per l’anno 2026 e in 2 milioni di euro per l’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/30/26G00083/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-19 — Normattiva art. 1, cc. 1-3 originario e vigente: 146,5 mln 2026 e 2 mln 2028, citazione identica (GU n. 99); minori_entrate / stima («valutati in»)."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (aprile 2026): trovato nel sommario GU n. 99 del 30-4-2026 (pag. 37; nessun supplemento ordinario). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/04/30/99/sg/pdf (pagg. 37-38). Deliberato nel CdM del 30-4-2026 (premesse; comunicato CdM n. 173, che parla di una riduzione «per ulteriori 21 giorni» mentre la GU fissa il periodo dal 2 al 10 maggio 2026: vale la GU). Entrata in vigore il giorno successivo alla pubblicazione (art. 2); Normattiva: «Entrata in vigore del provvedimento: 01/05/2026». Convertito con modificazioni dalla L. 25-6-2026 n. 113 (Normattiva: «Decreto-Legge convertito con modificazioni dalla L. 25 giugno 2026, n. 113 (in G.U. 27/06/2026, n. 147)»), che all’art. 1, c. 2 abroga il DL 22-5-2026 n. 89 e ne riporta il contenuto nel DL 63: art. 1, cc. 4-bis-4-quinquies (accise dal 23-5 al 6-6-2026) e artt. 1-bis-1-septies sono già registrati come misure di dl-2026-89 e non vanno ripetuti qui. Testo vigente su Normattiva (art. 1 e artt. 1-bis-1-duodecies) riletto: art. 1, c. 3 invariato (146,5 milioni 2026 e 2 milioni 2028; cambia solo «convertito, con modificazioni, dalla legge»); gli artt. 1-octies, 1-novies, 1-decies, 1-undecies e 1-duodecies aggiunti in conversione non hanno importi (art. 1-quinquies non riletto: rete non disponibile, è l’art. 5 del DL 89 secondo l’elenco dell’art. 1-septies), quindi la L. 113/2026 resta fuori dal registro come atto a sé. Non registrati: art. 1, c. 4 (Fondo per interventi strutturali di politica economica +4,9 milioni 2027, accantonamento per coperture future, stesso criterio di dl-2026-157). Coperture (art. 1, c. 3): per il 2026 somme versate all’entrata ai sensi dell’art. 148, c. 1, L. 388/2000 non riassegnate; per il 2028 riduzione del Fondo per interventi strutturali di politica economica. Ddl di conversione e RT non cercati. Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-04-30;63",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-19 — Normattiva @originale~art1-2 e ~art1 vigente: titolo, premesse (CdM 30-4-2026), firma Meloni, «Entrata in vigore del provvedimento: 01/05/2026», convertito dalla L. 113/2026; sommario ELI GU n. 99 e GU n. 147 (26G00129); comunicato CdM n. 173 aperto."
+    }
+  },
+  {
+    "id": "l-2026-59",
+    "tipo": "legge",
+    "numero": 59,
+    "data": "2026-04-27",
+    "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 27 febbraio 2026, n. 25, recante interventi urgenti per fronteggiare l’emergenza provocata dagli eccezionali eventi meteorologici che, a partire dal giorno 18 gennaio 2026, hanno colpito il territorio della regione Calabria, della regione autonoma della Sardegna e della Regione siciliana, nonché ulteriori misure urgenti per fronteggiare la frana di Niscemi e di protezione civile.",
+    "titolo": "Conversione DL 25/2026: maltempo in Calabria, Sardegna, Sicilia, frana a Niscemi",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 97,
+      "data": "2026-04-28",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/28/26G00080/SG"
+      }
+    },
+    "inVigoreDal": "2026-04-28",
+    "cdm": null,
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": {
+      "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=2823"
+    },
+    "misure": [
+      {
+        "id": "l-2026-59-m02",
+        "articolo": "all.: art. 16-bis, cc. 1 e 5, DL 25/2026",
+        "descrizione": "Interventi di prevenzione e consolidamento contro il dissesto nel comune di Reggio Calabria",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "05",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 3
+          },
+          {
+            "anno": 2028,
+            "mln": 2.5
+          },
+          {
+            "anno": 2029,
+            "mln": 4.5
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "È autorizzata la spesa di 3 milioni di euro per l’anno 2027, di 2,5 milioni di euro per l’anno 2028 e di 4,5 milioni di euro per l’anno 2029 in favore del comune di Reggio Calabria",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/28/26G00080/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-19 — Normattiva DL 25/2026 art. 16-bis, cc. 1 e 5 vigente (norma tra (( )), aggiunta dalla L. 59/2026): 3 / 2,5 / 4,5 mln 2027-2029, citazione identica; spesa / tetto."
+        }
+      },
+      {
+        "id": "l-2026-59-m03",
+        "articolo": "all.: art. 16-bis, cc. 2-3 e 5, DL 25/2026",
+        "descrizione": "Protezione del litorale di Cannitello (Villa San Giovanni) dal rischio di mareggiate, attuata dalla città metropolitana di Reggio Calabria",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "05",
+        "importi": [
+          {
+            "anno": 2028,
+            "mln": 2.5
+          },
+          {
+            "anno": 2029,
+            "mln": 2.5
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 2,5 milioni di euro per ciascuno degli anni 2028 e 2029 in favore della città metropolitana di Reggio Calabria",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/28/26G00080/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-19 — Normattiva DL 25/2026 art. 16-bis, cc. 2-3 e 5 vigente (norma tra (( )), aggiunta dalla L. 59/2026): 2,5 mln 2028 e 2029, citazione identica; spesa / tetto."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (aprile 2026). Legge di conversione: converte il DL 27 febbraio 2026, n. 25 (GU n. 48 del 27-2-2026), che è prima di `dal` e non è ancora nel registro. Trovata nel sommario GU n. 97 del 28-4-2026 (pag. 1; nessun supplemento ordinario); testo coordinato nella stessa GU (pag. 22). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/04/28/97/sg/pdf (allegato alle pagg. 1-7). Entra in vigore il giorno stesso della pubblicazione (art. 1, c. 2); Normattiva: «Entrata in vigore del provvedimento: 28/04/2026». Lavori preparatori: A.C. 2823 (presentato il 27-2-2026), poi Senato. Registrate solo le misure con importo introdotte in conversione. m01: l’art. 9, c. 4 (rifinanziamento del Fondo di solidarietà nazionale) passa da 108 a 111,2 milioni 2026 e l’art. 24, c. 1 porta il totale degli oneri da 356.116.955 a 359.316.955 euro con la nuova lett. f-bis) di 3.200.000 euro: è registrato solo l’aumento, così quando il recupero registrerà il DL 25 (con i 108 milioni del testo originario) non ci sarà doppio conteggio; da decidere se scriverlo invece come importo intero (criterio di l-2026-166-m02). Non registrati: art. 11, cc. 1 e 4 (oneri di 2.396.955 euro e 720.000 euro annui 2026-2030 spostati nei commi dal c. 6 soppresso: il totale dell’art. 24 cambia solo dei 3,2 milioni dell’art. 9, quindi non sono oneri nuovi); art. 9-bis (risorse residue già disponibili delle regioni, senza importo); art. 15, c. 4-bis (contributi nei limiti delle risorse disponibili); art. 23-bis (relazione alle Camere). Coperture: art. 16-bis, c. 5, fondo speciale di conto capitale, accantonamento MASE (3 milioni 2027 e 7 milioni 2028 e 2029); art. 24, c. 1, lett. f-bis), Fondo sociale per occupazione e formazione (4,6 milioni 2026 per compensare indebitamento netto e fabbisogno). relazione_tecnica_url: scheda A.C. 2823 (RT del DL originario); RT sugli emendamenti non recuperata. Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-04-27;59",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-19 — Normattiva (legge 59/2026, testo e date), sommario ELI GU n. 97 del 28-4-2026; titolo breve accorciato per il limite di 80 caratteri"
+    }
+  },
+  {
+    "id": "l-2026-56",
+    "tipo": "legge",
+    "numero": 56,
+    "data": "2026-04-01",
+    "titoloUfficiale": "Ratifica ed esecuzione dell’Accordo tra il Governo della Repubblica italiana e il Governo della Repubblica dell’Uzbekistan sulla cooperazione di polizia, fatto a Roma l’8 giugno 2023.",
+    "titolo": "Accordo di cooperazione di polizia con l’Uzbekistan",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 96,
+      "data": "2026-04-27",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/27/26G00077/SG"
+      }
+    },
+    "inVigoreDal": "2026-04-28",
+    "cdm": null,
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": null,
+    "misure": [
+      {
+        "id": "l-2026-56-m01",
+        "articolo": "art. 3, c. 1",
+        "descrizione": "Oneri degli artt. 3, 9, par. 2, e 10 dell’Accordo Italia-Uzbekistan sulla cooperazione di polizia",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "03",
+        "importi": [
+          {
+            "anno": 2025,
+            "mln": 0.080133
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Agli oneri derivanti dall’attuazione degli articoli 3, 9, paragrafo 2, e 10 dell’Accordo, pari a 80.133 euro annui a decorrere dall’anno 2025",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/27/26G00077/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-19 — Normattiva L. 56/2026 art. 3, c. 1: 80.133 euro annui dal 2025 (a_decorrere si), citazione identica; spesa / tetto, stesso criterio di l-2026-106-m01."
+        }
+      },
+      {
+        "id": "l-2026-56-m02",
+        "articolo": "art. 3, c. 1",
+        "descrizione": "Ulteriori oneri dell’art. 9, par. 1, dell’Accordo Italia-Uzbekistan sulla cooperazione di polizia (ad anni alterni)",
+        "natura": "spesa",
+        "tipoOnere": "stima",
+        "cofog": "03",
+        "importi": [
+          {
+            "anno": 2025,
+            "mln": 0.012444
+          },
+          {
+            "anno": 2027,
+            "mln": 0.012444
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "nonché agli ulteriori oneri di cui all’articolo 9, paragrafo 1, del medesimo Accordo, valutati in 12.444 euro annui ad anni alterni a decorrere dall’anno 2025",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/27/26G00077/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-19 — Normattiva L. 56/2026 art. 3, c. 1: 12.444 euro ad anni alterni dal 2025 (2025 e 2027), citazione identica; spesa / stima («valutati»), stesso criterio di l-2026-159-m01."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (aprile 2026): trovata nel sommario GU n. 96 del 27-4-2026 (pag. 1; il supplemento ordinario n. 17 contiene solo il DM 15-4-2026 sugli ISA). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/04/27/96/sg/pdf (pag. 1). Entra in vigore il giorno successivo alla pubblicazione (art. 4); Normattiva: «Entrata in vigore del provvedimento: 28/04/2026». Disegno di legge del Governo: comunicato CdM e RT non cercati. L’art. 3, c. 1 separa gli oneri «pari a» (m01) da quelli «valutati» ad anni alterni (m02) e scrive la copertura complessiva «nella misura di 92.577 euro per l’anno 2025, 80.133 euro per l’anno 2026 e 92.577 euro annui a decorrere dall’anno 2027» (incoerente con gli anni alterni, come in l-2026-159 e l-2026-106). c. 2: per il resto invarianza; c. 3: oneri eventuali dell’art. 11 dell’Accordo rinviati a un’altra legge. Copertura: fondo speciale di parte corrente, accantonamento MAECI. Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-04-01;56",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-19 — Normattiva legge:2026-04-01;56 artt. 3 e 4 (titolo, firma Meloni, «Entrata in vigore del provvedimento: 28/04/2026», GU n. 96 del 27-04-2026); sommario ELI GU n. 96. Stato in_vigore."
+    }
+  },
+  {
+    "id": "dl-2026-55",
+    "tipo": "decreto_legge",
+    "numero": 55,
+    "data": "2026-04-24",
+    "titoloUfficiale": "Disposizioni urgenti in materia di rimpatri volontari assistiti.",
+    "titolo": "Compensi ai rappresentanti degli stranieri nei rimpatri volontari assistiti",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 95,
+      "data": "2026-04-24",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/24/26G00081/SG"
+      }
+    },
+    "inVigoreDal": "2026-04-25",
+    "cdm": {
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-171/31654"
+    },
+    "stato": "convertito",
+    "conversione": {
+      "estremi": "L. 19 giugno 2026, n. 103 (GU n. 141 del 20-6-2026), senza modificazioni",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/06/20/26G00123/SG"
+      }
+    },
+    "relazioneTecnica": null,
+    "misure": [
+      {
+        "id": "dl-2026-55-m01",
+        "articolo": "art. 1, cc. 1, lett. c), e 4",
+        "descrizione": "Compenso al rappresentante che assiste lo straniero nella richiesta di rimpatrio volontario assistito (triennio 2026-2028)",
+        "natura": "spesa",
+        "tipoOnere": "stima",
+        "cofog": "03",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.281055
+          },
+          {
+            "anno": 2027,
+            "mln": 0.561495
+          },
+          {
+            "anno": 2028,
+            "mln": 0.561495
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal comma 1, lettera c), valutati in euro 281.055 per l’anno 2026 ed euro 561.495 per ciascuno degli anni 2027 e 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/24/26G00081/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-19 — Normattiva art. 1, cc. 1, lett. c), 3 e 4 originario e vigente: 281.055 euro 2026 e 561.495 euro 2027 e 2028, citazione identica (GU n. 95); spesa / stima («valutati in»)."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (aprile 2026): trovato nel sommario GU n. 95 del 24-4-2026 (pag. 9; nessun supplemento ordinario). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/04/24/95/sg/pdf (pagg. 9-10). Deliberato nel CdM del 24-4-2026 (premesse; comunicato CdM n. 171, senza cifre). Entrata in vigore il giorno successivo alla pubblicazione (art. 2); Normattiva: «Entrata in vigore del provvedimento: 25/04/2026». Convertito dalla L. 19-6-2026 n. 103 (Normattiva: «Decreto-Legge convertito dalla L. 19 giugno 2026, n. 103 (in G.U. 20/06/2026, n. 141)», pagina della legge 26G00123, in vigore dal 21-6-2026; senza modificazioni, quindi la L. 103/2026 non entra nel registro). Pubblicato nella stessa GU della L. 24-4-2026 n. 54 (conversione del DL 23/2026), che aveva introdotto l’art. 30-bis del DL 23 sullo stesso compenso (246.000 euro 2026 e 492.000 euro 2027 e 2028): l’art. 1, c. 3 di questo decreto abroga il c. 2 dell’art. 30-bis e il c. 4, lett. a) ne riusa le somme come copertura. Per questo la misura è registrata solo qui, con la nuova stima, e la L. 54/2026 resta fuori dal registro (nessun’altra misura con importo introdotta in conversione: art. 18, c. 6 del DL 23 toglie gli importi dalla copertura con le facoltà assunzionali). Coperture (art. 1, c. 4): lett. a) somme dell’abrogazione del c. 3; lett. b) 35.055 euro 2026 e 69.495 euro 2027 e 2028 dal fondo speciale di parte corrente, accantonamento Ministero dell’interno. Il compenso è previsto per il triennio 2026-2028 «in coerenza con la programmazione dei pertinenti fondi europei». Ddl di conversione e RT non cercati. Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-04-24;55",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-19 — Normattiva @originale~art1-2 e ~art1 vigente: titolo, premesse (CdM 24-4-2026), firma Meloni, «Entrata in vigore del provvedimento: 25/04/2026», convertito dalla L. 103/2026 senza modificazioni; sommario ELI GU n. 95 e GU n. 141 (26G00123); comunicato CdM n. 171 aperto."
     }
   }
 ]
