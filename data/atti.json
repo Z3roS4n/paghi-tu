@@ -1,5 +1,58 @@
 [
   {
+    "id": "l-2026-235",
+    "tipo": "legge",
+    "numero": 235,
+    "data": "2026-12-21",
+    "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 23 ottobre 2026, n. 193, recante disposizioni urgenti e misure di sostegno ai settori dell’autotrasporto, dell’agricoltura e della pesca.",
+    "titolo": "Conversione DL 193/2026: contributo carburante alle imprese agromeccaniche",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 296,
+      "data": "2026-12-21",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00253/SG"
+      }
+    },
+    "inVigoreDal": "2026-12-22",
+    "cdm": {
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-194/32912"
+    },
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": null,
+    "misure": [
+      {
+        "id": "l-2026-235-m01",
+        "articolo": "all.: art. 6, c. 2-bis, DL 193/2026",
+        "descrizione": "Contributo a fondo perduto alle imprese agromeccaniche sul 20% dei costi del carburante agevolato acquistato dal 1-6 al 15-10-2026",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 10
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "un contributo a fondo perduto calcolato sul 20 per cento dei costi sostenuti nel predetto periodo per l’acquisto di carburante assegnato ai sensi del regolamento di cui al decreto del Ministro dell’economia e delle finanze 14 dicembre 2001, n. 454, nel limite di 10 milioni di euro per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00253/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-22 — testo coordinato 26A06693 (pagine ELI), art. 6, c. 2-bis: 10 mln 2027, citazione identica; spesa (contributo a fondo perduto) / tetto; nessuna altra misura sulle imprese agromeccaniche nel registro."
+        }
+      }
+    ],
+    "note": "Legge di conversione: converte il DL 23 ottobre 2026, n. 193 (GU n. 247 del 23-10-2026, dl-2026-193). Trovata nel sommario GU n. 296 del 21-12-2026 (pag. 4; nessun supplemento ordinario); testo coordinato nella stessa GU (26A06693, pag. 35). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/12/21/296/sg/pdf (pagg. 4-6). In vigore dal giorno successivo alla pubblicazione (art. 1, c. 2; Normattiva: 22/12/2026). Registrata solo la misura con importo introdotta in conversione (art. 6, c. 2-bis). Le modifiche agli importi di misure già nel decreto sono registrate sulle misure del DL: dl-2026-193-m05 (art. 6, c. 4, +5,6 milioni 2027 per AGEA) e dl-2026-193-m06 (art. 7, c. 1, da 10 a 12 milioni 2026 per la pesca). Coperture (art. 9, c. 1, come modificato): per la parte 2027, lett. b) residue disponibilità del fondo per la riassicurazione dei rischi (10 milioni), lett. d) fondo di conto capitale MASAF (600.000 euro), lett. d-bis) Fondo art. 1, c. 443, L. 213/2023 (5 milioni); per i 2 milioni 2026 in più dell’art. 7, lett. h-bis) risorse ancora disponibili dell’art. 4, c. 1, DL 33/2026 versate all’entrata. Lavori preparatori: A.S. 2074, A.C. 3212. cdm_url = CdM n. 194 del 22-10-2026, che ha approvato il DL 193. RT del DL e degli emendamenti non recuperate (atto presentato al Senato). Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-12-21;235",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-22 — Normattiva (legge:2026-12-21;235, in vigore dal 22/12/2026) e sommario ELI GU n. 296 (26G00253); titolo ufficiale ed estremi conformi."
+    }
+  },
+  {
     "id": "l-2026-228",
     "tipo": "legge",
     "numero": 228,
@@ -1844,8 +1897,13 @@
     "cdm": {
       "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-194/32912"
     },
-    "stato": "in_conversione",
-    "conversione": null,
+    "stato": "convertito",
+    "conversione": {
+      "estremi": "L. 21 dicembre 2026, n. 235 (GU n. 296 del 21-12-2026)",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00253/SG"
+      }
+    },
     "relazioneTecnica": null,
     "misure": [
       {
@@ -1908,13 +1966,13 @@
           }
         ],
         "continuaDopo": false,
-        "citazione": "dal comma 3 valutati in 61,25 milioni di euro per l’anno 2026",
+        "citazione": "dal comma 3, valutati in 61,25 milioni di euro per l’anno 2026",
         "fonte": {
-          "url": "http://www.gazzettaufficiale.it/eli/id/2026/10/23/26G00216/SG"
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06693/SG"
         },
         "verifica": {
           "livello": "V1",
-          "dettaglio": "V1✓ verificatore 2026-10-28 — art. 1, cc. 3 e 5 su Normattiva («dal comma 3 valutati in 61,25 milioni di euro per l'anno 2026»); stima corretta. Contributo verificato su Normattiva DL 38/2026 art. 5 e DL 162/2026 art. 4. Correzioni: descrizione prima: «Rinvio dal 1° ottobre 2026 al 1° gennaio 2027 del contributo sulle spedizioni di modico valore (art. 5 DL 38/2026)» (il DL 162/2026 aveva già spostato la data al 1° dicembre 2026; il DL 193 sopprime quel rinvio e fissa il 1° gennaio 2027: tolta la data di partenza ambigua e citata la norma che istituisce il contributo); aggiunta colonna a_decorrere = vuoto."
+          "dettaglio": "V1✓ verificatore 2026-12-22 — testo coordinato 26A06693 (pagine ELI), art. 1, c. 5: «dal comma 3, valutati in 61,25 milioni di euro per l'anno 2026», importo invariato. | precedente: V1✓ verificatore 2026-10-28 — art. 1, cc. 3 e 5 su Normattiva («dal comma 3 valutati in 61,25 milioni di euro per l'anno 2026»); stima corretta. Contributo verificato su Normattiva DL 38/2026 art. 5 e DL 162/2026 art. 4. Correzioni: descrizione prima: «Rinvio dal 1° ottobre 2026 al 1° gennaio 2027 del contributo sulle spedizioni di modico valore (art. 5 DL 38/2026)» (il DL 162/2026 aveva già spostato la data al 1° dicembre 2026; il DL 193 sopprime quel rinvio e fissa il 1° gennaio 2027: tolta la data di partenza ambigua e citata la norma che istituisce il contributo); aggiunta colonna a_decorrere = vuoto."
         }
       },
       {
@@ -1951,39 +2009,43 @@
           {
             "anno": 2026,
             "mln": 14.4
+          },
+          {
+            "anno": 2027,
+            "mln": 5.6
           }
         ],
         "continuaDopo": false,
-        "citazione": "è autorizzata la spesa di 14,4 milioni di euro per l’anno 2026",
+        "citazione": "è autorizzata la spesa di 14,4 milioni di euro per l’anno 2026 e di 5,6 milioni di euro per l’anno 2027",
         "fonte": {
-          "url": "http://www.gazzettaufficiale.it/eli/id/2026/10/23/26G00216/SG"
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06693/SG"
         },
         "verifica": {
           "livello": "V1",
-          "dettaglio": "V1✓ verificatore 2026-10-28 — art. 6, c. 4 su Normattiva; 14,4 mln 2026, citazione identica. Correzioni: aggiunta colonna a_decorrere = vuoto."
+          "dettaglio": "V1✓ verificatore 2026-12-22 — testo coordinato 26A06693 (pagine ELI), art. 6, c. 4: 14,4 mln 2026 e 5,6 mln 2027, citazione identica; spesa / tetto. | precedente: V1✓ verificatore 2026-10-28 — art. 6, c. 4 su Normattiva; 14,4 mln 2026, citazione identica. Correzioni: aggiunta colonna a_decorrere = vuoto."
         }
       },
       {
         "id": "dl-2026-193-m06",
         "articolo": "art. 7, c. 1",
-        "descrizione": "Contributo a fondo perduto fino al 10% della spesa per carburante delle imprese di pesca e acquacoltura (dal 1-6 al 15-10-2026)",
+        "descrizione": "Contributo a fondo perduto fino al 20% della spesa per carburante delle imprese di pesca e acquacoltura (dal 1-6 al 15-10-2026)",
         "natura": "spesa",
         "tipoOnere": "tetto",
         "cofog": "04",
         "importi": [
           {
             "anno": 2026,
-            "mln": 10
+            "mln": 12
           }
         ],
         "continuaDopo": false,
-        "citazione": "nel limite massimo di 10 milioni di euro per l’anno 2026",
+        "citazione": "nel limite massimo di 12 milioni di euro per l’anno 2026",
         "fonte": {
-          "url": "http://www.gazzettaufficiale.it/eli/id/2026/10/23/26G00216/SG"
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06693/SG"
         },
         "verifica": {
           "livello": "V1",
-          "dettaglio": "V1✓ verificatore 2026-10-28 — art. 7, c. 1 su Normattiva; 10 mln 2026, citazione identica. Correzioni: aggiunta colonna a_decorrere = vuoto."
+          "dettaglio": "V1✓ verificatore 2026-12-22 — testo coordinato 26A06693 (pagine ELI), art. 7, c. 1: «fino al 20 per cento» e 12 mln 2026, citazione identica; i 2 mln in più coperti dalla lett. h-bis) dell'art. 9 (risorse dell'art. 4, c. 1, DL 33/2026). | precedente: V1✓ verificatore 2026-10-28 — art. 7, c. 1 su Normattiva; 10 mln 2026, citazione identica. Correzioni: aggiunta colonna a_decorrere = vuoto."
         }
       },
       {
@@ -2010,10 +2072,10 @@
         }
       }
     ],
-    "note": "Spunto CdM n. 194 del 22-10-2026: pubblicato in GU n. 247 del 23-10-2026, in vigore dal 24-10-2026. Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/10/23/247/sg/pdf. Art. 9: oneri degli artt. 1, 6, 7 e 8 «determinati in 322,050 milioni di euro per l’anno 2026 e in 60 milioni di euro in termini di fabbisogno per l’anno 2027». Differenze col comunicato CdM: il comunicato parla di 45,2 milioni per marzo-agosto (GU: 66,4 milioni) e di rinvio «dal 1° dicembre 2026» (GU: sostituisce «1° ottobre 2026» con «1° gennaio 2027»); il comunicato non cita l’art. 8 (50 milioni per straordinari delle Forze di polizia). Non registrati come misure: art. 1, c. 4 (riduce da 611,8 a 549,8 milioni gli oneri 2026 del DL 162/2026 sopprimendone art. 1, cc. 4-5 e art. 4, con pari riduzione della copertura) e art. 9, c. 2 (abroga i commi 3-6 dell’art. 1-ter DL 63/2026 e riduce da 300 a 260 milioni l’importo del c. 8, usato come copertura per 40 milioni). Altre coperture: fondo riassicurazione rischi, fondi MASAF, autorizzazione art. 1, c. 485, L. 199/2025, fondo art. 1-quater DL 137/2020, fondo art. 27, c. 17, DL 34/2020, Fondo interventi strutturali di politica economica. Ddl di conversione e RT non trovati (non su camera.it al 28-10; senato.it non accessibile). Scadenza conversione (calcolo mio): 22-12-2026. | Verificatore: art. 1, c. 4 sopprime art. 1, cc. 4-5 (+21,2 mln al credito gasolio fino a ottobre) e art. 4 (rinvio del contributo spedizioni al 1-12-2026, 40,8 mln) del DL 162/2026, con pari riduzione della sua copertura (lett. g da 125,9 a 63,9 mln): 62 mln in meno sul DL 162, sostituiti dalle misure dei cc. 1-3. Se il DL 162 entra nel registro, tenerne conto per non contare due volte. Art. 9, c. 2 è copertura (usata dalla lett. a), non misura. Natura del credito gasolio confermata su Normattiva DL 33/2026 art. 3, c. 1: «contributo straordinario, sotto forma di credito di imposta».",
+    "note": "Spunto CdM n. 194 del 22-10-2026: pubblicato in GU n. 247 del 23-10-2026, in vigore dal 24-10-2026. Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/10/23/247/sg/pdf. Art. 9: oneri degli artt. 1, 6, 7 e 8 «determinati in 322,050 milioni di euro per l’anno 2026 e in 60 milioni di euro in termini di fabbisogno per l’anno 2027». Differenze col comunicato CdM: il comunicato parla di 45,2 milioni per marzo-agosto (GU: 66,4 milioni) e di rinvio «dal 1° dicembre 2026» (GU: sostituisce «1° ottobre 2026» con «1° gennaio 2027»); il comunicato non cita l’art. 8 (50 milioni per straordinari delle Forze di polizia). Non registrati come misure: art. 1, c. 4 (riduce da 611,8 a 549,8 milioni gli oneri 2026 del DL 162/2026 sopprimendone art. 1, cc. 4-5 e art. 4, con pari riduzione della copertura) e art. 9, c. 2 (abroga i commi 3-6 dell’art. 1-ter DL 63/2026 e riduce da 300 a 260 milioni l’importo del c. 8, usato come copertura per 40 milioni). Altre coperture: fondo riassicurazione rischi, fondi MASAF, autorizzazione art. 1, c. 485, L. 199/2025, fondo art. 1-quater DL 137/2020, fondo art. 27, c. 17, DL 34/2020, Fondo interventi strutturali di politica economica. Ddl di conversione e RT non trovati (non su camera.it al 28-10; senato.it non accessibile). Scadenza conversione (calcolo mio): 22-12-2026. | Verificatore: art. 1, c. 4 sopprime art. 1, cc. 4-5 (+21,2 mln al credito gasolio fino a ottobre) e art. 4 (rinvio del contributo spedizioni al 1-12-2026, 40,8 mln) del DL 162/2026, con pari riduzione della sua copertura (lett. g da 125,9 a 63,9 mln): 62 mln in meno sul DL 162, sostituiti dalle misure dei cc. 1-3. Se il DL 162 entra nel registro, tenerne conto per non contare due volte. Art. 9, c. 2 è copertura (usata dalla lett. a), non misura. Natura del credito gasolio confermata su Normattiva DL 33/2026 art. 3, c. 1: «contributo straordinario, sotto forma di credito di imposta». | Routine 2026-12-22: convertito con modificazioni dalla L. 21-12-2026 n. 235 (GU n. 296 del 21-12-2026, legge datata e pubblicata lo stesso giorno, a un giorno dalla scadenza; in vigore dal 22-12-2026 per l’art. 1, c. 2 e per Normattiva «Entrata in vigore del provvedimento: 22/12/2026»), testo coordinato nella stessa GU (26A06693, pag. 35), letti dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/12/21/296/sg/pdf (legge e allegato pagg. 4-6). Importi cambiati: m05 (art. 6, c. 4: aggiunti «5,6 milioni di euro per l’anno 2027»), m06 (art. 7, c. 1: contributo «fino al 20 per cento» invece di «dieci per cento», limite da 10 a 12 milioni per il 2026). Cambiata solo la forma: m03 (art. 1, c. 5: «, e dal comma 3,» invece di «e dal comma 3»), m04 (art. 6, c. 1: «all’Agenzia per le erogazioni in agricoltura (AGEA)», citazione invariata); m01, m02 e m07 invariate. Art. 9, c. 1 nel testo coordinato: oneri «determinati in 324,050 milioni di euro per l’anno 2026 e in 15,6 milioni di euro per l’anno 2027 che aumentano in termini di fabbisogno a 75,6 milioni di euro» (prima 322,050 per il 2026 e 60 milioni in termini di fabbisogno per il 2027). Nuove coperture: lett. b) anche 10 milioni 2027 dal fondo per la riassicurazione dei rischi, lett. d) anche 600.000 euro 2027 dal fondo di conto capitale MASAF, lett. d-bis) 5 milioni 2027 dal Fondo art. 1, c. 443, L. 213/2023, lett. h-bis) 2 milioni 2026 dalle risorse ancora disponibili dell’art. 4, c. 1, DL 33/2026 versate all’entrata. Aggiunto il c. 2-bis (invarianza salvo artt. 1, 6, 7 e 8). Misura con importo aggiunta in conversione (art. 6, c. 2-bis, contributo carburante alle imprese agromeccaniche, 10 milioni 2027) registrata nell’atto l-2026-235. Senza importi: art. 2 (valori minimi e massimi dei costi dell’autotrasporto non derogabili; c. 2 contenuto dei contratti), artt. 3 e 5 (forma e soggetti abilitati). Lavori preparatori: A.S. 2074 (approvato il 10-12-2026), A.C. 3212 (approvato definitivamente il 16-12-2026); RT sulle modifiche non cercata. Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-12-21;235",
     "verifica": {
       "livello": "V1",
-      "dettaglio": "V1✓ verificatore 2026-10-28 — Normattiva (GET uri-res/N2Ls, URN ~artN, testo vigente): intestazione (DL 23-10-2026 n. 193, titolo, GU n. 247 del 23-10-2026, in vigore dal 24-10-2026), premesse (CdM del 22-10-2026), artt. 1-10 riletti, firma Meloni; gu_url e cdm_url (CdM n. 194) aperti. Controllo art. 9: 126,4 + 61,25 + 60 + 14,4 + 10 + 50 = 322,05 = importo 2026 dell'art. 9. Stato in_conversione (scade 22-12-2026).; correzioni: titolo_breve prima: «Sostegni ad autotrasporto, agricoltura e pesca per il carburante» (il decreto contiene anche straordinari delle Forze di polizia, leasing, lettera di vettura elettronica, deroga al Dlgs 125/2024: «per il carburante» restringeva troppo) | in_vigore_dal letta su Normattiva («Entrata in vigore del provvedimento») il 2026-10-28"
+      "dettaglio": "V1✓ verificatore 2026-12-22 — L. 21-12-2026 n. 235 su Normattiva (in vigore dal 22/12/2026, firme Meloni, Salvini, Lollobrigida) e sommario ELI GU n. 296 (26G00253, pag. 4); testo coordinato 26A06693 dalle pagine ELI: art. 9, c. 1 324,050 mln 2026 e 15,6 mln 2027 (75,6 in fabbisogno), coerente con m05, m06 e l-2026-235-m01; coperture b), d), d-bis), h-bis) come in nota. | precedente: V1✓ verificatore 2026-10-28 — Normattiva (GET uri-res/N2Ls, URN ~artN, testo vigente): intestazione (DL 23-10-2026 n. 193, titolo, GU n. 247 del 23-10-2026, in vigore dal 24-10-2026), premesse (CdM del 22-10-2026), artt. 1-10 riletti, firma Meloni; gu_url e cdm_url (CdM n. 194) aperti. Controllo art. 9: 126,4 + 61,25 + 60 + 14,4 + 10 + 50 = 322,05 = importo 2026 dell'art. 9. Stato in_conversione (scade 22-12-2026).; correzioni: titolo_breve prima: «Sostegni ad autotrasporto, agricoltura e pesca per il carburante» (il decreto contiene anche straordinari delle Forze di polizia, leasing, lettera di vettura elettronica, deroga al Dlgs 125/2024: «per il carburante» restringeva troppo) | in_vigore_dal letta su Normattiva («Entrata in vigore del provvedimento») il 2026-10-28"
     }
   },
   {
@@ -2035,8 +2097,13 @@
     "cdm": {
       "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-193/32884"
     },
-    "stato": "in_conversione",
-    "conversione": null,
+    "stato": "convertito",
+    "conversione": {
+      "estremi": "L. 18 dicembre 2026, n. 234 (GU n. 296 del 21-12-2026)",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/21/26G00252/SG"
+      }
+    },
     "relazioneTecnica": {
       "url": "https://documenti.camera.it/leg19/pdl/pdf/leg.19.pdl.camera.3159.19PDL0219630.pdf"
     },
@@ -2065,10 +2132,10 @@
         }
       }
     ],
-    "note": "Trovato nel sommario GU n. 246. Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/10/22/246/sg/pdf. Deliberato nel CdM del 20 ottobre 2026 (n. 193). Ddl di conversione A.C. 3159 con RT. Unica misura con importo: art. 8 (500 militari in più a Milano fino al 31-12-2026); il resto del decreto ha clausola di invarianza (art. 9). Copertura: fondo speciale di parte corrente, accantonamento Ministero della difesa. Scadenza conversione (calcolo mio): 21-12-2026. | Verificatore: scadenza 21-12-2026 confermata.",
+    "note": "Trovato nel sommario GU n. 246. Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/10/22/246/sg/pdf. Deliberato nel CdM del 20 ottobre 2026 (n. 193). Ddl di conversione A.C. 3159 con RT. Unica misura con importo: art. 8 (500 militari in più a Milano fino al 31-12-2026); il resto del decreto ha clausola di invarianza (art. 9). Copertura: fondo speciale di parte corrente, accantonamento Ministero della difesa. Scadenza conversione (calcolo mio): 21-12-2026. | Verificatore: scadenza 21-12-2026 confermata. | Routine 2026-12-22: convertito con modificazioni dalla L. 18-12-2026 n. 234 (GU n. 296 del 21-12-2026, ultimo giorno utile; in vigore dal 22-12-2026 per l’art. 1, c. 2 e per Normattiva «Entrata in vigore del provvedimento: 22/12/2026»), testo coordinato nella stessa GU (26A06659, pag. 23), letti dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/12/21/296/sg/pdf (legge e allegato pagg. 1-4). Importo invariato: m01 (art. 8, c. 3: «2026 a cui» diventa «2026. All’onere derivante dal primo periodo», solo forma; citazione e 4.933.831 euro 2026 invariati, testo coordinato pag. 32). Norme aggiunte in conversione senza importi: art. 5, cc. 4-bis, 7-bis e 7-ter (i proventi delle sanzioni ai minori riassegnati al Ministero dell’interno per lo straordinario del personale civile, senza stima), art. 7-bis (età minima per gli account sui social network: l’AGCOM provvede con le risorse del proprio bilancio, c. 8), art. 8-bis (cybersicurezza dei grandi eventi, senza nuovi o maggiori oneri); art. 9 invariato nella sostanza («Fermo restando» diventa «Salvo»). La L. 234/2026 non entra nel registro come atto a sé. Lavori preparatori: A.C. 3159 (approvato il 10-12-2026), A.S. 2118 (approvato definitivamente il 16-12-2026). Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-12-18;234",
     "verifica": {
       "livello": "V1",
-      "dettaglio": "V1✓ verificatore 2026-10-28 — Normattiva (GET uri-res/N2Ls, URN ~artN, testo vigente): intestazione (DL 22-10-2026 n. 190, titolo, GU n. 246 del 22-10-2026, in vigore dal 23-10-2026), premesse (CdM del 20-10-2026), artt. 8-10 riletti (art. 9 invarianza «fermo restando quanto previsto dall'articolo 8»), firma Meloni; gu_url, cdm_url (CdM n. 193) e RT (A.C. 3159, presentato il 22-10-2026) aperti. Stato in_conversione (scade 21-12-2026). Nessuna correzione. | in_vigore_dal letta su Normattiva («Entrata in vigore del provvedimento») il 2026-10-28"
+      "dettaglio": "V1✓ verificatore 2026-12-22 — L. 18-12-2026 n. 234 su Normattiva (in vigore dal 22/12/2026, firme Meloni, Piantedosi, Nordio, Crosetto) e sommario ELI GU n. 296 (26G00252, pag. 1); testo coordinato 26A06659 dalle pagine ELI: art. 8, c. 3 invariato (4.933.831 euro 2026); artt. 5, cc. 7-bis e 7-ter, 7-bis e 8-bis senza importo; conversione l'ultimo giorno utile. | precedente: V1✓ verificatore 2026-10-28 — Normattiva (GET uri-res/N2Ls, URN ~artN, testo vigente): intestazione (DL 22-10-2026 n. 190, titolo, GU n. 246 del 22-10-2026, in vigore dal 23-10-2026), premesse (CdM del 20-10-2026), artt. 8-10 riletti (art. 9 invarianza «fermo restando quanto previsto dall'articolo 8»), firma Meloni; gu_url, cdm_url (CdM n. 193) e RT (A.C. 3159, presentato il 22-10-2026) aperti. Stato in_conversione (scade 21-12-2026). Nessuna correzione. | in_vigore_dal letta su Normattiva («Entrata in vigore del provvedimento») il 2026-10-28"
     }
   },
   {
@@ -8608,6 +8675,347 @@
     "verifica": {
       "livello": "V1",
       "dettaglio": "V1✓ verificatore 2026-12-19 — Normattiva @originale~art1-2 e ~art1 vigente: titolo, premesse (CdM 24-4-2026), firma Meloni, «Entrata in vigore del provvedimento: 25/04/2026», convertito dalla L. 103/2026 senza modificazioni; sommario ELI GU n. 95 e GU n. 141 (26G00123); comunicato CdM n. 171 aperto."
+    }
+  },
+  {
+    "id": "l-2026-50",
+    "tipo": "legge",
+    "numero": 50,
+    "data": "2026-04-20",
+    "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 19 febbraio 2026, n. 19, recante ulteriori disposizioni urgenti per l’attuazione del Piano nazionale di ripresa e resilienza (PNRR) e in materia di politiche di coesione.",
+    "titolo": "Conversione DL 19/2026: PNRR e politiche di coesione",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 91,
+      "data": "2026-04-20",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/20/26G00067/SG"
+      }
+    },
+    "inVigoreDal": "2026-04-21",
+    "cdm": null,
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": {
+      "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=2807"
+    },
+    "misure": [
+      {
+        "id": "l-2026-50-m02",
+        "articolo": "all.: art. 6, c. 3-bis, DL 19/2026",
+        "descrizione": "Sistema informativo elettorale (SIEL) del Ministero dell’interno, anche per la tessera elettorale digitale",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "01",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.4
+          },
+          {
+            "anno": 2027,
+            "mln": 0.8
+          },
+          {
+            "anno": 2028,
+            "mln": 0.4
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di euro 400.000 per l’anno 2026, di euro 800.000 per l’anno 2027 e di euro 400.000 per l’anno 2028 in favore del Ministero dell’interno",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/20/26G00067/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-22 — Normattiva, DL 19/2026 vigente (decreto.legge:2026-02-19;19~artN): citazione identica, importi anno per anno uguali; natura e tipo di onere confermati."
+        }
+      },
+      {
+        "id": "l-2026-50-m03",
+        "articolo": "all.: art. 7-bis, DL 19/2026",
+        "descrizione": "Assegno unico: figli fiscalmente a carico residenti in un altro Stato UE e requisiti aperti a chi lavora in Italia con contributi, importo commisurato alla durata",
+        "natura": "spesa",
+        "tipoOnere": "stima",
+        "cofog": "10",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 20
+          },
+          {
+            "anno": 2027,
+            "mln": 31.1
+          },
+          {
+            "anno": 2028,
+            "mln": 31.7
+          },
+          {
+            "anno": 2029,
+            "mln": 32.3
+          },
+          {
+            "anno": 2030,
+            "mln": 32.9
+          },
+          {
+            "anno": 2031,
+            "mln": 33.5
+          },
+          {
+            "anno": 2032,
+            "mln": 34.2
+          },
+          {
+            "anno": 2033,
+            "mln": 34.8
+          },
+          {
+            "anno": 2034,
+            "mln": 35.5
+          },
+          {
+            "anno": 2035,
+            "mln": 36.2
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Agli oneri derivanti dall’attuazione del comma 1, valutati in 20 milioni di euro per l’anno 2026, 31,1 milioni di euro per l’anno 2027, 31,7 milioni di euro per l’anno 2028, 32,3 milioni di euro per l’anno 2029, 32,9 milioni di euro per l’anno 2030, 33,5 milioni di euro per l’anno 2031 […]",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/20/26G00067/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-22 — Normattiva, DL 19/2026 vigente (decreto.legge:2026-02-19;19~artN): citazione identica, importi anno per anno uguali; natura e tipo di onere confermati."
+        }
+      },
+      {
+        "id": "l-2026-50-m04",
+        "articolo": "all.: art. 18, c. 6-bis, DL 19/2026",
+        "descrizione": "Friuli Venezia Giulia: autonomie scolastiche aggiuntive per le scuole di lingua slovena negli anni scolastici 2027/28-2029/30",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "09",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 0.068066
+          },
+          {
+            "anno": 2028,
+            "mln": 0.204198
+          },
+          {
+            "anno": 2029,
+            "mln": 0.204198
+          },
+          {
+            "anno": 2030,
+            "mln": 0.136132
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Per l’attuazione del presente comma è autorizzata la spesa di euro 68.066 per l’anno 2027, di euro 204.198 per ciascuno degli anni 2028 e 2029 e di euro 136.132 per l’anno 2030",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/20/26G00067/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-22 — Normattiva, DL 19/2026 vigente (decreto.legge:2026-02-19;19~artN): citazione identica, importi anno per anno uguali; natura e tipo di onere confermati. Valgono gli importi dell'autorizzazione (2027-2030), non la copertura «a decorrere dal 2028»."
+        }
+      },
+      {
+        "id": "l-2026-50-m05",
+        "articolo": "all.: art. 21, cc. 8-bis e 8-ter, DL 19/2026",
+        "descrizione": "Fondo per il funzionamento delle istituzioni AFAM, per i dottorati di ricerca (anche investimenti PNRR M4)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "09",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 17
+          },
+          {
+            "anno": 2027,
+            "mln": 17
+          },
+          {
+            "anno": 2028,
+            "mln": 17
+          },
+          {
+            "anno": 2029,
+            "mln": 17
+          },
+          {
+            "anno": 2030,
+            "mln": 17
+          },
+          {
+            "anno": 2031,
+            "mln": 17
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "il Fondo per il funzionamento ordinario delle istituzioni statali dell’alta formazione artistica, musicale e coreutica è incrementato di 17 milioni di euro per ciascuno degli anni dal 2026 al 2031",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/20/26G00067/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-22 — Normattiva, DL 19/2026 vigente (decreto.legge:2026-02-19;19~artN): citazione identica, importi anno per anno uguali; natura e tipo di onere confermati."
+        }
+      },
+      {
+        "id": "l-2026-50-m06",
+        "articolo": "all.: art. 21-bis, DL 19/2026",
+        "descrizione": "Fondo ordinario degli enti pubblici di ricerca, per completare i progetti PNRR degli enti vigilati dal MUR",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "01",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 22.496836
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "il fondo ordinario per gli enti e le istituzioni di ricerca, di cui all’articolo 7 del decreto legislativo 5 giugno 1998, n. 204, è incrementato di euro 22.496.836 per l’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/20/26G00067/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-22 — Normattiva, DL 19/2026 vigente (decreto.legge:2026-02-19;19~artN): citazione identica, importi anno per anno uguali; natura e tipo di onere confermati."
+        }
+      },
+      {
+        "id": "l-2026-50-m07",
+        "articolo": "all.: art. 25, cc. 5-bis e 5-ter, DL 19/2026",
+        "descrizione": "Servizio di trasmissione radiofonica delle sedute parlamentari: 2026 portato allo stesso importo del 2025",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "08",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 4
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dall’attuazione del comma 5-bis, pari a 4 milioni di euro per l’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/20/26G00067/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-22 — Normattiva, DL 19/2026 vigente (decreto.legge:2026-02-19;19~artN): citazione identica, importi anno per anno uguali; natura e tipo di onere confermati. Registrato il solo incremento del c. 5-ter («pari a 4 milioni di euro per l'anno 2026»)."
+        }
+      },
+      {
+        "id": "l-2026-50-m08",
+        "articolo": "all.: art. 28, c. 3-bis, DL 19/2026",
+        "descrizione": "Contributo all’Istituto italiano per gli studi storici e all’Istituto italiano per gli studi filosofici di Napoli",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "09",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 2
+          },
+          {
+            "anno": 2027,
+            "mln": 2
+          },
+          {
+            "anno": 2028,
+            "mln": 2
+          },
+          {
+            "anno": 2029,
+            "mln": 2
+          },
+          {
+            "anno": 2030,
+            "mln": 2
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è riconosciuto un contributo di 2 milioni di euro annui per ciascuno degli anni dal 2026 al 2030 in favore dell’Istituto italiano per gli studi storici e dell’Istituto italiano per gli studi filosofici, aventi sede in Napoli",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/20/26G00067/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-22 — Normattiva, DL 19/2026 vigente (decreto.legge:2026-02-19;19~artN): citazione identica, importi anno per anno uguali; natura e tipo di onere confermati."
+        }
+      },
+      {
+        "id": "l-2026-50-m09",
+        "articolo": "all.: art. 28, c. 3-ter, DL 19/2026",
+        "descrizione": "Scuola primaria a Vena Superiore (Vibo Valentia): aumento dell’autorizzazione dell’art. 1, c. 958, L. 199/2025",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "09",
+        "importi": [
+          {
+            "anno": 2028,
+            "mln": 0.6
+          },
+          {
+            "anno": 2029,
+            "mln": 0.5
+          },
+          {
+            "anno": 2030,
+            "mln": 0.5
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "L’autorizzazione di spesa di cui all’articolo 1, comma 958, della legge 30 dicembre 2025, n. 199, è incrementata di euro 600.000 per l’anno 2028 e di euro 500.000 per ciascuno degli anni 2029 e 2030",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/20/26G00067/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-22 — Normattiva, DL 19/2026 vigente (decreto.legge:2026-02-19;19~artN): citazione identica, importi anno per anno uguali; natura e tipo di onere confermati."
+        }
+      },
+      {
+        "id": "l-2026-50-m10",
+        "articolo": "all.: art. 29, cc. 2-bis e 2-ter, DL 19/2026",
+        "descrizione": "COVIP: concorsi per il personale ed esperti esterni pagati a tariffa (limite di 1,5 milioni l’anno)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.75
+          },
+          {
+            "anno": 2027,
+            "mln": 1.5
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Agli oneri derivanti dall’attuazione del comma 2-bis, pari a euro 750.000 per l’anno 2026 e a euro 1.500.000 annui a decorrere dall’anno 2027, si provvede a valere sul bilancio della COVIP",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/20/26G00067/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-22 — Normattiva, DL 19/2026 vigente (decreto.legge:2026-02-19;19~artN): citazione identica, importi anno per anno uguali; natura e tipo di onere confermati. Onere sul bilancio COVIP, stesso criterio di l-2026-174-m07; non duplica la misura del DL 144 (segretario generale)."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (aprile 2026). Legge di conversione: converte il DL 19 febbraio 2026, n. 19 (GU n. 41 del 19-2-2026), che è prima di `dal` e non è ancora nel registro. Trovata nel sommario GU n. 91 del 20-4-2026 (pag. 1; nessun supplemento ordinario); testo coordinato nella stessa GU (pag. 47). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/04/20/91/sg/pdf (allegato alle pagg. 1-20). Entra in vigore il giorno successivo alla pubblicazione (art. 1, c. 2); Normattiva: «Entrata in vigore del provvedimento: 21/04/2026 (GU n.91 del 20-04-2026)». Lavori preparatori: A.C. 2807 (presentato il 19-2-2026), poi A.S. 1867. Registrate solo le misure con importo introdotte in conversione (m01-m10), come in l-2026-59: quando il recupero registrerà il DL 19/2026 andrà scritto con il testo originario, senza queste misure. Non registrati: art. 18, c. 5 (i 9 milioni per l’anno scolastico 2026/2027 diventano 3 milioni 2026 e 6 milioni 2027: stessa somma divisa per anno, non è un onere nuovo; c. 6 indica come copertura il Fondo «La Buona Scuola»); art. 28, c. 4, lett. b-bis) e b-ter) (4,9 milioni al polo scolastico Alta Val Trebbia a Bobbio e 7 milioni all’ex base NATO di Affi) e c. 5 (somma revocata da 15,7 a 27,6 milioni): assegnazioni e revoche di risorse del Fondo per lo sviluppo e la coesione già esistenti; art. 30, c. 11-ter (dotazione dell’art. 1, c. 474, lett. c), L. 207/2024 incrementata di 150 milioni 2026 «a valere sulle disponibilità del fondo rotativo» della L. 394/1981: risorse già disponibili) e c. 11-bis (quota fino a 150 milioni della Sezione per interventi in Africa, senza nuovi fondi); art. 2, cc. 2, 4, 7, 12 e art. 4, c. 8 (solo correzioni formali di importi già scritti: «euro», «annui»); art. 25, c. 2 (aggiunta di «per l’anno 2026» ai 7 milioni); art. 25, cc. 5-quater e 5-quinquies (termini per l’incentivo alle start-up, senza importo); art. 25, c. 5-sexies (assunzione di 40 unità invece dell’istituzione di 40 posizioni, senza importo); art. 2, cc. 14-bis, 21-bis e 21-ter (proroghe, rinnovi e assunzioni nelle facoltà assunzionali o nei limiti vigenti); art. 16, cc. 6-bis-6-septies (direzioni territoriali della giustizia tributaria, coperte riducendo facoltà assunzionali e posti, senza importo); artt. 1-bis, 4-bis, 5-bis, 14-bis, 17-bis, 23-bis e gli altri articoli aggiunti senza importo o con clausola di invarianza. Coperture: art. 2, c. 21-quater, Fondo per la compensazione degli effetti finanziari (art. 1, c. 511, L. 296/2006) per 153.810 euro 2026 e 307.620 euro annui dal 2027 di fabbisogno e indebitamento netto; art. 6, c. 3-bis, fondo speciale di conto capitale, accantonamento Ministero dell’interno; art. 7-bis, c. 2, autorizzazione dell’art. 41-bis L. 234/2012; art. 18, c. 6-bis, fondo speciale di parte corrente, accantonamento MIM (68.066 euro 2027 e 204.198 euro annui dal 2028); art. 21, c. 8-ter, fondo speciale di parte corrente, accantonamento MUR (12 milioni annui) e autorizzazione art. 1, c. 322, lett. b), L. 234/2021 (5 milioni annui); art. 21-bis, c. 2, somme MUR dei DPCM 28-11-2018 (14,5 milioni) e 11-6-2019 (7.996.836 euro); art. 25, c. 5-ter, fondo speciale di parte corrente, accantonamento MIMIT; art. 28, cc. 3-bis e 3-ter, Fondo per lo sviluppo e la coesione 2021-2027 (art. 1, c. 177, L. 178/2020); art. 29, c. 2-ter, bilancio della COVIP. relazione_tecnica_url: scheda A.C. 2807 (RT del DL originario); RT sugli emendamenti non recuperata. Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-04-20;50 Non registrato: art. 2, c. 21-quater (stabilizzazioni della Giustizia amministrativa da 80 a 90 unità: 298.660 euro 2026 e 597.320 euro annui dal 2027 sul bilancio autonomo della GA, senza nuovi o maggiori oneri; effetti su fabbisogno e indebitamento di 153.810 euro 2026 e 307.620 euro annui dal 2027 compensati dal Fondo art. 1, c. 511, L. 296/2006), escluso dal verificatore il 2026-12-22.",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-22 — Normattiva (legge:2026-04-20;50, 26G00067, in vigore dal 21/04/2026, firme Meloni e Foti; DL 19 nella GU n. 41 del 19-2-2026), sommario ELI GU n. 91, scheda A.C. 2807; esclusioni interne (art. 30, c. 11-ter; art. 16, c. 6-bis e ss.; art. 18, c. 5; art. 2, c. 21-quater) ricontrollate sul DL 19 vigente."
     }
   }
 ]
