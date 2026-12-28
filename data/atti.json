@@ -9017,5 +9017,901 @@
       "livello": "V1",
       "dettaglio": "V1✓ verificatore 2026-12-22 — Normattiva (legge:2026-04-20;50, 26G00067, in vigore dal 21/04/2026, firme Meloni e Foti; DL 19 nella GU n. 41 del 19-2-2026), sommario ELI GU n. 91, scheda A.C. 2807; esclusioni interne (art. 30, c. 11-ter; art. 16, c. 6-bis e ss.; art. 18, c. 5; art. 2, c. 21-quater) ricontrollate sul DL 19 vigente."
     }
+  },
+  {
+    "id": "l-2026-40",
+    "tipo": "legge",
+    "numero": 40,
+    "data": "2026-03-17",
+    "titoloUfficiale": "Modifiche al codice dei beni culturali e del paesaggio, di cui al decreto legislativo 22 gennaio 2004, n. 42, e altre disposizioni concernenti la valorizzazione sussidiaria dei beni culturali e l’istituzione del circuito «Italia in scena».",
+    "titolo": "Valorizzazione sussidiaria dei beni culturali e circuito «Italia in scena»",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 74,
+      "data": "2026-03-30",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/30/26G00055/SG"
+      }
+    },
+    "inVigoreDal": "2026-04-14",
+    "cdm": null,
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": null,
+    "misure": [
+      {
+        "id": "l-2026-40-m01",
+        "articolo": "art. 2, c. 2",
+        "descrizione": "Anagrafe digitale degli istituti, dei luoghi della cultura e dei beni culturali pubblici e albo digitale della sussidiarietà orizzontale (artt. 121-bis e 121-ter del codice)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "08",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.5
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Ai fini dell’attuazione delle disposizioni di cui al comma 1 è autorizzata la spesa di 500.000 euro annui a decorrere dall’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/30/26G00055/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (L. 40/2026, artt. 1-6) e pagina ELI 26G00055: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      },
+      {
+        "id": "l-2026-40-m02",
+        "articolo": "art. 3, c. 2",
+        "descrizione": "Strategia nazionale di valorizzazione dei beni culturali «Italia in scena»",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "08",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 4.5
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Ai fini dell’attuazione delle disposizioni del comma 1 è autorizzata la spesa di 4.500.000 euro annui a decorrere dall’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/30/26G00055/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (L. 40/2026, artt. 1-6) e pagina ELI 26G00055: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (marzo 2026): trovata nel sommario GU n. 74 del 30-3-2026 (pag. 1; nessun supplemento ordinario). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/03/30/74/sg/pdf (pagg. 1-4) e da Normattiva (artt. 2 e 3). Nessun articolo sull’entrata in vigore; Normattiva: «Entrata in vigore del provvedimento: 14/04/2026». Iniziativa parlamentare (A.C. 1521, on. Mollicone e altri, poi A.S. 1695); lavori preparatori non letti oltre la GU. Coperture: fondo speciale di parte corrente, accantonamento del Ministero della cultura. Le altre disposizioni (artt. 4-6) non hanno importi di spesa; l’art. 5 alza da 13.500 a 50.000 euro la soglia di valore per alcune autorizzazioni all’uscita dei beni culturali (non è un onere).",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (L. 40/2026, artt. 1-6) e pagina ELI 26G00055: titolo, estremi, governo, GU, in_vigore_dal, stato e conversione conformi."
+    }
+  },
+  {
+    "id": "dl-2026-38",
+    "tipo": "decreto_legge",
+    "numero": 38,
+    "data": "2026-03-27",
+    "titoloUfficiale": "Disposizioni urgenti in materia fiscale ed economica.",
+    "titolo": "Decreto fiscale di marzo 2026: dividendi, ammortamenti, ritenute e Avvocatura",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 72,
+      "data": "2026-03-27",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/27/26G00057/SG"
+      }
+    },
+    "inVigoreDal": "2026-03-28",
+    "cdm": {
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-166/31413"
+    },
+    "stato": "convertito",
+    "conversione": {
+      "estremi": "L. 22 maggio 2026, n. 88 (GU n. 117 del 22-5-2026), con modificazioni",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/22/26G00109/SG"
+      }
+    },
+    "relazioneTecnica": null,
+    "misure": [
+      {
+        "id": "dl-2026-38-m01",
+        "articolo": "art. 3, cc. 1-4",
+        "descrizione": "Tassazione dell’avviamento negativo ripartita in cinque esercizi nelle cessioni d’azienda con continuazione dell’attività e mantenimento dell’occupazione (IAS adopter)",
+        "natura": "minori_entrate",
+        "tipoOnere": "stima",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 22.2
+          },
+          {
+            "anno": 2027,
+            "mln": 3
+          },
+          {
+            "anno": 2028,
+            "mln": 0.6
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal presente articolo, valutati in 22,2 milioni di euro per l’anno 2026, in 3 milioni di euro per l’anno 2027 e in 0,6 milioni di euro per l’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/27/26G00057/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (DL 38 @originale, artt. 1-19, e testo vigente dopo la L. 88/2026), pagina ELI 26G00057 e dossier D26038: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      },
+      {
+        "id": "dl-2026-38-m02",
+        "articolo": "art. 4",
+        "descrizione": "Interessi delle obbligazioni corrisposti ai sistemi di garanzia dei depositanti esenti dall’imposta sostitutiva fino al 31 dicembre 2028",
+        "natura": "minori_entrate",
+        "tipoOnere": "stima",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 16.8
+          },
+          {
+            "anno": 2027,
+            "mln": 16.8
+          },
+          {
+            "anno": 2028,
+            "mln": 16.8
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal comma 1, valutati in 16,8 milioni di euro per ciascuno degli anni 2026, 2027 e 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/27/26G00057/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (DL 38 @originale, artt. 1-19, e testo vigente dopo la L. 88/2026), pagina ELI 26G00057 e dossier D26038: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      },
+      {
+        "id": "dl-2026-38-m03",
+        "articolo": "art. 6",
+        "descrizione": "Ritenuta d’acconto sulle provvigioni della legge di bilancio 2026 rinviata dal 1° marzo al 1° maggio 2026",
+        "natura": "minori_entrate",
+        "tipoOnere": "stima",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 14.3
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal comma 1, valutati in 14,3 milioni per l’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/27/26G00057/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (DL 38 @originale, artt. 1-19, e testo vigente dopo la L. 88/2026), pagina ELI 26G00057 e dossier D26038: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      },
+      {
+        "id": "dl-2026-38-m04",
+        "articolo": "art. 7, cc. 1-2",
+        "descrizione": "Maggiorazione dell’ammortamento della legge di bilancio 2026 estesa ai beni strumentali prodotti fuori dall’Unione europea e dallo Spazio economico europeo",
+        "natura": "minori_entrate",
+        "tipoOnere": "stima",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 95.6
+          },
+          {
+            "anno": 2028,
+            "mln": 191.5
+          },
+          {
+            "anno": 2029,
+            "mln": 297.5
+          },
+          {
+            "anno": 2030,
+            "mln": 297.5
+          },
+          {
+            "anno": 2031,
+            "mln": 267.6
+          },
+          {
+            "anno": 2032,
+            "mln": 172
+          },
+          {
+            "anno": 2033,
+            "mln": 45.2
+          },
+          {
+            "anno": 2034,
+            "mln": 5.6
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal comma 1, valutati in 95,6 milioni di euro per l’anno 2027, 191,5 milioni di euro per l’anno 2028, 297,5 milioni di euro per ciascuno degli anni 2029 e 2030, 267,6 milioni di euro per l’anno 2031, 172 milioni di euro per l’anno 2032 […]",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/27/26G00057/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (DL 38 @originale, artt. 1-19, e testo vigente dopo la L. 88/2026), pagina ELI 26G00057 e dossier D26038: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      },
+      {
+        "id": "dl-2026-38-m05",
+        "articolo": "art. 9",
+        "descrizione": "Premi agli atleti dilettanti fino a 300 euro esenti dalla ritenuta alla fonte fino al 31 dicembre 2026",
+        "natura": "minori_entrate",
+        "tipoOnere": "stima",
+        "cofog": "08",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 1.38
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal comma 1, valutati in euro 1.380.000 per l’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/27/26G00057/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (DL 38 @originale, artt. 1-19, e testo vigente dopo la L. 88/2026), pagina ELI 26G00057 e dossier D26038: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      },
+      {
+        "id": "dl-2026-38-m06",
+        "articolo": "art. 11",
+        "descrizione": "Ripristino del regime previgente di esclusione dei dividendi e di esenzione delle plusvalenze (PEX), con abrogazione dei commi 51-55 della legge di bilancio 2026",
+        "natura": "minori_entrate",
+        "tipoOnere": "stima",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 35.2
+          },
+          {
+            "anno": 2027,
+            "mln": 43.9
+          },
+          {
+            "anno": 2028,
+            "mln": 45.1
+          },
+          {
+            "anno": 2029,
+            "mln": 45.4
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Agli oneri derivanti dal presente articolo, valutati in 35,2 milioni di euro per l’anno 2026, 43,9 milioni di euro per l’anno 2027, 45,1 milioni di euro per l’anno 2028 e 45,4 milioni di euro annui a decorrere dall’anno 2029",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/27/26G00057/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (DL 38 @originale, artt. 1-19, e testo vigente dopo la L. 88/2026), pagina ELI 26G00057 e dossier D26038: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      },
+      {
+        "id": "dl-2026-38-m07",
+        "articolo": "art. 13, cc. 1 e 4",
+        "descrizione": "Rinvio al 2028 dei limiti alle assunzioni per fondazioni lirico-sinfoniche, teatri nazionali e teatri di rilevante interesse culturale",
+        "natura": "minori_entrate",
+        "tipoOnere": "stima",
+        "cofog": "08",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 2.25
+          },
+          {
+            "anno": 2027,
+            "mln": 2.25
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal comma 1, pari a euro 2.250.000 per ciascuno degli anni 2026 e 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/27/26G00057/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (DL 38 @originale, artt. 1-19, e testo vigente dopo la L. 88/2026), pagina ELI 26G00057 e dossier D26038: importi anno per anno e citazione identici; natura corretta in minori_entrate e tipo di onere in stima sulla relazione tecnica (dossier D26038, pag. 52)."
+        }
+      },
+      {
+        "id": "dl-2026-38-m08",
+        "articolo": "art. 13, cc. 3 e 4",
+        "descrizione": "Proroga al 2026 dell’operatività di CONSAP nella gestione delle garanzie dello Stato sui finanziamenti alle imprese colpite dai sismi 2012 e 2016",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.5
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "e dal comma 3, pari a euro 500.000 per l’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/27/26G00057/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (DL 38 @originale, artt. 1-19, e testo vigente dopo la L. 88/2026), pagina ELI 26G00057 e dossier D26038: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      },
+      {
+        "id": "dl-2026-38-m09",
+        "articolo": "art. 14, cc. 1-2",
+        "descrizione": "Maggiorazione sul tasso di interesse per il differimento e la dilazione dei debiti contributivi fissata in due punti",
+        "natura": "minori_entrate",
+        "tipoOnere": "stima",
+        "cofog": "10",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 4
+          },
+          {
+            "anno": 2027,
+            "mln": 12.2
+          },
+          {
+            "anno": 2028,
+            "mln": 16.2
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Agli oneri derivanti dal comma 1, valutati in 4 milioni di euro per l’anno 2026, 12,2 milioni di euro per l’anno 2027 e 16,2 milioni di euro annui a decorrere dall’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/27/26G00057/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (DL 38 @originale, artt. 1-19, e testo vigente dopo la L. 88/2026), pagina ELI 26G00057 e dossier D26038: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      },
+      {
+        "id": "dl-2026-38-m10",
+        "articolo": "art. 14, cc. 3-4",
+        "descrizione": "Contratti di diritto locale per vigilanza, pulizia e manutenzione degli uffici pubblici italiani in Tunisia",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "01",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.25815
+          },
+          {
+            "anno": 2027,
+            "mln": 0.36141
+          },
+          {
+            "anno": 2028,
+            "mln": 0.379481
+          },
+          {
+            "anno": 2029,
+            "mln": 0.398412
+          },
+          {
+            "anno": 2030,
+            "mln": 0.419064
+          },
+          {
+            "anno": 2031,
+            "mln": 0.438855
+          },
+          {
+            "anno": 2032,
+            "mln": 0.461228
+          },
+          {
+            "anno": 2033,
+            "mln": 0.484462
+          },
+          {
+            "anno": 2034,
+            "mln": 0.508556
+          },
+          {
+            "anno": 2035,
+            "mln": 0.534371
+          },
+          {
+            "anno": 2036,
+            "mln": 0.561089
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Per le finalità di cui al presente comma è autorizzata la spesa di euro 258.150 per l’anno 2026, di euro 361.410 per l’anno 2027, di euro 379.481 per l’anno 2028, di euro 398.412 per l’anno 2029, di euro 419.064 per l’anno 2030 […]",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/27/26G00057/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (DL 38 @originale, artt. 1-19, e testo vigente dopo la L. 88/2026), pagina ELI 26G00057 e dossier D26038: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      },
+      {
+        "id": "dl-2026-38-m12",
+        "articolo": "art. 17",
+        "descrizione": "Avvocatura dello Stato: spese degli atti processuali e contributo unificato per conto degli enti patrocinati",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "03",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.5
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "a decorrere dall’anno 2026 è autorizzata la spesa di 500.000 euro annui in favore dell’Avvocatura dello Stato",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/27/26G00057/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (DL 38 @originale, artt. 1-19, e testo vigente dopo la L. 88/2026), pagina ELI 26G00057 e dossier D26038: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (marzo 2026): trovato nel sommario GU n. 72 del 27-3-2026 (pag. 5; S.O. n. 11 senza leggi). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/03/27/72/sg/pdf (pagg. 5-10) e da Normattiva (testo vigente, artt. 3, 4, 6, 7, 9, 11, 13, 14, 16, 17, 18). Deliberato nel CdM del 27-3-2026 (premesse; comunicato CdM n. 166). Entrata in vigore il giorno successivo alla pubblicazione (art. 19); Normattiva: «Entrata in vigore del provvedimento: 28/03/2026». Convertito dalla L. 22-5-2026 n. 88 (l-2026-88, nel registro con le sole misure introdotte in conversione); nel testo coordinato gli importi delle misure registrate qui sono uguali al testo originario (cambiano solo parole: «di euro» all’art. 6, c. 2, «annui» all’art. 14, c. 3). Lavori preparatori: A.S. 1852, poi A.C. 2935; relazione tecnica non letta (senato.it); dossier dei Servizi studi: https://documenti.camera.it/leg19/dossier/Pdf/D26038.pdf. DOPPIO CONTEGGIO: non registrato l’art. 8, cc. 1 e 4 (credito d’imposta Transizione 5.0 nel limite di 537 milioni per il 2026): il DL 42/2026 ha portato il limite a 1.302,3 milioni ed è registrato come dl-2026-42-m01. Non registrati: art. 16 (Carta europea della disabilità, 1,6 milioni coperti con le somme già stanziate dall’art. 17, c. 4, L. 91/2025 per la stessa finalità; escluso dall’invarianza dall’art. 18, c. 3, ma fuori dagli oneri dell’art. 18, c. 2: misura dl-2026-38-m11 respinta dal verificatore); art. 18, c. 1 (Fondo per interventi strutturali di politica economica +27 milioni nel 2035, accantonamento per coperture future, stesso criterio di dl-2026-157); art. 15, c. 1, lett. e) (esperti del Comitato per l’educazione finanziaria nel limite di 180.000 euro annui «a valere sulle risorse» del c. 11: risorse già disponibili); artt. 1 (IVA delle operazioni permutative) e 12 (bollo sui conti correnti dei soggetti diversi dalle persone fisiche da 100 a 118 euro): maggiori entrate senza importo per articolo nella norma, solo nel totale dell’art. 18, c. 2, lett. a), e la RT non è stata letta; art. 5 (differimento del contributo sulle piccole spedizioni): secondo il dossier la RT non gli ascrive effetti finanziari; artt. 2, 10 e 13, c. 2 senza importo. Coperture (art. 18, c. 2): maggiori entrate e minori spese degli artt. 1, 3, 7 e 12 (60,3 milioni 2026 e altri anni), riduzione del Fondo dell’art. 1, c. 770, L. 199/2025 (537 milioni 2026), del Fondo per interventi strutturali di politica economica e del Fondo dell’art. 1, c. 200, L. 190/2014; art. 14, c. 4: fondo speciale di parte corrente (accantonamento MAECI).",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (DL 38 @originale, artt. 1-19, e testo vigente dopo la L. 88/2026), pagina ELI 26G00057 e dossier D26038: titolo, estremi, governo, GU, in_vigore_dal, stato e conversione conformi."
+    }
+  },
+  {
+    "id": "l-2026-37",
+    "tipo": "legge",
+    "numero": 37,
+    "data": "2026-03-17",
+    "titoloUfficiale": "Disposizioni in materia di tutela dei minori in affidamento.",
+    "titolo": "Registri e Osservatorio sui minori in affidamento",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 72,
+      "data": "2026-03-27",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/27/26G00054/SG"
+      }
+    },
+    "inVigoreDal": "2026-04-11",
+    "cdm": null,
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": null,
+    "misure": [
+      {
+        "id": "l-2026-37-m01",
+        "articolo": "art. 3, c. 2",
+        "descrizione": "Registro dei minori collocati presso famiglie affidatarie, comunità e istituti in ogni tribunale per i minorenni e tribunale ordinario",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "03",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.25
+          },
+          {
+            "anno": 2027,
+            "mln": 0.05
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Per l’attuazione delle disposizioni di cui all’articolo 1, comma 1, lettera b), è autorizzata la spesa di 250.000 euro per l’anno 2026 e di 50.000 euro annui a decorrere dall’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/27/26G00054/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (L. 37/2026, artt. 1-3) e pagina ELI 26G00054: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (marzo 2026): trovata nel sommario GU n. 72 del 27-3-2026 (pag. 1; S.O. n. 11 senza leggi). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/03/27/72/sg/pdf (pagg. 1-2) e da Normattiva (art. 3). Nessun articolo sull’entrata in vigore; Normattiva: «Entrata in vigore del provvedimento: 11/04/2026». Disegno di legge del Governo (Ministri Roccella e Nordio): A.C. 1866, poi Senato; relazione tecnica non cercata. Non registrato: art. 3, c. 1 (somma fino a 300.000 euro per il 2026 e fino a 60.000 euro annui dal 2027 per il registro nazionale delle famiglie affidatarie, «a valere» sul bilancio autonomo della Presidenza del Consiglio nell’ambito del Fondo per le politiche della famiglia: risorse già disponibili, stesso criterio di dl-2026-42-m05). Copertura di m01: fondo speciale di parte corrente, accantonamento del Ministero della giustizia. Per il resto clausola di invarianza (art. 3, c. 3).",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (L. 37/2026, artt. 1-3) e pagina ELI 26G00054: titolo, estremi, governo, GU, in_vigore_dal, stato e conversione conformi."
+    }
+  },
+  {
+    "id": "l-2026-36",
+    "tipo": "legge",
+    "numero": 36,
+    "data": "2026-03-17",
+    "titoloUfficiale": "Delega al Governo per il recepimento delle direttive europee e l’attuazione di altri atti dell’Unione europea - Legge di delegazione europea 2025.",
+    "titolo": "Legge di delegazione europea 2025",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 70,
+      "data": "2026-03-25",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/25/26G00053/SG"
+      }
+    },
+    "inVigoreDal": "2026-04-09",
+    "cdm": null,
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": null,
+    "misure": [
+      {
+        "id": "l-2026-36-m01",
+        "articolo": "art. 3, cc. 2, lett. e), e 5",
+        "descrizione": "Ministero delle imprese: cinque funzionari a tempo indeterminato per l’attuazione della direttiva (UE) 2024/2823 su disegni e modelli",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.12
+          },
+          {
+            "anno": 2027,
+            "mln": 0.276323
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Agli oneri derivanti dall’attuazione del comma 2, lettera e), pari a euro 120.000 per l’anno 2026 e a euro 276.323 annui a decorrere dall’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/25/26G00053/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (L. 36/2026 @originale, artt. 1-19) e pagina ELI 26G00053: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      },
+      {
+        "id": "l-2026-36-m02",
+        "articolo": "art. 12, cc. 2, lett. a), e 4",
+        "descrizione": "Strumenti telematici per pubblicare i dati del regolamento (UE) 2024/1244 sulle emissioni delle installazioni industriali: sviluppo e mantenimento",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "05",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.522
+          },
+          {
+            "anno": 2027,
+            "mln": 0.522
+          },
+          {
+            "anno": 2028,
+            "mln": 0.1
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Agli oneri derivanti dall’attuazione del comma 2, lettera a), pari a euro 522.000 per l’anno 2026 e a euro 522.000 per l’anno 2027 per lo sviluppo del sistema nonché a euro 100.000 annui a decorrere dall’anno 2028 per il suo successivo mantenimento",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/25/26G00053/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (L. 36/2026 @originale, artt. 1-19) e pagina ELI 26G00053: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      },
+      {
+        "id": "l-2026-36-m03",
+        "articolo": "art. 15, cc. 2, lett. g), e 3",
+        "descrizione": "Risorse all’Agenzia per la cybersicurezza nazionale per i compiti del regolamento (UE) 2024/2847 sulla ciberresilienza dei prodotti digitali",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "01",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 2.1
+          },
+          {
+            "anno": 2027,
+            "mln": 5.875
+          },
+          {
+            "anno": 2028,
+            "mln": 9.125
+          },
+          {
+            "anno": 2029,
+            "mln": 6.925
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Agli oneri derivanti dall’attuazione del comma 2, lettera g), pari a euro 2.100.000 per l’anno 2026, a euro 5.875.000 per l’anno 2027, a euro 9.125.000 per l’anno 2028 e a euro 6.925.000 annui a decorrere dall’anno 2029",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/25/26G00053/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (L. 36/2026 @originale, artt. 1-19) e pagina ELI 26G00053: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      },
+      {
+        "id": "l-2026-36-m04",
+        "articolo": "art. 18, cc. 2, lett. f), e 4",
+        "descrizione": "Ministero delle imprese: otto funzionari a tempo indeterminato per il regolamento (UE) 2024/1735 sulle tecnologie a zero emissioni nette",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.18
+          },
+          {
+            "anno": 2027,
+            "mln": 0.442117
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Agli oneri derivanti dall’attuazione del comma 2, lettera f), pari a euro 180.000 per l’anno 2026 e a euro 442.117 annui a decorrere dall’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/25/26G00053/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (L. 36/2026 @originale, artt. 1-19) e pagina ELI 26G00053: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (marzo 2026): trovata nel sommario GU n. 70 del 25-3-2026 (pag. 1; nessun supplemento ordinario). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/03/25/70/sg/pdf (pagg. 1-13) e da Normattiva (artt. 3, 12, 15, 18). Nessun articolo sull’entrata in vigore; Normattiva: «Entrata in vigore del provvedimento: 09/04/2026». Disegno di legge del Governo (Ministro Foti): A.C. 2574, poi A.S. 1737; relazione tecnica non cercata (gli importi sono nella norma). Registrate le quattro autorizzazioni con importo proprio (artt. 3, 12, 15 e 18); gli altri articoli di delega hanno clausole di invarianza. Non registrato: art. 1, c. 3 (eventuali spese dei decreti legislativi coperte con il fondo per il recepimento della normativa europea, senza importo). Coperture: fondo speciale di parte corrente (accantonamenti MIMIT per m01 e m04, MASE per m02 con 222.000 euro annui) e fondo speciale di conto capitale (MASE, 300.000 euro nel 2026 e nel 2027, per m02); riduzione del fondo per il recepimento della normativa europea (art. 41-bis L. 234/2012) per m03.",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (L. 36/2026 @originale, artt. 1-19) e pagina ELI 26G00053: titolo, estremi, governo, GU, in_vigore_dal, stato e conversione conformi."
+    }
+  },
+  {
+    "id": "l-2026-34",
+    "tipo": "legge",
+    "numero": 34,
+    "data": "2026-03-11",
+    "titoloUfficiale": "Legge annuale sulle piccole e medie imprese.",
+    "titolo": "Legge annuale sulle piccole e medie imprese 2026",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 68,
+      "data": "2026-03-23",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/23/26G00050/SG"
+      }
+    },
+    "inVigoreDal": "2026-04-07",
+    "cdm": null,
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": {
+      "url": "https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&sezione=bollettini&tipoDoc=allegato&anno=2026&mese=01&giorno=21&idCommissione=05&pagina=data.20260121.com05.allegati.all00010&ancora=data.20260121.com05.allegati.all00010"
+    },
+    "misure": [
+      {
+        "id": "l-2026-34-m01",
+        "articolo": "art. 1, cc. 1, 2 e 4",
+        "descrizione": "Utili accantonati dalle imprese in rete per gli investimenti del programma comune esclusi dal reddito (periodi d’imposta 2026-2028, fino a 1 milione l’anno per impresa)",
+        "natura": "minori_entrate",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 15
+          },
+          {
+            "anno": 2028,
+            "mln": 15
+          },
+          {
+            "anno": 2029,
+            "mln": 15
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dall’attuazione del presente articolo, nel limite di 15 milioni di euro per ciascuno degli anni dal 2027 al 2029",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/23/26G00050/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (L. 34/2026 @originale, artt. 1-26) e pagina ELI 26G00050: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      },
+      {
+        "id": "l-2026-34-m02",
+        "articolo": "art. 6, c. 5",
+        "descrizione": "Part-time incentivato verso la pensione (fino a 1.000 lavoratori di imprese fino a 50 dipendenti): esonero dei contributi a carico del lavoratore",
+        "natura": "minori_entrate",
+        "tipoOnere": "tetto",
+        "cofog": "10",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 1
+          },
+          {
+            "anno": 2027,
+            "mln": 1.4
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "comunque nel limite di spesa pari a 1 milione di euro per l’anno 2026 e a 1,4 milioni di euro per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/23/26G00050/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (L. 34/2026 @originale, artt. 1-26) e pagina ELI 26G00050: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      },
+      {
+        "id": "l-2026-34-m03",
+        "articolo": "art. 6, c. 6",
+        "descrizione": "Part-time incentivato verso la pensione: contribuzione figurativa sulla retribuzione non percepita per la riduzione d’orario",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "10",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 3.7
+          },
+          {
+            "anno": 2027,
+            "mln": 5
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è riconosciuta la contribuzione figurativa commisurata alla retribuzione corrispondente alla prestazione lavorativa non effettuata, nel limite di spesa pari a euro 3,7 milioni per l’anno 2026 e a euro 5 milioni per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/23/26G00050/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (L. 34/2026 @originale, artt. 1-26) e pagina ELI 26G00050: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (marzo 2026): trovata nel sommario GU n. 68 del 23-3-2026 (pag. 1; nessun supplemento ordinario). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/03/23/68/sg/pdf (pagg. 1-9) e da Normattiva (artt. 1, 2, 3, 6, 26). Nessun articolo sull’entrata in vigore: vacatio ordinaria; Normattiva: «Entrata in vigore del provvedimento: 07/04/2026». Disegno di legge del Governo (Ministro Urso): A.S. 1484, A.C. 2673 (modificato), A.S. 1484-B. relazione_tecnica_url: relazione tecnica aggiornata sul testo del Senato (Bollettino Commissione V della Camera del 21-1-2026, allegato 1, pagine in immagine): letta solo la parte sull’art. 26 (art. 31 nella RT), che non ha effetti finanziari. Non registrati: art. 3, c. 1 (fino a 100 milioni di risorse già attribuite alle aree di crisi industriale non complessa e prive di impegni affluiscono al Fondo per la crescita sostenibile per la filiera della moda: riassegnazione di risorse esistenti, stesso criterio di dl-2026-42-m05); art. 26, c. 1 (imposta sostitutiva del 7% per i pensionati esteri estesa ai comuni fino a 30.000 abitanti: nessun importo nella norma, la RT dice che non determina nuovi o maggiori oneri). Coperture: art. 1, c. 4, fondo speciale di parte corrente (accantonamento MIMIT); art. 6, c. 9, maggiori entrate del c. 5 (0,3 milioni 2026 e 0,4 milioni 2027) e riduzione del Fondo sociale per occupazione e formazione (6,3 milioni 2026 e 8,6 milioni 2027, per la compensazione in indebitamento netto e fabbisogno). Le altre disposizioni hanno clausole di invarianza.",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (L. 34/2026 @originale, artt. 1-26) e pagina ELI 26G00050: titolo, estremi, governo, GU, in_vigore_dal, stato e conversione conformi."
+    }
+  },
+  {
+    "id": "dl-2026-33",
+    "tipo": "decreto_legge",
+    "numero": 33,
+    "data": "2026-03-18",
+    "titoloUfficiale": "Disposizioni urgenti in materia di prezzi petroliferi connessi alle crisi dei mercati internazionali.",
+    "titolo": "Accise sui carburanti a marzo 2026, crediti d’imposta per autotrasporto e pesca",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 64,
+      "data": "2026-03-18",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/18/26G00052/SG"
+      }
+    },
+    "inVigoreDal": "2026-03-19",
+    "cdm": {
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-165/31361"
+    },
+    "stato": "convertito",
+    "conversione": {
+      "estremi": "L. 13 maggio 2026, n. 79 (GU n. 112 del 16-5-2026), con modificazioni",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/05/16/26G00102/SG"
+      }
+    },
+    "relazioneTecnica": null,
+    "misure": [
+      {
+        "id": "dl-2026-33-m01",
+        "articolo": "art. 2, cc. 1-2",
+        "descrizione": "Accise su benzina, gasolio e GPL usati come carburanti rideterminate per venti giorni dal 19 marzo 2026 (472,90 euro per mille litri per benzina e gasolio)",
+        "natura": "minori_entrate",
+        "tipoOnere": "stima",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 417.4
+          },
+          {
+            "anno": 2028,
+            "mln": 6.1
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal comma 1 valutati in 417,4 milioni di euro per l’anno 2026 e in 6,1 milioni di euro nell’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/18/26G00052/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (DL 33 @originale, artt. 2-6, e testo vigente dopo la L. 79/2026) e pagina ELI 26G00052: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      },
+      {
+        "id": "dl-2026-33-m02",
+        "articolo": "art. 3, cc. 1 e 5",
+        "descrizione": "Credito d’imposta per le imprese di autotrasporto sulla maggiore spesa per il gasolio di marzo, aprile e maggio 2026 rispetto a febbraio",
+        "natura": "minori_entrate",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 100
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Il contributo di cui al presente comma è concesso nel limite massimo di 100 milioni di euro per l’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/18/26G00052/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (DL 33 @originale, artt. 2-6, e testo vigente dopo la L. 79/2026) e pagina ELI 26G00052: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      },
+      {
+        "id": "dl-2026-33-m03",
+        "articolo": "art. 4, cc. 1 e 5",
+        "descrizione": "Credito d’imposta fino al 20% della spesa per gasolio e benzina di marzo, aprile e maggio 2026 per le imprese di pesca",
+        "natura": "minori_entrate",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 10
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è riconosciuto alle imprese esercenti l’attività di pesca, nel limite di 10 milioni di euro per l’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/03/18/26G00052/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (DL 33 @originale, artt. 2-6, e testo vigente dopo la L. 79/2026) e pagina ELI 26G00052: importi anno per anno, a_decorrere e citazione identici al testo originale; natura e tipo di onere corretti."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (marzo 2026): trovato nel sommario GU n. 64 del 18-3-2026 (pag. 1; nessun supplemento ordinario). Testo dal PDF del numero https://www.gazzettaufficiale.it/eli/gu/2026/03/18/64/sg/pdf (pagg. 1-4). Deliberato nel CdM del 18-3-2026 (premesse; comunicato CdM n. 165, che descrive le misure senza cifre). Entrata in vigore il giorno successivo alla pubblicazione (art. 6); Normattiva: «Entrata in vigore del provvedimento: 19/03/2026». Convertito dalla L. 13-5-2026 n. 79 (Normattiva: «Decreto-Legge convertito con modificazioni dalla L. 13 maggio 2026, n. 79 (in G.U. 16/5/2026, n. 112)»): l’allegato della legge (PDF della GU n. 112, pagg. 1-3) cambia solo parole, punteggiatura, la decorrenza delle accise («dalla data di entrata in vigore del presente decreto») e l’Allegato 1 delle riduzioni, nessun importo delle misure; la L. 79/2026 non ha misure proprie con importo. Lavori preparatori: A.S. 1845, poi A.C. 2890; relazione tecnica non letta (senato.it). Non registrato: art. 5, c. 1 (Fondo per interventi strutturali di politica economica +15,5 milioni nel 2027, accantonamento per coperture future, stesso criterio di dl-2026-157). Coperture (art. 5, c. 2): riduzione degli stanziamenti dei Ministeri dell’Allegato 1 (527,4 milioni nel 2026), maggiori entrate dell’art. 2 (15,5 milioni nel 2027), riduzione del Fondo per interventi strutturali di politica economica (6,1 milioni nel 2028). L’autorizzazione dell’art. 3, c. 1 è stata poi aumentata da atti successivi già nel registro (dl-2026-139-m02, dl-2026-157-m02, dl-2026-193-m01 e altri): Normattiva oggi riporta 397,6 milioni; qui vale il testo originario.",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2026-12-28 — Normattiva (DL 33 @originale, artt. 2-6, e testo vigente dopo la L. 79/2026) e pagina ELI 26G00052: titolo, estremi, governo, GU, in_vigore_dal, stato e conversione conformi."
+    }
   }
 ]
