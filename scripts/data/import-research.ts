@@ -399,7 +399,7 @@ async function classifyPromises(eligible: z.infer<typeof CampaignPromise>[]) {
 const LEGAL_ACTS = "2026-10-28.atti-economici";
 const LEGAL_ACT_MEASURES = "2026-10-28.atti-misure";
 // La routine sposta «dal» indietro con il recupero e «al» al giorno dell'ultima Gazzetta letta.
-const LEGAL_ACTS_COVERAGE = { dal: "2026-03-12", al: "2026-12-24", obiettivo: "2022-10-22" };
+const LEGAL_ACTS_COVERAGE = { dal: "2026-02-20", al: "2026-12-30", obiettivo: "2022-10-22" };
 
 async function legalActs(govs: ReturnType<typeof Government.parse>[]) {
   const coverage = LegalActsCoverage.parse(LEGAL_ACTS_COVERAGE);

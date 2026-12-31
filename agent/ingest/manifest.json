@@ -1,7 +1,7 @@
 {
   "file": "out/documenti.jsonl",
   "documenti": 2161,
-  "sha256": "93e109e42da351fb75c2f5ba7fb157d8d4203db7f551ea3a43621221ddd85df8",
+  "sha256": "7c32fb85a611cb0532fa139c088c87be4c2e0fbb64f00ba8607f309a5f6fa866",
   "perDataset": {
     "correzioni": 47,
     "finanza-pubblica": 1105,

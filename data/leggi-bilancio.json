@@ -3386,24 +3386,21 @@
     "annoInizio": 2027,
     "tipoAtto": "legge di bilancio",
     "tipoAttoOriginale": "legge di bilancio",
-    "estremi": "DDL A.C. 3174 presentato alla Camera il 30/10/2026; dopo lo stralcio è in esame come A.C. 3174-bis, assegnato alla Commissione V Bilancio (al 10/11/2026)",
+    "estremi": "L. n. 242 del 30/12/2026",
     "governoProponenteId": "g202",
     "governoProponenteAttribuzione": "documentata",
     "governoProponenteTesto": "Meloni",
     "fonti": [
       {
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-12-30;242"
+      },
+      {
         "url": "https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=3174"
-      },
-      {
-        "url": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3174"
-      },
-      {
-        "url": "https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=3174-bis"
       }
     ],
     "verifica": {
       "livello": "V1",
-      "dettaglio": "V1 (scheda A.C. 3174 su camera.it, riletta il 10/11/2026: «Presentato il 30 ottobre 2026», «Iniziativa del Governo», «Altri progetti derivanti dallo stralcio: 3174-bis»; scheda A.C. 3174-bis: «Assegnato alla Commissione V Bilancio e Tesoro») || la riga del 20/10/2026 diceva «DDL non ancora presentato alle Camere»: aggiornata dopo la presentazione"
+      "dettaglio": "V1 (Normattiva/GU, letto il 31/12/2026: «LEGGE 30 dicembre 2026, n. 242», «Entrata in vigore del provvedimento: 01/01/2027», GU n. 302 del 30-12-2026, S.O. n. 48; scheda A.C. 3174 su camera.it: «Iniziativa del Governo: GIORGETTI Giancarlo ( Ministro dell'Economia e delle finanze )», «Presentato il 30 ottobre 2026»; A.C. 3174-bis «Approvato il 22 dicembre 2026. Trasmesso al Senato», A.S. 2132) || la riga del 10/11/2026 indicava il DDL A.C. 3174/3174-bis in esame: aggiornata dopo la pubblicazione || V1✓ verificatore 2026-12-31: estremi riletti su ELI GU e Normattiva; scheda A.C. 3174 riletta"
     }
   }
 ]
