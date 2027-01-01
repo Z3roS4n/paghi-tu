@@ -1,5 +1,431 @@
 [
   {
+    "id": "dl-2026-244",
+    "tipo": "decreto_legge",
+    "numero": 244,
+    "data": "2026-12-31",
+    "titoloUfficiale": "Disposizioni urgenti in materia di termini normativi.",
+    "titolo": "Milleproroghe 2027: proroga di termini normativi",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 303,
+      "data": "2026-12-31",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG"
+      }
+    },
+    "inVigoreDal": "2027-01-01",
+    "cdm": {
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-203/33353"
+    },
+    "stato": "in_conversione",
+    "conversione": null,
+    "relazioneTecnica": null,
+    "misure": [
+      {
+        "id": "dl-2026-244-m01",
+        "articolo": "art. 1, cc. 2-3",
+        "descrizione": "Nuovo ospedale di Siracusa: proroga al 2027 dei termini dell’art. 42-bis DL 23/2020",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "07",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 0.1
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal comma 2, pari a 100.000 euro per l’anno 2027, si provvede mediante corrispondente riduzione del Fondo di cui all’articolo 1, comma 200, della legge 23 dicembre 2014, n. 190.",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (decreto.legge:2026-12-31;244~art1, testo in vigore dal 1-1-2027): c. 3, citazione identica, 100.000 euro 2027; copertura sul Fondo art. 1, c. 200, L. 190/2014; natura e tipo di onere confermati."
+        }
+      },
+      {
+        "id": "dl-2026-244-m02",
+        "articolo": "art. 1, cc. 10-12",
+        "descrizione": "Baraccopoli di Messina: Commissario straordinario e sub-commissario prorogati al 2029",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "06",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 0.548102
+          },
+          {
+            "anno": 2028,
+            "mln": 0.572611
+          },
+          {
+            "anno": 2029,
+            "mln": 0.572611
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dai commi 10 e 11, lettera a), pari a euro 548.102 euro per l’anno 2027 e a 572.611 per ciascuno degli anni 2028 e 2029, si provvede mediante corrispondente riduzione del Fondo di cui all’articolo 1, comma 200, della legge 23 dicembre 2014, n. 190.",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art1): c. 12, primo periodo, citazione identica con la doppia «euro», importi 2027-2029 uguali; copertura sul Fondo art. 1, c. 200, L. 190/2014."
+        }
+      },
+      {
+        "id": "dl-2026-244-m03",
+        "articolo": "art. 1, c. 12, secondo e terzo periodo",
+        "descrizione": "Baraccopoli di Messina: più risorse per gli interventi di risanamento (art. 11-ter, c. 11, DL 44/2021)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "06",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 10
+          },
+          {
+            "anno": 2028,
+            "mln": 25
+          },
+          {
+            "anno": 2029,
+            "mln": 25
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "l’autorizzazione di spesa di cui al comma 11 del medesimo articolo 11-ter è incrementata di 10 milioni di euro per l’anno 2027 e di 25 milioni di euro per ciascuno degli anni 2028 e 2029",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art1): c. 12, secondo periodo, citazione identica, 10 milioni 2027 e 25 milioni 2028 e 2029; copertura sul FSC 2021-2027, fondo generale della coesione: finalità diversa."
+        }
+      },
+      {
+        "id": "dl-2026-244-m04",
+        "articolo": "art. 1, c. 26, lett. a)",
+        "descrizione": "Agenzia per la sicurezza delle attività subacquee: prima operatività allungata da dodici a ventiquattro mesi",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "03",
+        "importi": [
+          {
+            "anno": 2028,
+            "mln": 0.096763
+          },
+          {
+            "anno": 2029,
+            "mln": 0.096763
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Ai maggiori oneri derivanti dal presente comma, pari a 96.763 euro per ciascuno degli anni 2028 e 2029, si provvede mediante corrispondente riduzione del fondo di cui all’articolo 1, comma 725, della legge 30 dicembre 2024, n. 207",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art1): c. 26, lett. a), citazione identica, 96.763 euro 2028 e 2029; il fondo dell’art. 1, c. 725, L. 207/2024 è il fondo generico per l’economia blu (letto su Normattiva), non dell’Agenzia."
+        }
+      },
+      {
+        "id": "dl-2026-244-m05",
+        "articolo": "art. 3, cc. 1-2",
+        "descrizione": "Commissione tecnica dell’art. 1, c. 762, L. 199/2025 prorogata a tutto il 2027",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "01",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 0.12
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri di cui al comma 1, pari a 120.000 euro per l’anno 2027, si provvede mediante corrispondente riduzione dello stanziamento del fondo speciale di parte corrente",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art3): cc. 1-2, citazione identica, 120.000 euro 2027 aggiunti al limite dell’art. 1, c. 763, L. 199/2025; fondo speciale MEF."
+        }
+      },
+      {
+        "id": "dl-2026-244-m06",
+        "articolo": "art. 3, c. 3",
+        "descrizione": "CONSAP: gestione delle garanzie dello Stato per eventi calamitosi prorogata al 2027",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "01",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 0.5
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri di cui al primo periodo, pari a 500.000 euro per l’anno 2027, si provvede mediante corrispondente riduzione dello stanziamento del fondo speciale di parte corrente",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art3): c. 3, citazione identica, 500.000 euro 2027; fondo speciale MEF."
+        }
+      },
+      {
+        "id": "dl-2026-244-m07",
+        "articolo": "art. 4, cc. 2-3",
+        "descrizione": "Commissario straordinario per la peste suina africana: incarico allungato a sessanta mesi e compensi fino al 2028",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2028,
+            "mln": 0.03
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dall’attuazione del comma 2 pari a 30.000 euro per l’anno 2028, si provvede mediante corrispondente riduzione del Fondo di parte corrente di cui all’articolo 34-ter, comma 5, della legge 31 dicembre 2009, n. 196, iscritto nello stato di previsione del Ministero della salute.",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art4): cc. 2-3, citazione identica, 30.000 euro 2028."
+        }
+      },
+      {
+        "id": "dl-2026-244-m08",
+        "articolo": "art. 5, cc. 6-7",
+        "descrizione": "Piano «Scuola connessa»: connettività delle scuole prorogata fino al 30 aprile 2027",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "09",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 5
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dall’attuazione del comma 6, pari a 5 milioni di euro per l’anno 2027, si provvede mediante corrispondente riduzione delle risorse di cui all’articolo 19, comma 1, del decreto legislativo 13 aprile 2017, n. 59.",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art5): cc. 6-7, citazione identica, 5 milioni 2027, «nel limite di spesa»; copertura sulle spese per i concorsi dei docenti (art. 19, c. 1, D.Lgs. 59/2017): finalità diversa."
+        }
+      },
+      {
+        "id": "dl-2026-244-m10",
+        "articolo": "art. 5, cc. 9-10",
+        "descrizione": "Valorizzazione dei docenti tutor e orientatori estesa all’anno scolastico 2026/2027 (fondo dell’art. 1, c. 561, L. 197/2022)",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "09",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 50
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "dopo le parole: «per ciascuno degli anni 2025 e 2026» sono aggiunte le seguenti: «e di ulteriori 50 milioni di euro per l’anno 2027»",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art5) e art. 16-ter D.Lgs. 59/2017 e art. 5, c. 4-bis, DL 202/2024 su Normattiva: cc. 9-10, citazione identica, 50 milioni 2027. Il Fondo dell’art. 16-ter, c. 5 paga l’elemento retributivo per chi completa la formazione incentivata; il fondo dell’art. 1, c. 561, L. 197/2022 paga tutor e orientatori: scopi diversi, criterio di dl-2026-38-m11 non applicabile (caso limite, da segnalare al titolare)."
+        }
+      },
+      {
+        "id": "dl-2026-244-m11",
+        "articolo": "art. 8, c. 6",
+        "descrizione": "Fondo investimenti stradali nei piccoli comuni: scorrimento della graduatoria 2026 e dotazione aumentata",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 20
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "il Fondo di cui al citato articolo 19, comma 1, del decreto-legge 10 agosto 2023, n. 104, convertito, con modificazioni, dalla legge 9 ottobre 2023, n. 136, è incrementato di 20 milioni di euro per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art8): c. 6, citazione identica, 20 milioni 2027; fondo speciale di conto capitale MIT."
+        }
+      },
+      {
+        "id": "dl-2026-244-m12",
+        "articolo": "art. 9, cc. 1-2",
+        "descrizione": "Forze armate: regime transitorio del collocamento in ausiliaria e trattenimento in servizio prorogati",
+        "natura": "spesa",
+        "tipoOnere": "stima",
+        "cofog": "02",
+        "importi": [
+          {
+            "anno": 2028,
+            "mln": 2
+          },
+          {
+            "anno": 2029,
+            "mln": 1.968531
+          },
+          {
+            "anno": 2030,
+            "mln": 1.129865
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri di cui al comma 1, valutati in euro 2.000.000 per l’anno 2028, euro 1.968.531 per l’anno 2029 ed euro 1.129.865 per l’anno 2030",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art9): cc. 1-2, citazione identica, «valutati» 2 milioni 2028, 1.968.531 euro 2029, 1.129.865 euro 2030: stima; fondo dell’art. 619 D.Lgs. 66/2010, finalità diversa."
+        }
+      },
+      {
+        "id": "dl-2026-244-m13",
+        "articolo": "art. 10, cc. 2-3",
+        "descrizione": "Sezioni distaccate insulari di tribunale (Ischia, Lipari, Portoferraio) mantenute fino al 2027",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "03",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 0.159
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Per l’attuazione delle disposizioni di cui al comma 2 è autorizzata la spesa di euro 159.000 per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art10): c. 3, citazione identica, 159.000 euro 2027; fondo speciale giustizia."
+        }
+      },
+      {
+        "id": "dl-2026-244-m14",
+        "articolo": "art. 10, cc. 4-5",
+        "descrizione": "Circoscrizioni giudiziarie dell’Aquila e di Chieti: modifica rinviata al 1° gennaio 2028",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "03",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 1.52
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Per l’attuazione delle disposizioni di cui al comma 4 è autorizzata la spesa di euro 1.520.000 per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art10): c. 5, citazione identica, 1.520.000 euro 2027; fondo speciale giustizia."
+        }
+      },
+      {
+        "id": "dl-2026-244-m15",
+        "articolo": "art. 10, cc. 7-9",
+        "descrizione": "Stipendi dei magistrati: adeguamenti 2021-2026 rideterminati in attuazione di sentenze, con conguaglio nel 2027",
+        "natura": "spesa",
+        "tipoOnere": "stima",
+        "cofog": "03",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 727
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Al pagamento degli emolumenti di cui ai commi 7 e 8 si provvede entro il 31 dicembre 2027. Ai relativi oneri, pari a complessivi 727 milioni di euro nell’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art10): cc. 7-9, citazione identica, 727 milioni 2027 (374,405 dall’art. 27, c. 17, DL 34/2020 e 352,595 dal fondo per le partite del conto sospeso, art. 1, c. 519, L. 213/2023, letto su Normattiva). Stima confermata: è il costo di aumenti stipendiali dovuti per sentenza, non un limite di spesa."
+        }
+      },
+      {
+        "id": "dl-2026-244-m16",
+        "articolo": "art. 11, cc. 2-3",
+        "descrizione": "Commissario straordinario per il sito di interesse nazionale di Taranto e struttura di supporto prorogati al 2027",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "05",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 1.031592
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri di personale e di funzionamento della struttura commissariale di cui al comma 2, pari a euro 1.031.592 per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art11) e L. 234/2021, art. 1, c. 498 (caricaArticolo, commi 401-500): citazione identica, 1.031.592 euro 2027; il c. 498 è il Fondo per il programma nazionale di controllo dell’inquinamento atmosferico: finalità diversa dal Commissario per il SIN di Taranto."
+        }
+      },
+      {
+        "id": "dl-2026-244-m17",
+        "articolo": "art. 11, cc. 4-5",
+        "descrizione": "Commissario straordinario per Bagnoli-Coroglio: incarico e struttura prorogati al 2027",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "05",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 1.162475
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri di personale della struttura commissariale di cui al comma 4, pari a euro 1.162.475 per l’anno 2027, si provvede mediante corrispondente riduzione del Fondo di cui all’articolo 1, comma 200, della legge 23 dicembre 2014, n. 190.",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art11): cc. 4-5, citazione identica, 1.162.475 euro 2027."
+        }
+      }
+    ],
+    "note": "Trovato nel sommario GU n. 303 del 31-12-2026 (pagina ELI del numero, pag. 1; S.O. n. 49 con il solo decreto MEF di ripartizione in capitoli del bilancio 2027-2029). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/12/31/303/sg/pdf (pagg. 1-14) e da Normattiva (artt. 1-17). Deliberato nel CdM del 22-12-2026 (premesse; comunicato CdM n. 203). Entrata in vigore il giorno successivo alla pubblicazione (art. 17); Normattiva: «Entrata in vigore del provvedimento: 01/01/2027». Scadenza conversione (calcolo mio): 1-3-2027. Ddl di conversione e relazione tecnica non cercati in questa esecuzione (decreto pubblicato il giorno prima): importi tutti dalla norma. Il comunicato CdM n. 203 parla di «un incremento delle risorse di 55 milioni di euro per il 2027» per la carta del docente: nella GU l’incremento è di 47 milioni (art. 5, c. 8; m09); vale la Gazzetta. Non registrati perché a valere su risorse già disponibili (criterio di l-2026-50): art. 1, c. 1 (301.239 euro 2027 per quattro unità di personale, con le risorse dell’art. 13, c. 2-bis, D.Lgs. 178/2009); art. 1, cc. 15-17 (esperti PNRR, 7.950.000 euro annui 2027-2029 a valere sulle risorse dell’art. 2, c. 11, DL 19/2026, cioè la misura PNRR 1.9 di assistenza tecnica); art. 1, c. 23 (compenso del Commissario per le Paralimpiadi Milano-Cortina, 44.234 euro 2027 sulle risorse dell’art. 13, c. 5, DL 87/2018); art. 1, cc. 28-30 (gestione commissariale dei rifiuti di Roma, 738.000 euro 2027 e 2028 sulle risorse del bilancio di Roma Capitale già assegnate, con compensazione su fabbisogno e indebitamento sul Fondo art. 1, c. 511, L. 296/2006); art. 1, c. 31 (contratti del Dipartimento per il Sud, 249.827 euro 2027 e 1.004.790 euro 2028 sulle risorse dell’art. 9-bis, cc. 3 e 4, DL 116/2025); art. 7, c. 6 (contratti del Ministero della cultura nei limiti finanziari e delle risorse disponibili). Non registrati: art. 1, cc. 20-21 (riassegnazione di economie dei Giochi del Mediterraneo di Taranto fino a 3.530.000 euro 2027: solo compensazione su fabbisogno e indebitamento, senza autorizzazione di spesa); art. 1, c. 13 (contributi all’editoria 2026 nelle risorse stanziate); gli articoli di sola proroga senza importo o con clausola di invarianza (fra cui art. 4, c. 4, art. 9, c. 4, art. 10, c. 10, artt. 13-16). Coperture: Fondo per esigenze indifferibili (art. 1, c. 200, L. 190/2014: m01, m02, m17); Fondo per lo sviluppo e la coesione 2021-2027 (m03); fondo dell’art. 1, c. 725, L. 207/2024 (m04); fondo speciale di parte corrente, accantonamenti MEF (m05, m06) e giustizia (m13, m14); Fondo di parte corrente dell’art. 34-ter, c. 5, L. 196/2009 del Ministero della salute (m07); risorse dell’art. 19, c. 1, D.Lgs. 59/2017, spese per i concorsi dei docenti (m08, verificato su Normattiva); art. 16-ter, cc. 5 e 10, D.Lgs. 59/2017 e art. 1, c. 202, L. 107/2015 (m09, m10); fondo speciale di conto capitale, accantonamento MIT (m11); fondo dell’art. 619 D.Lgs. 66/2010 (m12); autorizzazione dell’art. 27, c. 17, DL 34/2020 e fondo dell’art. 1, c. 519, L. 213/2023 (m15); autorizzazione dell’art. 1, c. 498, L. 234/2021 (m16, finalità non verificata: Normattiva non ha caricato il comma); Fondo sociale per occupazione e formazione, per la compensazione su fabbisogno e indebitamento (m18). Da segnalare al verificatore: m09 e m10 sono coperte riducendo il Fondo per l’incentivo alla formazione dei docenti (art. 16-ter, c. 5, D.Lgs. 59/2017, verificato su Normattiva), finalità vicina alla carta del docente (possibile caso del criterio di dl-2026-38-m11). Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-12-31;244 | Verificatore 2027-01-01: m09 respinta (copertura con risorse della formazione dei docenti, criterio di dl-2026-38-m11), m18 respinta (Fondo di solidarietà del settore con sole compensazioni, come art. 1, cc. 28-30); m10 confermata (scopi diversi); m16 confermata: l’art. 1, c. 498, L. 234/2021 è il Fondo per il programma nazionale di controllo dell’inquinamento atmosferico. Nessun altro importo negli artt. 2, 6, 7, 13-16 (Normattiva).",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva (decreto.legge:2026-12-31;244, artt. 1-17) e pagina ELI della GU 26G00265: titolo, GU n. 303 del 31-12-2026, entrata in vigore 01/01/2027 (art. 17), CdM del 22-12-2026 (premesse e comunicato n. 203, letto), firme Meloni e Giorgetti, conversione entro l’1-3-2027. Misure confermate 16 su 18 (respinte m09 e m18; m16 confermata dopo la lettura del c. 498)."
+    }
+  },
+  {
     "id": "l-2026-240",
     "tipo": "legge",
     "numero": 240,
@@ -12988,6 +13414,651 @@
     "verifica": {
       "livello": "V1",
       "dettaglio": "V1✓ verificatore 2026-12-31 — pagina ELI 26G00041 (titolo, GU n. 42 del 20-2-2026, entrata in vigore 21/02/2026, convertito dalla L. 10-4-2026 n. 49, GU n. 90 del 18-4-2026), pagina ELI 26G00066, testo originario artt. 1-12 e Normattiva vigente artt. 1 e 3; comunicato CdM n. 162"
+    }
+  },
+  {
+    "id": "dl-2026-19",
+    "tipo": "decreto_legge",
+    "numero": 19,
+    "data": "2026-02-19",
+    "titoloUfficiale": "Ulteriori disposizioni urgenti per l’attuazione del Piano nazionale di ripresa e resilienza (PNRR) e in materia di politiche di coesione.",
+    "titolo": "Decreto PNRR di febbraio 2026: strutture PNRR, ANGEMAR e fondo per il turismo",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 41,
+      "data": "2026-02-19",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/19/26G00039/SG"
+      }
+    },
+    "inVigoreDal": "2026-02-20",
+    "cdm": null,
+    "stato": "convertito",
+    "conversione": {
+      "estremi": "L. 20 aprile 2026, n. 50 (GU n. 91 del 20-4-2026), con modificazioni",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/04/20/26G00067/SG"
+      }
+    },
+    "relazioneTecnica": {
+      "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=2807"
+    },
+    "misure": [
+      {
+        "id": "dl-2026-19-m01",
+        "articolo": "art. 2, cc. 1 e 4",
+        "descrizione": "Strutture di missione PNRR dei Ministeri e della Presidenza del Consiglio prorogate al 2029, con incarichi dirigenziali conferibili in deroga",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "01",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 24.644072
+          },
+          {
+            "anno": 2028,
+            "mln": 24.644072
+          },
+          {
+            "anno": 2029,
+            "mln": 24.644072
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Per l’attuazione del presente comma è autorizzata la spesa di euro 24.644.072 per ciascuno degli anni dal 2027 al 2029.",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/19/26G00039/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo, testo originario (decreto.legge:2026-02-19;19~art2@originale, in vigore dal 20-2-2026) e testo vigente: citazione identica, 24.644.072 euro 2027-2029, importo non toccato dalla conversione né dopo. m01+m02+m03 tornano al totale del c. 4. Descrizione corretta dal verificatore: l’autorizzazione copre la proroga al 2029 delle strutture, non solo la deroga."
+        }
+      },
+      {
+        "id": "dl-2026-19-m04",
+        "articolo": "art. 2, cc. 5-6",
+        "descrizione": "Ministero dell’ambiente: contratti di trentanove esperti PNRR prorogati fino al 31 dicembre 2026",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "05",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 2.6
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal comma 5, pari a euro 2.600.000 per l’anno 2026, di cui euro 350.000 per spese di funzionamento",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/19/26G00039/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo @originale e vigente (~art2): c. 6, citazione identica, 2.600.000 euro 2026."
+        }
+      },
+      {
+        "id": "dl-2026-19-m05",
+        "articolo": "art. 2, c. 7",
+        "descrizione": "Struttura di missione PNRR del Ministero dell’ambiente prorogata al 31 dicembre 2029",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "05",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 1.506299
+          },
+          {
+            "anno": 2028,
+            "mln": 1.506299
+          },
+          {
+            "anno": 2029,
+            "mln": 1.506299
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 1.506.299 euro per ciascuno degli anni dal 2027 al 2029",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/19/26G00039/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo @originale e vigente (~art2): c. 7, citazione identica, 1.506.299 euro 2027-2029."
+        }
+      },
+      {
+        "id": "dl-2026-19-m06",
+        "articolo": "art. 2, c. 9",
+        "descrizione": "Ministero delle infrastrutture: verifica delle rendicontazioni degli interventi PNRR della Missione 3",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.7
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di euro 700.000 per l’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/19/26G00039/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo @originale e vigente (~art2): c. 9, citazione identica, 700.000 euro 2026."
+        }
+      },
+      {
+        "id": "dl-2026-19-m07",
+        "articolo": "art. 2, c. 12, lett. d)",
+        "descrizione": "Fondo per il riordino del Corpo nazionale dei vigili del fuoco (art. 6, c. 3, DL 25/2025) aumentato: quota coperta dal fondo speciale",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "03",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 5
+          },
+          {
+            "anno": 2028,
+            "mln": 5
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "quanto a euro 5.000.000 per l’anno 2026 e a euro 5.000.000 annui a decorrere dall’anno 2028, mediante corrispondente riduzione dello stanziamento del fondo speciale di parte corrente",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/19/26G00039/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo @originale e vigente (~art2): c. 12, lett. d), citazione identica; le lett. a)-d) tornano a 21,7/17,2/22,2 milioni; esclusione delle lett. a)-c) (fondi di produttività e di amministrazione dello stesso Corpo) coerente con dl-2026-23-m05."
+        }
+      },
+      {
+        "id": "dl-2026-19-m08",
+        "articolo": "art. 2, cc. 13-14",
+        "descrizione": "Commissario per l’edilizia penitenziaria (art. 4-bis DL 92/2024): proroga al 2027 e struttura di supporto più ampia",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "03",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.117253
+          },
+          {
+            "anno": 2027,
+            "mln": 1.112653
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di 117.253 euro per l’anno 2026 e di 1.112.653 euro per l’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/19/26G00039/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo @originale e vigente (~art2): c. 14, secondo periodo, citazione identica, 117.253 euro 2026 e 1.112.653 euro 2027."
+        }
+      },
+      {
+        "id": "dl-2026-19-m09",
+        "articolo": "art. 2, c. 18",
+        "descrizione": "Punto di contatto unico per la resilienza dei soggetti critici: un posto dirigenziale generale in più alla Presidenza del Consiglio",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "01",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.311491
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "è autorizzata la spesa di euro 311.491 annui a decorrere dal 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/19/26G00039/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo @originale (~art2): c. 18, citazione identica (la conversione scrive «dall’anno 2026», solo forma), 311.491 euro annui dal 2026."
+        }
+      },
+      {
+        "id": "dl-2026-19-m10",
+        "articolo": "art. 3, cc. 5-7",
+        "descrizione": "Presidenza del Consiglio: struttura per l’innovazione tecnologica con sei dirigenti e centotrenta funzionari in più",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "01",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 4.729832
+          },
+          {
+            "anno": 2027,
+            "mln": 12.408441
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Ai maggiori oneri derivanti dai commi 5 e 6, pari a euro 4.729.832 per l’anno 2026 ed a euro 12.408.441 annui a decorrere dall’anno 2027",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/19/26G00039/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo @originale e vigente (~art3): c. 7, citazione identica, 4.729.832 euro 2026 e 12.408.441 euro annui dal 2027."
+        }
+      },
+      {
+        "id": "dl-2026-19-m11",
+        "articolo": "art. 11, cc. 1, lett. e), e 3",
+        "descrizione": "Anagrafe nazionale digitale della gente di mare (ANGEMAR) presso il Ministero delle infrastrutture",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 4.8
+          },
+          {
+            "anno": 2027,
+            "mln": 2.2
+          },
+          {
+            "anno": 2028,
+            "mln": 1.2
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "quantificati in 4,8 milioni di euro per l’anno 2026, in 2,2 milioni di euro per l’anno 2027 e in 1,2 milioni di euro annui a decorrere dall’anno 2028",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/19/26G00039/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo @originale (~art11): c. 3, citazione identica; la conversione cambia «quantificati in» in «pari a», importi uguali; tetto coerente."
+        }
+      },
+      {
+        "id": "dl-2026-19-m12",
+        "articolo": "art. 18, cc. 5-6",
+        "descrizione": "Scuole accorpate nel dimensionamento: esoneri e semiesoneri in più dall’insegnamento nell’anno scolastico 2026/2027",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "09",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 3
+          },
+          {
+            "anno": 2027,
+            "mln": 6
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal comma 5, per l’attivazione di ulteriori posizioni di esonero o di semiesonero si provvede, quanto a 3 milioni di euro per l’anno 2026 e a 6 milioni di euro per l’anno 2027, mediante corrispondente riduzione delle risorse di cui all’articolo 1, comma 202, della legge 13 luglio 2015, n. 107.",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/19/26G00039/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo @originale (~art18): c. 6, citazione identica; la conversione riscrive la frase senza cambiare 3 milioni 2026 e 6 milioni 2027; esonero dall’insegnamento, non fiscale: spesa."
+        }
+      },
+      {
+        "id": "dl-2026-19-m13",
+        "articolo": "art. 20, c. 1",
+        "descrizione": "Commissario straordinario per gli alloggi universitari in carica fino al 31 dicembre 2029",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "09",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 0.786357
+          },
+          {
+            "anno": 2028,
+            "mln": 0.786357
+          },
+          {
+            "anno": 2029,
+            "mln": 0.786357
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Agli oneri derivanti dal presente comma, pari a euro 786.357, per ciascuno degli anni 2027, 2028 e 2029",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/19/26G00039/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo @originale (~art20): c. 1, citazione identica, 786.357 euro 2027-2029 (la conversione cambia solo la forma)."
+        }
+      },
+      {
+        "id": "dl-2026-19-m14",
+        "articolo": "art. 25, c. 4",
+        "descrizione": "Progetti europei TEF «AgriFoodTEF» e «AI-MATTERS» usciti dal PNRR: finanziamento nazionale per il 2026",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 6.324763
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "è autorizzata la spesa di euro 6.324.763 per l’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/19/26G00039/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo @originale e vigente (~art25): c. 4, citazione identica, 6.324.763 euro 2026; fondo automotive dell’art. 22 DL 17/2022, finalità diversa."
+        }
+      },
+      {
+        "id": "dl-2026-19-m15",
+        "articolo": "art. 28, c. 2",
+        "descrizione": "Fondo per il turismo dell’art. 178 DL 34/2020 (quote di fondi immobiliari per strutture ricettive) aumentato",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 200
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "Il Fondo di cui all’articolo 178, del decreto-legge 19 maggio 2020, n. 34, convertito, con modificazioni, dalla legge 17 luglio 2020, n. 77, è incrementato di 200 milioni di euro per l’anno 2026.",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/19/26G00039/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo @originale (~art28): c. 2, citazione identica, 200 milioni 2026. Sottoscrizione di quote di fondi come dl-2026-66-m06, registrata come spesa: natura confermata."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (febbraio 2026): trovato nel sommario GU n. 41 del 19-2-2026 (pag. 1; nessun supplemento ordinario). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/02/19/41/sg/pdf e da Normattiva (@originale, artt. 1-32, e testo vigente degli artt. 2, 3, 11, 18, 20, 25 e 28). Deliberato nel CdM del 29-1-2026 (premesse; comunicato non rintracciato). Entrata in vigore il giorno successivo alla pubblicazione (art. 32); Normattiva: «Entrata in vigore del provvedimento: 20/02/2026». Convertito dalla L. 20-4-2026 n. 50 (l-2026-50, nel registro con le sole misure introdotte in conversione, m01-m10): qui il testo originario, senza quelle misure. La conversione ha toccato gli importi registrati qui solo nella forma (art. 2, cc. 2, 4, 7, 12: «euro», «annui»; art. 18, c. 5: tolto «9 milioni», restano 3 milioni 2026 e 6 milioni 2027 del c. 6). Nel testo vigente su Normattiva (ultimo aggiornamento del 06-10-2026) l’art. 2, c. 2 dice 1.234.318 euro per il 2027 (di cui 112.211 di funzionamento) invece di 2.468.636 (di cui 224.422): non è una modifica della L. 50/2026 (l’allegato, PDF GU n. 91, aggiunge solo «euro»); l’atto che l’ha cambiato non è identificato: m02 resta sul testo originario. Lavori preparatori: A.C. 2807, poi A.S. 1867; relazione tecnica non letta: gli importi sono nella norma. Non registrati perché a valere su risorse già disponibili o europee (criterio di l-2026-50): art. 2, c. 11 (iniziative di supporto entro 100 milioni sulla misura PNRR 1.9); art. 2, cc. 13, lett. a), e 14, primo periodo (2,7 milioni 2026 e 5,3 milioni 2027 nei quadri economici del programma dell’art. 4-bis DL 92/2024); art. 3, c. 4 (250.000 euro 2026 con le risorse dell’art. 35 D.Lgs. 504/1992); art. 4, cc. 6-8 (formazione SNA sulla contabilità accrual, 222.343 euro 2026 e 370.000 euro 2027 e 2028 sul bilancio della SNA, con compensazione su fabbisogno e indebitamento); art. 17, c. 2 (magistrati ausiliari, fino a 11.636.912 euro 2026 di risorse PNRR); art. 18, cc. 4 e 6, primo e secondo periodo (incarichi ATA, 19 milioni su risorse PNRR); art. 19, cc. 3, lett. a), e 5 (20 milioni, 5 milioni annui 2026-2029 sul POC «Per la Scuola» e sul PN «Scuola e competenze»); art. 24 (strumento finanziario idrico: 1 miliardo di risorse PNRR e 39.848.621 euro già presso Invitalia); art. 25, c. 2 (7 milioni 2026 su risorse NGEU); art. 28, cc. 3-5 (assegnazioni e revoche del Fondo per lo sviluppo e la coesione); art. 30, c. 11 (indennizzi del Fondo vittime dell’amianto con risorse in conto residui e compensazione di 8 milioni 2026). Non registrati per il criterio di dl-2026-38-m11 (caso da confermare): art. 19, cc. 1, lett. c), 2 e 4 (esperti dell’unità di missione PNRR del MIM e équipe formative territoriali dell’art. 1, c. 725, L. 145/2018: 2.863.835 euro 2026 e 1.467.737 euro 2027 nell’art. 47, c. 6, DL 36/2022; 1.677.413 euro 2026 e 2.516.120 euro 2027), coperti riducendo l’autorizzazione dell’art. 1, c. 62, L. 107/2015, che secondo me finanzia la stessa linea del Piano nazionale scuola digitale; art. 2, c. 12, lett. a)-c) (quota del fondo per i vigili del fuoco coperta con i fondi di produttività e di amministrazione dello stesso Corpo: registrata in m07 solo la quota della lett. d)). Non registrati: art. 16 (soglie da 5.000 a 10.000 euro), art. 29 (contributo di vigilanza COVIP senza importo), art. 30, cc. 1-5 (riassegnazione di economie PNRR con DPCM, senza importi nuovi salvo il rifinanziamento prioritario del Fondo art. 1, c. 200, L. 190/2014) e gli altri articoli senza importo o con clausola di invarianza. Coperture: Fondo per esigenze indifferibili (art. 1, c. 200, L. 190/2014: m01-m03 per la quota della lett. a) dell’art. 2, c. 4, m08, m09, m10); fondo speciale di parte corrente (m01-m03 per la quota della lett. b), accantonamenti di undici Ministeri; m04 e m05 accantonamento MASE; m06 MIT; m07 Ministero dell’interno; m13 MUR); Fondo per l’innovazione tecnologica e la digitalizzazione (art. 239 DL 34/2020) e autorizzazione dell’art. 1, c. 505, L. 197/2022 (m11); art. 1, c. 202, L. 107/2015 (m12); fondo dell’art. 22 DL 17/2022 per il settore automotive (m14); versamento all’entrata di somme in conto residui dell’art. 27, c. 17, DL 34/2020 (m15). Il totale dell’art. 2, c. 4 (500.000 euro 2026, 27.230.912 euro 2027, 27.028.933 euro 2028 e 2029 e 2.384.861 euro annui dal 2030) copre m01, m02 e m03. Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-02-19;19 | Verificatore 2027-01-01: la modifica dell’art. 2, cc. 2-3 è del DL 30-9-2026 n. 170, art. 10, c. 1 (Normattiva): 2027 a 1.234.318 euro nel c. 2 e 59.102 euro nel c. 3; i risparmi coprono in parte dl-2026-170-m17. m02 e m03 respinte, da rifare sul testo vigente.",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva @originale (artt. 1-32) e vigente, pagina ELI 26G00039 e pagina ELI della L. 50/2026 (26G00067): titolo, GU n. 41 del 19-2-2026, entrata in vigore 20/02/2026, convertito dalla L. 20-4-2026 n. 50 (GU n. 91). Misure confermate 13 su 15 (m02 e m03 respinte: modificate dal DL 170/2026, art. 10). Esclusioni dell’art. 19 (risorse del Piano nazionale scuola digitale, L. 107/2015, c. 62) e dell’art. 2, c. 12, lett. a)-c) confermate."
+    }
+  },
+  {
+    "id": "l-2026-18",
+    "tipo": "legge",
+    "numero": 18,
+    "data": "2026-02-13",
+    "titoloUfficiale": "Conversione in legge, con modificazioni, del decreto-legge 27 dicembre 2025, n. 196, recante disposizioni urgenti per le consultazioni elettorali e referendarie dell’anno 2026.",
+    "titolo": "Conversione DL 196/2025: elezioni e referendum del 2026",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 36,
+      "data": "2026-02-13",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/13/26G00036/SG"
+      }
+    },
+    "inVigoreDal": "2026-02-14",
+    "cdm": null,
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": {
+      "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=2751"
+    },
+    "misure": [
+      {
+        "id": "l-2026-18-m01",
+        "articolo": "all.: art. 1, c. 5, DL 196/2025",
+        "descrizione": "Elezioni e referendum 2026: fondo per le spese elettorali aumentato in conversione per i compensi dei seggi abbinati",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "01",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.01
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "allo scopo parzialmente utilizzando, quanto a 6.107.690 euro, l’accantonamento relativo al medesimo Ministero e, quanto a 10.000 euro, l’accantonamento relativo al Ministero dell’interno",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/13/26G00036/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo: DL 196/2025 art. 1 testo originario (@originale, c. 5: 6.107.690 euro) e testo vigente dal 14-2-2026 (c. 5 sostituito: 6.117.690 euro); citazione identica, 10.000 euro 2026 scritti nella copertura."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (febbraio 2026). Legge di conversione: converte il DL 27 dicembre 2025, n. 196, che è prima del periodo di recupero e non è nel registro. Trovata nel sommario GU n. 36 del 13-2-2026 (pag. 1; nessun supplemento ordinario). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/02/13/36/sg/pdf (art. 1 e allegato, pag. 1). Entra in vigore il giorno successivo alla pubblicazione (art. 1, c. 2); Normattiva: «Entrata in vigore del provvedimento: 14/02/2026». Lavori preparatori: A.C. 2751 (presentato il 27-12-2025), poi A.S. 1785; relazione tecnica sugli emendamenti non recuperata. Registrata solo la misura con importo introdotta in conversione (m01): il nuovo art. 1, c. 5 porta l’incremento del Fondo per le spese elettorali a 6.117.690 euro per il 2026; il testo originario (Normattiva @originale) diceva «pari a euro 6.107.690 per l’anno 2026». La copertura della conversione indica a parte i 10.000 euro sull’accantonamento del Ministero dell’interno (i compensi del nuovo c. 4-bis per gli uffici elettorali con referendum e amministrative abbinati). Non registrati: art. 1-bis e le altre modifiche senza importo. Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-02-13;18",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva (legge:2026-02-13;18; DL 196/2025 art. 1 originario e vigente) e pagina ELI 26G00036: titolo, GU n. 36 del 13-2-2026, entrata in vigore 14/02/2026."
+    }
+  },
+  {
+    "id": "l-2026-13",
+    "tipo": "legge",
+    "numero": 13,
+    "data": "2026-01-14",
+    "titoloUfficiale": "Ratifica ed esecuzione dell’Atto di Ginevra dell’Accordo di Lisbona sulle denominazioni d’origine e le indicazioni geografiche, fatto a Ginevra il 20 maggio 2015.",
+    "titolo": "Ratifica dell’Atto di Ginevra: denominazioni d’origine e indicazioni geografiche",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 29,
+      "data": "2026-02-05",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/05/26G00031/SG"
+      }
+    },
+    "inVigoreDal": "2026-02-06",
+    "cdm": null,
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": {
+      "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=1502"
+    },
+    "misure": [
+      {
+        "id": "l-2026-13-m01",
+        "articolo": "art. 4, c. 1",
+        "descrizione": "Oneri della ratifica dell’Atto di Ginevra sulle denominazioni d’origine (artt. 7 e 24 dell’Atto)",
+        "natura": "spesa",
+        "tipoOnere": "stima",
+        "cofog": "04",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.372
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Agli oneri derivanti dall’articolo 7, paragrafi 2 e 4, e dall’articolo 24, paragrafo 2, punto (iii), dell’Atto di cui all’articolo 1 della presente legge, valutati in 372.000 euro annui a decorrere dall’anno 2026",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/05/26G00031/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (legge:2026-01-14;13~art4): c. 1, citazione identica, «valutati» 372.000 euro annui dal 2026: stima."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (febbraio 2026): trovata nel sommario GU n. 29 del 5-2-2026 (pag. 1; nessun supplemento ordinario). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/02/05/29/sg/pdf (pag. 1). Entra in vigore il giorno successivo alla pubblicazione (art. 5); Normattiva: «Entrata in vigore del provvedimento: 06/02/2026». Disegno di legge del Governo (A.C. 1502, presentato il 19-10-2023 dal Ministro Tajani); relazione tecnica non letta: l’importo è nella norma. Art. 4, c. 3: gli eventuali oneri dell’art. 24, par. 2, punto (v), e 5, dell’Atto saranno coperti «con apposito provvedimento legislativo» (senza importo). Copertura di m01: fondo speciale di parte corrente, accantonamento MAECI. Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-01-14;13",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva (legge:2026-01-14;13, artt. 4-5): titolo, GU n. 29 del 5-2-2026, entrata in vigore 06/02/2026, art. 4, c. 3 senza importo."
+    }
+  },
+  {
+    "id": "l-2026-11",
+    "tipo": "legge",
+    "numero": 11,
+    "data": "2026-01-19",
+    "titoloUfficiale": "Disposizioni per la revisione dei servizi per i cittadini e le imprese all’estero.",
+    "titolo": "Servizi consolari: cittadinanza dei residenti all’estero e personale Farnesina",
+    "governoId": "g202",
+    "gazzetta": {
+      "numero": 28,
+      "data": "2026-02-04",
+      "fonte": {
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/04/26G00025/SG"
+      }
+    },
+    "inVigoreDal": "2026-02-19",
+    "cdm": null,
+    "stato": "in_vigore",
+    "conversione": null,
+    "relazioneTecnica": {
+      "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=2369"
+    },
+    "misure": [
+      {
+        "id": "l-2026-11-m01",
+        "articolo": "art. 1, cc. 2-3 e 5, lett. a)",
+        "descrizione": "Farnesina: due dirigenti generali, trenta funzionari e cinquantacinque assistenti in più e nuovo ufficio centrale per la cittadinanza",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "01",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 4.570243
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "la spesa di 4.570.243 euro annui a decorrere dall’anno 2026 per l’attuazione dei commi 2 e 3",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/04/26G00025/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (legge:2026-01-19;11~art1 e ~art7): c. 5, lett. a), citazione identica; le lett. a)-d) e l’art. 6, c. 3 tornano ai totali dell’art. 7, c. 1."
+        }
+      },
+      {
+        "id": "l-2026-11-m02",
+        "articolo": "art. 1, c. 5, lett. b)",
+        "descrizione": "Farnesina: formazione del personale",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "01",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 0.3
+          },
+          {
+            "anno": 2027,
+            "mln": 0.2
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "la spesa di 300.000 euro per l’anno 2026 e di 200.000 euro annui a decorrere dall’anno 2027 per la formazione del personale del Ministero degli affari esteri e della cooperazione internazionale",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/04/26G00025/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art1): c. 5, lett. b), citazione identica, 300.000 euro 2026 e 200.000 annui dal 2027."
+        }
+      },
+      {
+        "id": "l-2026-11-m03",
+        "articolo": "art. 1, c. 5, lett. c)",
+        "descrizione": "Funzionamento dell’ufficio centrale della Farnesina per le domande di cittadinanza dei residenti all’estero",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "01",
+        "importi": [
+          {
+            "anno": 2027,
+            "mln": 4
+          },
+          {
+            "anno": 2028,
+            "mln": 2
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "la spesa di 4 milioni di euro per l’anno 2027 e di 2 milioni di euro annui a decorrere dall’anno 2028 per il funzionamento dell’ufficio di cui all’articolo 10, comma 2, del decreto legislativo 3 febbraio 2011, n. 71",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/04/26G00025/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art1): c. 5, lett. c), citazione identica, 4 milioni 2027 e 2 milioni annui dal 2028."
+        }
+      },
+      {
+        "id": "l-2026-11-m04",
+        "articolo": "art. 1, c. 5, lett. d)",
+        "descrizione": "Spese in conto capitale per l’istituzione dell’ufficio centrale per la cittadinanza",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "01",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 4
+          },
+          {
+            "anno": 2027,
+            "mln": 4
+          }
+        ],
+        "continuaDopo": false,
+        "citazione": "la spesa di 4 milioni di euro annui per ciascuno degli anni 2026 e 2027 per gli oneri di conto capitale derivanti dall’istituzione dell’ufficio di cui alla lettera c)",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/04/26G00025/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art1): c. 5, lett. d), citazione identica, 4 milioni 2026 e 2027."
+        }
+      },
+      {
+        "id": "l-2026-11-m05",
+        "articolo": "art. 6, cc. 1, lett. e), e 3",
+        "descrizione": "Impiegati a contratto delle sedi estere: valutazione annuale della performance e trattamento accessorio",
+        "natura": "spesa",
+        "tipoOnere": "tetto",
+        "cofog": "01",
+        "importi": [
+          {
+            "anno": 2026,
+            "mln": 3
+          }
+        ],
+        "continuaDopo": true,
+        "citazione": "Per l’attuazione del comma 1, lettera e), è autorizzata la spesa di 3 milioni di euro annui a decorrere dall’anno 2026.",
+        "fonte": {
+          "url": "http://www.gazzettaufficiale.it/eli/id/2026/02/04/26G00025/SG"
+        },
+        "verifica": {
+          "livello": "V1",
+          "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva per articolo (~art6): c. 3, citazione identica, 3 milioni annui dal 2026; art. 157.1 DPR 18/1967 letto."
+        }
+      }
+    ],
+    "note": "Recupero all’indietro (febbraio 2026): trovata nel sommario GU n. 28 del 4-2-2026 (pag. 1; S.O. n. 6 senza leggi). Testo dal PDF https://www.gazzettaufficiale.it/eli/gu/2026/02/04/28/sg/pdf (pagg. 1-5). Legge senza clausola di entrata in vigore: Normattiva «Entrata in vigore del provvedimento: 19/02/2026». Disegno di legge del Governo (A.C. 2369, presentato il 24-4-2025 dal Ministro Tajani, poi A.S. 1683); relazione tecnica non letta: gli importi sono nella norma. Art. 7, c. 1: oneri degli artt. 1 e 6 pari a 11.870.243 euro 2026, 15.770.243 euro 2027 e 9.770.243 euro annui dal 2028 (m01-m05). Coperture: fondo speciale di parte corrente, accantonamento MAECI (7.870.243 euro 2026 e 11.770.243 euro annui dal 2027), e fondo speciale di conto capitale, accantonamento MAECI (4 milioni 2026 e 2027). Non registrati: art. 1, c. 4 (nuova ripartizione dei proventi consolari, in parte al Fondo risorse decentrate della Farnesina, senza importo), art. 4 (sanzioni) e gli articoli con clausola di invarianza (art. 7, c. 2). Normattiva: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-01-19;11",
+    "verifica": {
+      "livello": "V1",
+      "dettaglio": "V1✓ verificatore 2027-01-01 — Normattiva (legge:2026-01-19;11, artt. 1, 6, 7) e pagina ELI 26G00025: titolo, GU n. 28 del 4-2-2026, entrata in vigore 19/02/2026, totali dell’art. 7 confermati."
     }
   }
 ]
